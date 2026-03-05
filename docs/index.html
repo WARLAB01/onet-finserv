@@ -1065,7 +1065,7 @@
             if (details.task_statements && details.task_statements.length > 0) {
                 html += '<div class="detail-section"><div class="section-title">Tasks</div><div class="section-content" style="counter-reset: task-counter;">';
                 details.task_statements.forEach(task => {
-                    html += `<div class="task-item">${escapeHtml(task.task_description || task.statement || '')}</div>`;
+                    html += `<div class="task-item">${escapeHtml(task.task || task.task_description || task.statement || '')}</div>`;
                 });
                 html += '</div></div>';
             }
