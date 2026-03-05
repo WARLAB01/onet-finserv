@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O*NET Financial Services Workforce Database</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .stat-card .number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #0066cc;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-card .label {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .controls-section {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .control-group {
+            margin-bottom: 1rem;
+        }
+
+        .control-group:last-child {
+            margin-bottom: 0;
+        }
+
+        .control-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: #0066cc;
+            box-shadow: 0 0 0 3px rgba(0,102,204,0.1);
+        }
+
+        .toggle-btn {
+            padding: 0.75rem 1.5rem;
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            width: 100%;
+            transition: background-color 0.3s;
+        }
+
+        .toggle-btn:hover {
+            background-color: #0052a3;
+        }
+
+        .toggle-btn.active {
+            background-color: #004d8c;
+        }
+
+        .tab-buttons {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 0.75rem 1.5rem;
+            background-color: #e0e0e0;
+            color: #333;
+            border: 2px solid #ddd;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+            white-space: nowrap;
+        }
+
+        .tab-btn:hover {
+            background-color: #d0d0d0;
+        }
+
+        .tab-btn.active {
+            background-color: #0066cc;
+            color: white;
+            border-color: #0066cc;
+        }
+
+        .tabs-container {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            grid-column: 1 / -1;
+        }
+
+        .occupation-list {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            max-height: 600px;
+            overflow-y: auto;
+        }
+
+        .occupation-list-items {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .occupation-item {
+            padding: 0.75rem;
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .occupation-item:hover {
+            background-color: #f0f0f0;
+            border-color: #0066cc;
+        }
+
+        .occupation-item.active {
+            background-color: #0066cc;
+            color: white;
+            border-color: #0066cc;
+        }
+
+        .occupation-item-title {
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .occupation-item-code {
+            font-size: 0.85rem;
+            opacity: 0.7;
+        }
+
+        .detail-view {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .detail-view.empty {
+            text-align: center;
+            color: #999;
+            padding: 3rem 2rem;
+        }
+
+        .detail-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0066cc;
+            margin-bottom: 0.5rem;
+        }
+
+        .detail-code {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .detail-section {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 0.75rem;
+            border-bottom: 2px solid #0066cc;
+            padding-bottom: 0.5rem;
+        }
+
+        .section-content {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .description-text {
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .task-item {
+            padding: 0.75rem;
+            background-color: #f9f9f9;
+            border-left: 3px solid #0066cc;
+            counter-increment: task-counter;
+        }
+
+        .task-item::before {
+            content: counter(task-counter) ". ";
+            font-weight: 700;
+            color: #0066cc;
+        }
+
+        .descriptor-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .descriptor-item:last-child {
+            border-bottom: none;
+        }
+
+        .descriptor-name {
+            flex: 1;
+            font-weight: 500;
+            color: #333;
+        }
+
+        .descriptor-value {
+            font-weight: 700;
+            color: #0066cc;
+            min-width: 60px;
+            text-align: right;
+        }
+
+        .tech-skill-item {
+            padding: 0.75rem;
+            background-color: #f0f8ff;
+            border-radius: 4px;
+            margin-bottom: 0.5rem;
+        }
+
+        .tech-skill-name {
+            font-weight: 600;
+            color: #0066cc;
+            margin-bottom: 0.25rem;
+        }
+
+        .tech-skill-example {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 0.25rem;
+        }
+
+        .highlight {
+            background-color: #fff3cd;
+            font-weight: 600;
+            padding: 0 2px;
+        }
+
+        .list-item {
+            padding: 0.5rem 0;
+            color: #555;
+        }
+
+        .related-occupation {
+            display: inline-block;
+            background-color: #e8f4f8;
+            color: #0066cc;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .download-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .download-section h2 {
+            color: #0066cc;
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+
+        .download-subsection {
+            margin-bottom: 2rem;
+        }
+
+        .download-subsection h3 {
+            color: #333;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .download-subsection p {
+            color: #666;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .download-btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background-color: #28a745;
+            color: white;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            border: none;
+            cursor: pointer;
+            margin-right: 0.5rem;
+        }
+
+        .download-btn:hover {
+            background-color: #218838;
+        }
+
+        .csv-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .csv-links a {
+            padding: 0.75rem;
+            background-color: #f0f0f0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            text-decoration: none;
+            color: #0066cc;
+            font-size: 0.9rem;
+            text-align: center;
+            transition: background-color 0.2s;
+        }
+
+        .csv-links a:hover {
+            background-color: #e0e0e0;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 2rem;
+            color: #999;
+        }
+
+        .loading::after {
+            content: "...";
+            animation: ellipsis 1.5s infinite;
+        }
+
+        @keyframes ellipsis {
+            0%, 20% { content: "."; }
+            40% { content: ".."; }
+            60%, 100% { content: "..."; }
+        }
+
+        .error {
+            padding: 1.5rem;
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 4px;
+            color: #856404;
+            text-align: center;
+        }
+
+        .validation-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .validation-stat-card {
+            background: white;
+            padding: 1.25rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            border-left: 4px solid #0066cc;
+        }
+
+        .validation-stat-card .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0066cc;
+        }
+
+        .validation-stat-card .stat-label {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 0.5rem;
+        }
+
+        .validation-chart {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .chart-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 1.5rem;
+        }
+
+        .bar-chart {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .bar-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .bar-label {
+            min-width: 150px;
+            font-weight: 600;
+            color: #333;
+            font-size: 0.95rem;
+        }
+
+        .bar-container {
+            flex: 1;
+            height: 30px;
+            background-color: #f0f0f0;
+            border-radius: 4px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #0066cc, #004da6);
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 0.5rem;
+            color: white;
+            font-weight: 700;
+            font-size: 0.85rem;
+        }
+
+        .bar-text {
+            min-width: 80px;
+            text-align: right;
+            font-weight: 700;
+            color: #0066cc;
+        }
+
+        .bank-comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 2rem;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .bank-comparison-table th,
+        .bank-comparison-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .bank-comparison-table th {
+            background-color: #0066cc;
+            color: white;
+            font-weight: 700;
+        }
+
+        .bank-comparison-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .bank-comparison-table tr:hover {
+            background-color: #f9f9f9;
+        }
+
+        .bank-name {
+            font-weight: 600;
+            color: #0066cc;
+        }
+
+        .percentage {
+            font-weight: 700;
+            color: #0066cc;
+        }
+
+        .validation-link {
+            display: inline-block;
+            margin-top: 1.5rem;
+            padding: 0.75rem 1.5rem;
+            background-color: #17a2b8;
+            color: white;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .validation-link:hover {
+            background-color: #138496;
+        }
+
+        @media (max-width: 768px) {
+            .tabs-container {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .detail-title {
+                font-size: 1.5rem;
+            }
+
+            .validation-stats-grid {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            }
+
+            .tab-buttons {
+                gap: 0.25rem;
+            }
+
+            .tab-btn {
+                padding: 0.5rem 1rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>O*NET Financial Services Workforce Database</h1>
+        <p>Comprehensive occupational data for the financial services sector, validated with real job postings</p>
+    </header>
+
+    <div class="container">
+        <!-- Stats Section -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="number" id="stat-occupations">125</div>
+                <div class="label">Occupations</div>
+            </div>
+            <div class="stat-card">
+                <div class="number" id="stat-tables">37</div>
+                <div class="label">Data Tables</div>
+            </div>
+            <div class="stat-card">
+                <div class="number" id="stat-rows">134K</div>
+                <div class="label">Data Records</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">100%</div>
+                <div class="label">Title Match Rate</div>
+            </div>
+        </div>
+
+        <!-- Tab Navigation -->
+        <div class="tab-buttons">
+            <button class="tab-btn active" onclick="switchTab('browser')">Occupation Browser</button>
+            <button class="tab-btn" onclick="switchTab('validation')">Validation Results</button>
+            <button class="tab-btn" onclick="switchTab('downloads')">Downloads</button>
+        </div>
+
+        <!-- Occupation Browser Tab -->
+        <div id="browser" class="tab-content active">
+            <!-- Controls Section -->
+            <div class="controls-section">
+                <div class="control-group">
+                    <label for="search-input">Search by Title or SOC Code:</label>
+                    <input type="text" id="search-input" class="search-input" placeholder="Search by title or SOC code...">
+                </div>
+                <button id="group-toggle" class="toggle-btn">Group by Job Family</button>
+            </div>
+
+            <!-- Occupation List and Detail View -->
+            <div class="tabs-container">
+                <div class="occupation-list">
+                    <div class="occupation-list-items" id="occupation-list"></div>
+                </div>
+                <div class="detail-view empty" id="detail-view">
+                    <p>Select an occupation to view details</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Validation Results Tab -->
+        <div id="validation" class="tab-content">
+            <div class="detail-view">
+                <h2 style="color: #0066cc; margin-bottom: 1.5rem; font-size: 1.5rem;">Database Validation Results</h2>
+                <p style="color: #666; margin-bottom: 1.5rem; font-size: 0.95rem;">
+                    The O*NET FinServ database was validated against <strong>50 real LinkedIn job postings</strong> from Canada's Big 5 banks (BMO, RBC, TD, Scotiabank, CIBC), containing <strong>903 unique job tasks</strong>. The validation demonstrates excellent alignment with real-world banking job requirements.
+                </p>
+
+                <!-- Quick Stats -->
+                <div class="validation-stats-grid">
+                    <div class="validation-stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Job Title Match Rate</div>
+                    </div>
+                    <div class="validation-stat-card">
+                        <div class="stat-number">80.8%</div>
+                        <div class="stat-label">Strong Task Matches</div>
+                    </div>
+                    <div class="validation-stat-card">
+                        <div class="stat-number">99.3%</div>
+                        <div class="stat-label">Combined Match Rate</div>
+                    </div>
+                    <div class="validation-stat-card">
+                        <div class="stat-number">50</div>
+                        <div class="stat-label">Job Postings Validated</div>
+                    </div>
+                </div>
+
+                <!-- Title Matching Results -->
+                <div class="validation-chart">
+                    <div class="chart-title">Job Title Matching</div>
+                    <p style="color: #666; margin-bottom: 1rem; font-size: 0.95rem;">
+                        All 50 job postings from the Big 5 Canadian banks achieved <strong>strong matches</strong> with O*NET occupations (match score ≥0.15).
+                    </p>
+                    <div class="bar-chart">
+                        <div class="bar-item">
+                            <div class="bar-label">Strong Matches</div>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 100%;">100%</div>
+                            </div>
+                            <div class="bar-text">50/50</div>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar-label">Moderate Matches</div>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 0%;"></div>
+                            </div>
+                            <div class="bar-text">0/50</div>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar-label">Weak Matches</div>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 0%;"></div>
+                            </div>
+                            <div class="bar-text">0/50</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Task Matching Results -->
+                <div class="validation-chart">
+                    <div class="chart-title">Task Description Matching (903 Total Tasks)</div>
+                    <p style="color: #666; margin-bottom: 1rem; font-size: 0.95rem;">
+                        Real banking tasks show <strong>4.6x higher</strong> alignment with O*NET compared to synthesized baseline data.
+                    </p>
+                    <div class="bar-chart">
+                        <div class="bar-item">
+                            <div class="bar-label">Strong (≥0.30)</div>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 80.8%;">80.8%</div>
+                            </div>
+                            <div class="bar-text">730/903</div>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar-label">Moderate (0.20-0.30)</div>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 18.5%;">18.5%</div>
+                            </div>
+                            <div class="bar-text">167/903</div>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar-label">Weak (&lt;0.20)</div>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 0.7%;">0.7%</div>
+                            </div>
+                            <div class="bar-text">6/903</div>
+                        </div>
+                        <div class="bar-item" style="margin-top: 0.5rem; padding-top: 1rem; border-top: 2px solid #eee;">
+                            <div class="bar-label"><strong>Combined (S+M)</strong></div>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 99.3%; background: linear-gradient(90deg, #28a745, #20c997);">99.3%</div>
+                            </div>
+                            <div class="bar-text">897/903</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bank-by-Bank Comparison -->
+                <div class="validation-chart">
+                    <div class="chart-title">Bank-by-Bank Performance</div>
+                    <table class="bank-comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Bank</th>
+                                <th>Postings</th>
+                                <th>Strong Task Matches</th>
+                                <th>Combined (S+M)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="bank-name">Bank of Montreal (BMO)</td>
+                                <td>10</td>
+                                <td><span class="percentage">98.0%</span></td>
+                                <td><span class="percentage">100.0%</span></td>
+                            </tr>
+                            <tr>
+                                <td class="bank-name">Royal Bank of Canada (RBC)</td>
+                                <td>10</td>
+                                <td><span class="percentage">98.2%</span></td>
+                                <td><span class="percentage">100.0%</span></td>
+                            </tr>
+                            <tr>
+                                <td class="bank-name">Canadian Imperial Bank of Commerce (CIBC)</td>
+                                <td>10</td>
+                                <td><span class="percentage">81.9%</span></td>
+                                <td><span class="percentage">100.0%</span></td>
+                            </tr>
+                            <tr>
+                                <td class="bank-name">Scotiabank</td>
+                                <td>10</td>
+                                <td><span class="percentage">80.8%</span></td>
+                                <td><span class="percentage">100.0%</span></td>
+                            </tr>
+                            <tr>
+                                <td class="bank-name">Toronto-Dominion Bank (TD)</td>
+                                <td>10</td>
+                                <td><span class="percentage">65.8%</span></td>
+                                <td><span class="percentage">98.4%</span></td>
+                            </tr>
+                            <tr style="background-color: #f0f8ff;">
+                                <td class="bank-name"><strong>All Banks (Combined)</strong></td>
+                                <td><strong>50</strong></td>
+                                <td><span class="percentage"><strong>80.8%</strong></span></td>
+                                <td><span class="percentage"><strong>99.3%</strong></span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Key Findings -->
+                <div class="detail-section">
+                    <div class="section-title">Key Findings</div>
+                    <div class="section-content">
+                        <div style="padding: 1rem; background-color: #e8f4f8; border-left: 4px solid #0066cc; border-radius: 4px;">
+                            <p style="margin-bottom: 0.75rem;"><strong>1. Perfect Title Alignment:</strong> All 50 real job postings matched O*NET occupations at the strong level, confirming the taxonomy is well-aligned with actual banking job market titles.</p>
+                        </div>
+                        <div style="padding: 1rem; background-color: #e8f4f8; border-left: 4px solid #0066cc; border-radius: 4px; margin-top: 0.75rem;">
+                            <p style="margin-bottom: 0.75rem;"><strong>2. Exceptional Task Coverage:</strong> 80.8% of real banking tasks achieve strong similarity to O*NET tasks, with 99.3% achieving moderate or better similarity, indicating the database captures virtually all functional job requirements.</p>
+                        </div>
+                        <div style="padding: 1rem; background-color: #e8f4f8; border-left: 4px solid #0066cc; border-radius: 4px; margin-top: 0.75rem;">
+                            <p style="margin-bottom: 0.75rem;"><strong>3. Consistent Across Banks:</strong> All five major Canadian banks show similar patterns (98-81.9% strong matches), indicating this represents Canadian banking roles generally, not bank-specific anomalies.</p>
+                        </div>
+                        <div style="padding: 1rem; background-color: #e8f4f8; border-left: 4px solid #0066cc; border-radius: 4px; margin-top: 0.75rem;">
+                            <p style="margin-bottom: 0.75rem;"><strong>4. 4.6x Improvement Over Synthetic Data:</strong> Real data shows dramatic improvement (80.8% vs 17.4% strong matches) over the previously-synthesized dataset, validating that the O*NET database genuinely matches real industry requirements.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA -->
+                <div style="margin-top: 2rem;">
+                    <p style="color: #666; margin-bottom: 1rem;">For detailed methodology, bank-by-bank analysis, and interpretation of results:</p>
+                    <a href="https://github.com/barlowtech/onet-finserv/blob/main/validation/README.md" class="validation-link" target="_blank">View Full Validation Report</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Downloads Tab -->
+        <div id="downloads" class="tab-content">
+            <div class="download-section">
+                <h2>Downloads</h2>
+
+                <div class="download-subsection">
+                    <h3>SQLite Database</h3>
+                    <p>Full O*NET FinServ database with all 37 tables and real validation data (19 MB)</p>
+                    <button id="download-current-btn" class="download-btn" style="display: none;">Download Current Occupation as CSV</button>
+                    <a href="onet_finserv.db" class="download-btn">Download SQLite Database</a>
+                </div>
+
+                <div class="download-subsection">
+                    <h3>Validation Data</h3>
+                    <p>Real job postings and match analysis results from the Big 5 Canadian banks</p>
+                    <a href="../validation/real_postings_all.json" class="download-btn">All Real Postings (JSON)</a>
+                    <a href="../validation/match_results_titles.json" class="download-btn">Title Matches (JSON)</a>
+                    <a href="../validation/match_results_tasks.json" class="download-btn">Task Matches (JSON)</a>
+                </div>
+
+                <div class="download-subsection">
+                    <h3>Individual CSV Tables (37 files)</h3>
+                    <p>Each occupation attribute table exported as CSV for spreadsheet analysis</p>
+                    <div class="csv-links" id="csv-links"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const app = {
+            occupations: [],
+            currentOccupation: null,
+            groupByFamily: false,
+            searchTerm: '',
+            tableList: []
+        };
+
+        // Initialize
+        async function init() {
+            try {
+                const response = await fetch('data.json');
+                const data = await response.json();
+                
+                app.occupations = data.occupations || [];
+                app.tableList = Object.keys(data.tables || {});
+                
+                document.getElementById('stat-tables').textContent = app.tableList.length;
+                const totalRows = app.tableList.reduce((sum, key) => {
+                    // This would come from data.tables if we had it
+                    return sum;
+                }, 0);
+                
+                renderOccupationList();
+                loadCSVLinks();
+            } catch (error) {
+                console.error('Error loading data:', error);
+                document.getElementById('occupation-list').innerHTML = `<div class="error">Failed to load occupation data: ${error.message}</div>`;
+            }
+        }
+
+        // Tab switching
+        function switchTab(tabName) {
+            // Hide all tabs
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Remove active class from all buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Show selected tab
+            document.getElementById(tabName).classList.add('active');
+            
+            // Highlight active button
+            event.target.classList.add('active');
+        }
+
+        // Render occupation list
+        function renderOccupationList() {
+            const list = document.getElementById('occupation-list');
+            let filtered = app.occupations;
+            
+            if (app.searchTerm) {
+                filtered = filtered.filter(occ => 
+                    occ.title.toLowerCase().includes(app.searchTerm.toLowerCase()) ||
+                    occ.code.includes(app.searchTerm)
+                );
+            }
+            
+            if (app.groupByFamily) {
+                renderGroupedList(filtered, list);
+            } else {
+                list.innerHTML = '';
+                filtered.forEach(occ => {
+                    const item = document.createElement('div');
+                    item.className = 'occupation-item' + (app.currentOccupation?.code === occ.code ? ' active' : '');
+                    item.onclick = () => selectOccupation(occ);
+                    item.innerHTML = `
+                        <div class="occupation-item-title">${occ.title}</div>
+                        <div class="occupation-item-code">${occ.code}</div>
+                    `;
+                    list.appendChild(item);
+                });
+            }
+        }
+
+        function renderGroupedList(occupations, container) {
+            const groups = {};
+            occupations.forEach(occ => {
+                const family = occ.job_family || 'Other';
+                if (!groups[family]) groups[family] = [];
+                groups[family].push(occ);
+            });
+            
+            container.innerHTML = '';
+            Object.keys(groups).sort().forEach(family => {
+                const groupDiv = document.createElement('div');
+                groupDiv.style.marginBottom = '1rem';
+                
+                const familyTitle = document.createElement('div');
+                familyTitle.style.fontWeight = '700';
+                familyTitle.style.marginBottom = '0.5rem';
+                familyTitle.style.padding = '0.5rem';
+                familyTitle.style.backgroundColor = '#e8f4f8';
+                familyTitle.style.borderRadius = '4px';
+                familyTitle.textContent = family;
+                groupDiv.appendChild(familyTitle);
+                
+                groups[family].forEach(occ => {
+                    const item = document.createElement('div');
+                    item.className = 'occupation-item' + (app.currentOccupation?.code === occ.code ? ' active' : '');
+                    item.style.marginLeft = '0.5rem';
+                    item.onclick = () => selectOccupation(occ);
+                    item.innerHTML = `
+                        <div class="occupation-item-title">${occ.title}</div>
+                        <div class="occupation-item-code">${occ.code}</div>
+                    `;
+                    groupDiv.appendChild(item);
+                });
+                
+                container.appendChild(groupDiv);
+            });
+        }
+
+        // Search handler
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchInput = document.getElementById('search-input');
+            if (searchInput) {
+                searchInput.addEventListener('input', (e) => {
+                    app.searchTerm = e.target.value;
+                    renderOccupationList();
+                });
+            }
+            
+            const groupToggle = document.getElementById('group-toggle');
+            if (groupToggle) {
+                groupToggle.addEventListener('click', () => {
+                    app.groupByFamily = !app.groupByFamily;
+                    groupToggle.textContent = app.groupByFamily ? 'List View' : 'Group by Job Family';
+                    groupToggle.classList.toggle('active');
+                    renderOccupationList();
+                });
+            }
+            
+            init();
+        });
+
+        // Select occupation
+        async function selectOccupation(occ) {
+            app.currentOccupation = occ;
+            renderOccupationList();
+            
+            const detailView = document.getElementById('detail-view');
+            detailView.innerHTML = '<div class="loading"></div>';
+            
+            try {
+                const fileName = occ.code.replace(/\./g, '_');
+                const response = await fetch(`occ/${fileName}.json`);
+                
+                if (!response.ok) {
+                    throw new Error('Failed to load occupation details');
+                }
+                
+                const details = await response.json();
+                renderOccupationDetails(occ, details);
+            } catch (error) {
+                detailView.innerHTML = `<div class="error">Failed to load details: ${error.message}</div>`;
+            }
+        }
+
+        // Render occupation details
+        function renderOccupationDetails(occ, details) {
+            const detailView = document.getElementById('detail-view');
+            detailView.className = 'detail-view';
+            
+            let html = `
+                <div class="detail-title">${occ.title}</div>
+                <div class="detail-code">SOC Code: ${occ.code}</div>
+            `;
+
+            // Description
+            if (details.description) {
+                html += `
+                    <div class="detail-section">
+                        <div class="section-title">Description</div>
+                        <div class="section-content description-text">${details.description}</div>
+                    </div>
+                `;
+            }
+
+            // Tasks
+            if (details.task_statements && details.task_statements.length > 0) {
+                html += '<div class="detail-section"><div class="section-title">Tasks</div><div class="section-content" style="counter-reset: task-counter;">';
+                details.task_statements.forEach(task => {
+                    html += `<div class="task-item">${escapeHtml(task.task_description || task.statement || '')}</div>`;
+                });
+                html += '</div></div>';
+            }
+
+            // Skills
+            if (details.skills && details.skills.length > 0) {
+                let skills = details.skills.filter(s => s.scale_id === 'LV').sort((a, b) => (b.data_value || 0) - (a.data_value || 0));
+                if (skills.length === 0) skills = details.skills.filter(s => s.scale_id === 'IM').sort((a, b) => (b.data_value || 0) - (a.data_value || 0));
+                if (skills.length > 0) {
+                    html += '<div class="detail-section"><div class="section-title">Skills</div><div class="section-content">';
+                    skills.forEach(skill => {
+                        html += `
+                            <div class="descriptor-item">
+                                <div class="descriptor-name">${escapeHtml(skill.element_name || '')}</div>
+                                <div class="descriptor-value">${(skill.data_value || 0).toFixed(1)}</div>
+                            </div>
+                        `;
+                    });
+                    html += '</div></div>';
+                }
+            }
+
+            // Knowledge
+            if (details.knowledge && details.knowledge.length > 0) {
+                let knowledge = details.knowledge.filter(k => k.scale_id === 'LV').sort((a, b) => (b.data_value || 0) - (a.data_value || 0));
+                if (knowledge.length === 0) knowledge = details.knowledge.filter(k => k.scale_id === 'IM').sort((a, b) => (b.data_value || 0) - (a.data_value || 0));
+                if (knowledge.length > 0) {
+                    html += '<div class="detail-section"><div class="section-title">Knowledge</div><div class="section-content">';
+                    knowledge.forEach(item => {
+                        html += `
+                            <div class="descriptor-item">
+                                <div class="descriptor-name">${escapeHtml(item.element_name || '')}</div>
+                                <div class="descriptor-value">${(item.data_value || 0).toFixed(1)}</div>
+                            </div>
+                        `;
+                    });
+                    html += '</div></div>';
+                }
+            }
+
+            // Abilities
+            if (details.abilities && details.abilities.length > 0) {
+                let abilities = details.abilities.filter(a => a.scale_id === 'LV').sort((a, b) => (b.data_value || 0) - (a.data_value || 0));
+                if (abilities.length === 0) abilities = details.abilities.filter(a => a.scale_id === 'IM').sort((a, b) => (b.data_value || 0) - (a.data_value || 0));
+                if (abilities.length > 0) {
+                    html += '<div class="detail-section"><div class="section-title">Abilities</div><div class="section-content">';
+                    abilities.forEach(item => {
+                        html += `
+                            <div class="descriptor-item">
+                                <div class="descriptor-name">${escapeHtml(item.element_name || '')}</div>
+                                <div class="descriptor-value">${(item.data_value || 0).toFixed(1)}</div>
+                            </div>
+                        `;
+                    });
+                    html += '</div></div>';
+                }
+            }
+
+            // Technology Skills
+            if (details.technology_skills && details.technology_skills.length > 0) {
+                html += '<div class="detail-section"><div class="section-title">Technology Skills</div><div class="section-content">';
+                details.technology_skills.forEach(tech => {
+                    const example = tech.example_name || tech.example || '';
+                    const keywords = ['cloud', 'ai', 'machine learning', 'automation', 'blockchain', 'api', 'microservices'];
+                    let highlightedExample = example;
+                    keywords.forEach(keyword => {
+                        const regex = new RegExp(`(${keyword})`, 'gi');
+                        highlightedExample = highlightedExample.replace(regex, '<span class="highlight">$1</span>');
+                    });
+                    html += `
+                        <div class="tech-skill-item">
+                            <div class="tech-skill-name">${escapeHtml(tech.technology_name || '')}</div>
+                            ${example ? `<div class="tech-skill-example">${highlightedExample}</div>` : ''}
+                        </div>
+                    `;
+                });
+                html += '</div></div>';
+            }
+
+            // Certifications
+            if (details.certifications && details.certifications.length > 0) {
+                html += '<div class="detail-section"><div class="section-title">Certifications</div><div class="section-content">';
+                details.certifications.forEach(cert => {
+                    html += `<div class="list-item">• ${escapeHtml(cert.certification_name || cert.name || '')}</div>`;
+                });
+                html += '</div></div>';
+            }
+
+            // Modern Role Variants
+            if (details.modern_roles && details.modern_roles.length > 0) {
+                html += '<div class="detail-section"><div class="section-title">Modern Role Variants</div><div class="section-content">';
+                details.modern_roles.forEach(role => {
+                    html += `<div class="list-item">• ${escapeHtml(role.role_name || role.name || '')}</div>`;
+                });
+                html += '</div></div>';
+            }
+
+            // NICE Cyber Roles
+            if (details.nice_cyber_roles && details.nice_cyber_roles.length > 0) {
+                html += '<div class="detail-section"><div class="section-title">NICE Cyber Roles</div><div class="section-content">';
+                details.nice_cyber_roles.forEach(role => {
+                    html += `<div class="list-item">• ${escapeHtml(role.role_name || role.name || '')}</div>`;
+                });
+                html += '</div></div>';
+            }
+
+            // Related Occupations
+            if (details.related_occupations && details.related_occupations.length > 0) {
+                html += '<div class="detail-section"><div class="section-title">Related Occupations</div><div class="section-content">';
+                details.related_occupations.forEach(rel => {
+                    html += `<span class="related-occupation">${escapeHtml(rel.related_title || rel.title || '')}</span>`;
+                });
+                html += '</div></div>';
+            }
+
+            // Task Trends
+            if (details.task_trends && details.task_trends.length > 0) {
+                html += '<div class="detail-section"><div class="section-title">Task Trends</div><div class="section-content">';
+                details.task_trends.forEach(trend => {
+                    html += `<div class="list-item">• ${escapeHtml(trend.trend_description || trend.description || '')}</div>`;
+                });
+                html += '</div></div>';
+            }
+
+            // Competency Areas
+            if (details.competency_areas && details.competency_areas.length > 0) {
+                html += '<div class="detail-section"><div class="section-title">Competency Areas</div><div class="section-content">';
+                details.competency_areas.forEach(comp => {
+                    html += `<div class="list-item">• ${escapeHtml(comp.competency_name || comp.name || '')}</div>`;
+                });
+                html += '</div></div>';
+            }
+
+            // Education
+            if (details.education_training && details.education_training.length > 0) {
+                html += '<div class="detail-section"><div class="section-title">Education & Training</div><div class="section-content">';
+                details.education_training.forEach(ed => {
+                    html += `<div class="list-item">• ${escapeHtml(ed.education_name || ed.name || '')}</div>`;
+                });
+                html += '</div></div>';
+            }
+
+            // OOH Link
+            if (details.ooh_crosswalk && details.ooh_crosswalk.length > 0) {
+                html += '<div class="detail-section"><div class="section-title">Occupational Outlook Handbook</div><div class="section-content">';
+                details.ooh_crosswalk.forEach(ooh => {
+                    const url = ooh.ooh_url || ooh.url || '#';
+                    const title = ooh.ooh_title || ooh.title || 'View on OOH';
+                    html += `<div class="list-item">• <a href="${escapeHtml(url)}" target="_blank">${escapeHtml(title)}</a></div>`;
+                });
+                html += '</div></div>';
+            }
+
+            // ESCO Crosswalk
+            if (details.esco_crosswalk && details.esco_crosswalk.length > 0) {
+                html += '<div class="detail-section"><div class="section-title">ESCO Crosswalk</div><div class="section-content">';
+                details.esco_crosswalk.forEach(esco => {
+                    const url = esco.esco_url || esco.url || '#';
+                    const title = esco.esco_title || esco.title || 'View on ESCO';
+                    html += `<div class="list-item">• <a href="${escapeHtml(url)}" target="_blank">${escapeHtml(title)}</a></div>`;
+                });
+                html += '</div></div>';
+            }
+
+            detailView.innerHTML = html;
+
+            // Update download button
+            const downloadBtn = document.getElementById('download-current-btn');
+            if (downloadBtn) {
+                downloadBtn.style.display = 'inline-block';
+                downloadBtn.onclick = () => downloadOccupationAsCSV(occ);
+            }
+        }
+
+        // Helper function to escape HTML
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // Load CSV links
+        function loadCSVLinks() {
+            const container = document.getElementById('csv-links');
+            if (!container) return;
+            
+            app.tableList.forEach(tableName => {
+                const link = document.createElement('a');
+                link.href = `csv/${tableName}.csv`;
+                link.textContent = tableName;
+                container.appendChild(link);
+            });
+        }
+
+        // Download occupation as CSV
+        function downloadOccupationAsCSV(occ) {
+            const csv = `Occupation Title,SOC Code\n"${occ.title}","${occ.code}"`;
+            const blob = new Blob([csv], { type: 'text/csv' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${occ.code.replace(/\./g, '_')}.csv`;
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>

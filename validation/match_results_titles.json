@@ -1,0 +1,741 @@
+{
+  "metadata": {
+    "total_real_postings": 50,
+    "total_onet_occupations": 125,
+    "method": "TF-IDF + Cosine Similarity (char n-grams 2-3)",
+    "match_thresholds": {
+      "strong": ">=0.15",
+      "moderate": "0.10-0.15",
+      "weak": "<0.10"
+    }
+  },
+  "matches": [
+    {
+      "posting_index": 0,
+      "bank": "BMO",
+      "real_title": "Vice President, AI Strategy and Change Management",
+      "matched_onet_code": "13-1111.00",
+      "matched_onet_title": "Management Analysts",
+      "similarity_score": 0.2966522739436188,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 1,
+      "bank": "BMO",
+      "real_title": "Associate Director, Business Insights & Analytics",
+      "matched_onet_code": "15-2051.01",
+      "matched_onet_title": "Business Intelligence Analysts",
+      "similarity_score": 0.36660042954360317,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 2,
+      "bank": "BMO",
+      "real_title": "Director, Market Risk Insights",
+      "matched_onet_code": "13-1161.00",
+      "matched_onet_title": "Market Research Analysts and Marketing Specialists",
+      "similarity_score": 0.38744611635514825,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 3,
+      "bank": "BMO",
+      "real_title": "Senior Manager, Monitoring & Customer Insights",
+      "matched_onet_code": "43-4051.00",
+      "matched_onet_title": "Customer Service Representatives",
+      "similarity_score": 0.26021754662784796,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 4,
+      "bank": "BMO",
+      "real_title": "Senior Manager \u2013 Customer Behaviour Analytics, Early Warning Insights",
+      "matched_onet_code": "43-4051.00",
+      "matched_onet_title": "Customer Service Representatives",
+      "similarity_score": 0.21985964458727297,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 5,
+      "bank": "BMO",
+      "real_title": "Senior Manager, Data and Analytics",
+      "matched_onet_code": "15-2051.02",
+      "matched_onet_title": "Clinical Data Managers",
+      "similarity_score": 0.41586015882508043,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 6,
+      "bank": "BMO",
+      "real_title": "Vice President Business Initiatives Delivery",
+      "matched_onet_code": "15-2051.01",
+      "matched_onet_title": "Business Intelligence Analysts",
+      "similarity_score": 0.3191357416479053,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 7,
+      "bank": "BMO",
+      "real_title": "Head, Customer Contact Effectiveness",
+      "matched_onet_code": "43-4051.00",
+      "matched_onet_title": "Customer Service Representatives",
+      "similarity_score": 0.30957914271546794,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 8,
+      "bank": "BMO",
+      "real_title": "Senior Manager, Learning Experience Design",
+      "matched_onet_code": "15-1255.01",
+      "matched_onet_title": "Video Game Designers",
+      "similarity_score": 0.23775301745327312,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 9,
+      "bank": "BMO",
+      "real_title": "Anti-Money Laundering Manager",
+      "matched_onet_code": "11-2021.00",
+      "matched_onet_title": "Marketing Managers",
+      "similarity_score": 0.25202420668493913,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 10,
+      "bank": "RBC",
+      "real_title": "Director, Consumer Insights Transformation",
+      "matched_onet_code": "43-4171.00",
+      "matched_onet_title": "Receptionists and Information Clerks",
+      "similarity_score": 0.2804282585950753,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 11,
+      "bank": "RBC",
+      "real_title": "Senior Manager, Reporting and Analytics",
+      "matched_onet_code": "11-2021.00",
+      "matched_onet_title": "Marketing Managers",
+      "similarity_score": 0.28602069750563647,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 12,
+      "bank": "RBC",
+      "real_title": "Sr. Manager, Reporting & Analytics",
+      "matched_onet_code": "11-2021.00",
+      "matched_onet_title": "Marketing Managers",
+      "similarity_score": 0.26589419764784794,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 13,
+      "bank": "RBC",
+      "real_title": "Senior Manager, Reporting & Analytics",
+      "matched_onet_code": "11-2021.00",
+      "matched_onet_title": "Marketing Managers",
+      "similarity_score": 0.28392086887754264,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 14,
+      "bank": "RBC",
+      "real_title": "Director, Talent Cycle Operations",
+      "matched_onet_code": "11-1021.00",
+      "matched_onet_title": "General and Operations Managers",
+      "similarity_score": 0.31558244963730575,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 15,
+      "bank": "RBC",
+      "real_title": "Director, Process Practice Management and Strategy Office",
+      "matched_onet_code": "13-1111.00",
+      "matched_onet_title": "Management Analysts",
+      "similarity_score": 0.29246095475153344,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 16,
+      "bank": "RBC",
+      "real_title": "Senior Manager, Business Intelligence and Analytics",
+      "matched_onet_code": "15-2051.01",
+      "matched_onet_title": "Business Intelligence Analysts",
+      "similarity_score": 0.7591165840104587,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 17,
+      "bank": "RBC",
+      "real_title": "Senior Manager, People Risk Reporting & Analytics",
+      "matched_onet_code": "13-2054.00",
+      "matched_onet_title": "Financial Risk Specialists",
+      "similarity_score": 0.24178876169469693,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 18,
+      "bank": "RBC",
+      "real_title": "Senior Manager, Analytics & Measurement",
+      "matched_onet_code": "13-1111.00",
+      "matched_onet_title": "Management Analysts",
+      "similarity_score": 0.3792190717809652,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 19,
+      "bank": "RBC",
+      "real_title": "Manager, Business Performance & Analytics",
+      "matched_onet_code": "15-2051.01",
+      "matched_onet_title": "Business Intelligence Analysts",
+      "similarity_score": 0.3750846035890934,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 20,
+      "bank": "TD",
+      "real_title": "Manager, Behavioural Insights",
+      "matched_onet_code": "11-1021.00",
+      "matched_onet_title": "General and Operations Managers",
+      "similarity_score": 0.19303543304048043,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 21,
+      "bank": "TD",
+      "real_title": "VP, Human Resources, Total Rewards Advisory",
+      "matched_onet_code": "11-3121.00",
+      "matched_onet_title": "Human Resources Managers",
+      "similarity_score": 0.49849426163727034,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 22,
+      "bank": "TD",
+      "real_title": "Associate Vice President, NACO Analytics",
+      "matched_onet_code": "43-4051.00",
+      "matched_onet_title": "Customer Service Representatives",
+      "similarity_score": 0.1800834570831342,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 23,
+      "bank": "TD",
+      "real_title": "Senior Manager, Business Intelligence",
+      "matched_onet_code": "15-2051.01",
+      "matched_onet_title": "Business Intelligence Analysts",
+      "similarity_score": 0.7476269049116692,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 24,
+      "bank": "TD",
+      "real_title": "Senior Manager, Employee Relations and Strategic Initiatives",
+      "matched_onet_code": "13-1075.00",
+      "matched_onet_title": "Labor Relations Specialists",
+      "similarity_score": 0.294710619189321,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 25,
+      "bank": "TD",
+      "real_title": "Senior Manager Performance, Strategy and Planning",
+      "matched_onet_code": "11-3021.00",
+      "matched_onet_title": "Computer and Information Systems Managers",
+      "similarity_score": 0.2667956815647557,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 26,
+      "bank": "TD",
+      "real_title": "Directeur principal, Veille strat\u00e9gique",
+      "matched_onet_code": "43-6014.00",
+      "matched_onet_title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "similarity_score": 0.15931951145355208,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 27,
+      "bank": "TD",
+      "real_title": "Manager, Advanced Analytics",
+      "matched_onet_code": "13-1111.00",
+      "matched_onet_title": "Management Analysts",
+      "similarity_score": 0.2767484395372996,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 28,
+      "bank": "TD",
+      "real_title": "Business Management Strategy & Governance Specialist, TD Data",
+      "matched_onet_code": "13-1199.07",
+      "matched_onet_title": "Security Management Specialists",
+      "similarity_score": 0.3668244595091102,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 29,
+      "bank": "TD",
+      "real_title": "Scrum Master - Finance Data Delivery Manager \u2013 Analytics, Insights & Artificial Intelligence",
+      "matched_onet_code": "15-2051.01",
+      "matched_onet_title": "Business Intelligence Analysts",
+      "similarity_score": 0.36974120046556874,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 30,
+      "bank": "Scotiabank",
+      "real_title": "Senior Manager, HR Strategic Solutions (Experience Design)",
+      "matched_onet_code": "11-1021.00",
+      "matched_onet_title": "General and Operations Managers",
+      "similarity_score": 0.21677471797316655,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 31,
+      "bank": "Scotiabank",
+      "real_title": "Director, Insights & Analytics, IT Risk",
+      "matched_onet_code": "13-2099.04",
+      "matched_onet_title": "Fraud Examiners, Investigators and Analysts",
+      "similarity_score": 0.20439143085239783,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 32,
+      "bank": "Scotiabank",
+      "real_title": "Director, Enterprise Strategy",
+      "matched_onet_code": "13-1161.01",
+      "matched_onet_title": "Search Marketing Strategists",
+      "similarity_score": 0.20966319186702148,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 33,
+      "bank": "Scotiabank",
+      "real_title": "Director, End User Experience & Optimization",
+      "matched_onet_code": "11-9199.09",
+      "matched_onet_title": "Wind Energy Operations Managers",
+      "similarity_score": 0.19842787812275528,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 34,
+      "bank": "Scotiabank",
+      "real_title": "Senior Manager, Enterprise Strategy",
+      "matched_onet_code": "13-1161.01",
+      "matched_onet_title": "Search Marketing Strategists",
+      "similarity_score": 0.23086738644660576,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 35,
+      "bank": "Scotiabank",
+      "real_title": "Senior Manager, Strategic Planning",
+      "matched_onet_code": "13-1161.01",
+      "matched_onet_title": "Search Marketing Strategists",
+      "similarity_score": 0.27145028216180545,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 36,
+      "bank": "Scotiabank",
+      "real_title": "Senior Manager, HRBP (Global Transaction Banking)",
+      "matched_onet_code": "11-3111.00",
+      "matched_onet_title": "Compensation and Benefits Managers",
+      "similarity_score": 0.17568144288096338,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 37,
+      "bank": "Scotiabank",
+      "real_title": "Senior Manager, Agile Coach - HR Strategic Solutions",
+      "matched_onet_code": "13-1161.01",
+      "matched_onet_title": "Search Marketing Strategists",
+      "similarity_score": 0.2440959822883314,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 38,
+      "bank": "Scotiabank",
+      "real_title": "Director, Enterprise Communications",
+      "matched_onet_code": "15-1241.01",
+      "matched_onet_title": "Telecommunications Engineering Specialists",
+      "similarity_score": 0.44392896260877607,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 39,
+      "bank": "Scotiabank",
+      "real_title": "Manager, Business Insight - International Banking Analytics",
+      "matched_onet_code": "15-2051.01",
+      "matched_onet_title": "Business Intelligence Analysts",
+      "similarity_score": 0.39163452331224835,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 40,
+      "bank": "CIBC",
+      "real_title": "Director, Human Capital Strategies",
+      "matched_onet_code": "11-3121.00",
+      "matched_onet_title": "Human Resources Managers",
+      "similarity_score": 0.22372222696300553,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 41,
+      "bank": "CIBC",
+      "real_title": "Director, ECRM Adoption & Insights",
+      "matched_onet_code": "43-4171.00",
+      "matched_onet_title": "Receptionists and Information Clerks",
+      "similarity_score": 0.23171187863745887,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 42,
+      "bank": "CIBC",
+      "real_title": "Manager, Data Visualization & Analytics CAM",
+      "matched_onet_code": "15-2051.02",
+      "matched_onet_title": "Clinical Data Managers",
+      "similarity_score": 0.31516500475052406,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 43,
+      "bank": "CIBC",
+      "real_title": "Director, HR Advisory",
+      "matched_onet_code": "13-2052.00",
+      "matched_onet_title": "Personal Financial Advisors",
+      "similarity_score": 0.3518805808388705,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 44,
+      "bank": "CIBC",
+      "real_title": "Director, Talent Digital Solutions",
+      "matched_onet_code": "15-1299.06",
+      "matched_onet_title": "Digital Forensics Analysts",
+      "similarity_score": 0.32744180908255915,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 45,
+      "bank": "CIBC",
+      "real_title": "Senior Manager, Business Systems Analysis",
+      "matched_onet_code": "15-1211.00",
+      "matched_onet_title": "Computer Systems Analysts",
+      "similarity_score": 0.5164412111564031,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 46,
+      "bank": "CIBC",
+      "real_title": "Senior Director, Agile Capabilities",
+      "matched_onet_code": "11-3013.00",
+      "matched_onet_title": "Facilities Managers",
+      "similarity_score": 0.2910270716038023,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 47,
+      "bank": "CIBC",
+      "real_title": "Manager, Analytics CAM",
+      "matched_onet_code": "13-1081.02",
+      "matched_onet_title": "Logistics Analysts",
+      "similarity_score": 0.33910632583525974,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 48,
+      "bank": "CIBC",
+      "real_title": "Audit Manager, Validation Centre of Excellence",
+      "matched_onet_code": "41-3091.00",
+      "matched_onet_title": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+      "similarity_score": 0.19797964021490322,
+      "match_quality": "strong"
+    },
+    {
+      "posting_index": 49,
+      "bank": "CIBC",
+      "real_title": "Senior Consultant, Analytics",
+      "matched_onet_code": "13-1081.02",
+      "matched_onet_title": "Logistics Analysts",
+      "similarity_score": 0.18640067521197498,
+      "match_quality": "strong"
+    }
+  ],
+  "summary": {
+    "overall_match_rates": {
+      "strong": {
+        "count": 50,
+        "percentage": 100.0
+      },
+      "moderate": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "weak": {
+        "count": 0,
+        "percentage": 0.0
+      }
+    },
+    "match_rates_by_bank": {
+      "BMO": {
+        "total_postings": 10,
+        "strong": {
+          "count": 10,
+          "percentage": 100.0
+        },
+        "moderate": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "weak": {
+          "count": 0,
+          "percentage": 0.0
+        }
+      },
+      "CIBC": {
+        "total_postings": 10,
+        "strong": {
+          "count": 10,
+          "percentage": 100.0
+        },
+        "moderate": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "weak": {
+          "count": 0,
+          "percentage": 0.0
+        }
+      },
+      "RBC": {
+        "total_postings": 10,
+        "strong": {
+          "count": 10,
+          "percentage": 100.0
+        },
+        "moderate": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "weak": {
+          "count": 0,
+          "percentage": 0.0
+        }
+      },
+      "Scotiabank": {
+        "total_postings": 10,
+        "strong": {
+          "count": 10,
+          "percentage": 100.0
+        },
+        "moderate": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "weak": {
+          "count": 0,
+          "percentage": 0.0
+        }
+      },
+      "TD": {
+        "total_postings": 10,
+        "strong": {
+          "count": 10,
+          "percentage": 100.0
+        },
+        "moderate": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "weak": {
+          "count": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "top_10_best_matches": [
+      {
+        "posting_index": 16,
+        "bank": "RBC",
+        "real_title": "Senior Manager, Business Intelligence and Analytics",
+        "matched_onet_code": "15-2051.01",
+        "matched_onet_title": "Business Intelligence Analysts",
+        "similarity_score": 0.7591165840104587,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 23,
+        "bank": "TD",
+        "real_title": "Senior Manager, Business Intelligence",
+        "matched_onet_code": "15-2051.01",
+        "matched_onet_title": "Business Intelligence Analysts",
+        "similarity_score": 0.7476269049116692,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 45,
+        "bank": "CIBC",
+        "real_title": "Senior Manager, Business Systems Analysis",
+        "matched_onet_code": "15-1211.00",
+        "matched_onet_title": "Computer Systems Analysts",
+        "similarity_score": 0.5164412111564031,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 21,
+        "bank": "TD",
+        "real_title": "VP, Human Resources, Total Rewards Advisory",
+        "matched_onet_code": "11-3121.00",
+        "matched_onet_title": "Human Resources Managers",
+        "similarity_score": 0.49849426163727034,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 38,
+        "bank": "Scotiabank",
+        "real_title": "Director, Enterprise Communications",
+        "matched_onet_code": "15-1241.01",
+        "matched_onet_title": "Telecommunications Engineering Specialists",
+        "similarity_score": 0.44392896260877607,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 5,
+        "bank": "BMO",
+        "real_title": "Senior Manager, Data and Analytics",
+        "matched_onet_code": "15-2051.02",
+        "matched_onet_title": "Clinical Data Managers",
+        "similarity_score": 0.41586015882508043,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 39,
+        "bank": "Scotiabank",
+        "real_title": "Manager, Business Insight - International Banking Analytics",
+        "matched_onet_code": "15-2051.01",
+        "matched_onet_title": "Business Intelligence Analysts",
+        "similarity_score": 0.39163452331224835,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 2,
+        "bank": "BMO",
+        "real_title": "Director, Market Risk Insights",
+        "matched_onet_code": "13-1161.00",
+        "matched_onet_title": "Market Research Analysts and Marketing Specialists",
+        "similarity_score": 0.38744611635514825,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 18,
+        "bank": "RBC",
+        "real_title": "Senior Manager, Analytics & Measurement",
+        "matched_onet_code": "13-1111.00",
+        "matched_onet_title": "Management Analysts",
+        "similarity_score": 0.3792190717809652,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 19,
+        "bank": "RBC",
+        "real_title": "Manager, Business Performance & Analytics",
+        "matched_onet_code": "15-2051.01",
+        "matched_onet_title": "Business Intelligence Analysts",
+        "similarity_score": 0.3750846035890934,
+        "match_quality": "strong"
+      }
+    ],
+    "bottom_10_worst_matches": [
+      {
+        "posting_index": 30,
+        "bank": "Scotiabank",
+        "real_title": "Senior Manager, HR Strategic Solutions (Experience Design)",
+        "matched_onet_code": "11-1021.00",
+        "matched_onet_title": "General and Operations Managers",
+        "similarity_score": 0.21677471797316655,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 32,
+        "bank": "Scotiabank",
+        "real_title": "Director, Enterprise Strategy",
+        "matched_onet_code": "13-1161.01",
+        "matched_onet_title": "Search Marketing Strategists",
+        "similarity_score": 0.20966319186702148,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 31,
+        "bank": "Scotiabank",
+        "real_title": "Director, Insights & Analytics, IT Risk",
+        "matched_onet_code": "13-2099.04",
+        "matched_onet_title": "Fraud Examiners, Investigators and Analysts",
+        "similarity_score": 0.20439143085239783,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 33,
+        "bank": "Scotiabank",
+        "real_title": "Director, End User Experience & Optimization",
+        "matched_onet_code": "11-9199.09",
+        "matched_onet_title": "Wind Energy Operations Managers",
+        "similarity_score": 0.19842787812275528,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 48,
+        "bank": "CIBC",
+        "real_title": "Audit Manager, Validation Centre of Excellence",
+        "matched_onet_code": "41-3091.00",
+        "matched_onet_title": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        "similarity_score": 0.19797964021490322,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 20,
+        "bank": "TD",
+        "real_title": "Manager, Behavioural Insights",
+        "matched_onet_code": "11-1021.00",
+        "matched_onet_title": "General and Operations Managers",
+        "similarity_score": 0.19303543304048043,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 49,
+        "bank": "CIBC",
+        "real_title": "Senior Consultant, Analytics",
+        "matched_onet_code": "13-1081.02",
+        "matched_onet_title": "Logistics Analysts",
+        "similarity_score": 0.18640067521197498,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 22,
+        "bank": "TD",
+        "real_title": "Associate Vice President, NACO Analytics",
+        "matched_onet_code": "43-4051.00",
+        "matched_onet_title": "Customer Service Representatives",
+        "similarity_score": 0.1800834570831342,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 36,
+        "bank": "Scotiabank",
+        "real_title": "Senior Manager, HRBP (Global Transaction Banking)",
+        "matched_onet_code": "11-3111.00",
+        "matched_onet_title": "Compensation and Benefits Managers",
+        "similarity_score": 0.17568144288096338,
+        "match_quality": "strong"
+      },
+      {
+        "posting_index": 26,
+        "bank": "TD",
+        "real_title": "Directeur principal, Veille strat\u00e9gique",
+        "matched_onet_code": "43-6014.00",
+        "matched_onet_title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+        "similarity_score": 0.15931951145355208,
+        "match_quality": "strong"
+      }
+    ]
+  }
+}

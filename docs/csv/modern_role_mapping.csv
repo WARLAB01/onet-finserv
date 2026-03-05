@@ -1,0 +1,35 @@
+modern_role_title,best_fit_onet_soc_code,role_category,description
+AI/ML Engineer (Finance),15-2051.00,AI & Data,"Builds production ML models for trading, fraud detection, credit scoring. Requires Python, TensorFlow/PyTorch, cloud ML platforms."
+AI Governance / Responsible AI Lead,15-2051.00,AI & Data,"Oversees AI model fairness, bias testing, regulatory compliance (EU AI Act, SR 11-7, OCC model risk guidance)."
+Chief AI Officer,11-3021.00,AI & Data,C-suite role defining AI strategy. Emerged ~2024 at major banks. Reports to CEO/CTO.
+NLP/Conversational AI Engineer,15-2051.00,AI & Data,"Builds chatbots, document processing, sentiment analysis models for financial services."
+AI/ML Ops Engineer (MLOps),15-1244.00,AI & Data,"Deploys and monitors ML models in production. Manages ML pipelines, model versioning, drift detection."
+Quantitative Developer (Quant Dev),15-1252.00,AI & Data,"Implements pricing models, risk engines, and execution algorithms. C++/Python/Java."
+Quantitative Researcher,15-2041.00,AI & Data,"Develops alpha signals, statistical arbitrage models, and research frameworks."
+RPA Developer (Finance),15-1252.00,AI & Data,"Automates reconciliation, reporting, onboarding workflows using UiPath/Automation Anywhere/Power Automate."
+Data Engineer (Finance),15-1243.00,AI & Data,"Builds data pipelines for risk, regulatory reporting (CCAR, DFAST), and analytics platforms."
+FinTech Product Manager,11-2021.00,FinTech & Digital,Owns digital banking/payments product roadmaps. Bridges tech teams and business stakeholders.
+Crypto/Digital Assets Analyst,13-2051.00,FinTech & Digital,"Covers DeFi protocols, tokenization, stablecoins, digital asset custody. Emerging regulatory space."
+Blockchain Engineer,15-1299.07,FinTech & Digital,"Develops smart contracts, DLT infrastructure. New O*NET code, may lack full profile data."
+Digital Payments Specialist,13-2099.00,FinTech & Digital,"Manages payment rails: ACH, Fedwire, SWIFT, real-time payments (FedNow, RTP), ISO 20022 migration."
+Open Banking/API Strategist,15-1211.00,FinTech & Digital,"Manages third-party data sharing under open banking frameworks (US: CFPB 1033, Canada: open banking consultations)."
+Global Custody Operations Analyst,43-3031.00,International,"Manages cross-border securities safekeeping, settlement, corporate actions, proxy voting for global assets."
+Trade Settlement / Middle Office Analyst,43-3031.00,International,"Handles T+1/T+2 trade matching, fails management, SWIFT messaging, reconciliation across markets."
+Correspondent Banking Relationship Manager,41-3031.00,International,Manages nostro/vostro relationships with foreign banks. Critical for cross-border payments and trade finance.
+FATCA/CRS Compliance Analyst,13-1041.00,International,US FATCA + OECD Common Reporting Standard for cross-border tax information exchange.
+Sanctions Screening Analyst,13-2061.00,International,"Screens transactions against OFAC, EU, UN, OSFI sanctions lists. Manages alert investigation and escalation."
+Cross-Border Payments Specialist,13-2099.00,International,"Manages international wire transfers, FX settlement, correspondent banking, and payment compliance."
+Transfer Pricing Analyst,13-2011.00,International,Intercompany pricing for multinational financial services entities under OECD BEPS guidelines.
+International Tax Specialist,13-2011.00,International,"Treaty analysis, withholding tax, BEPS compliance, Pillar Two minimum tax implementation."
+Foreign Exchange (FX) Trader/Analyst,13-2051.00,International,Spot/forward/options FX for institutional clients. Manages FX risk and hedging strategies.
+Global Markets Operations,43-3031.00,International,"Post-trade processing for multi-market, multi-currency portfolios. DTCC, Euroclear, Clearstream interfaces."
+BSA/AML Investigator,13-2061.00,Compliance & Risk,"Files SARs with FinCEN/FINTRAC, investigates suspicious activity, manages case files."
+Model Risk Analyst,13-2054.00,Compliance & Risk,"Validates quantitative models per SR 11-7/OCC 2011-12. Reviews model assumptions, backtesting, outcomes analysis."
+Third-Party Risk Manager,13-1111.00,Compliance & Risk,"Assesses vendor risk per OCC guidance on third-party relationships. Due diligence, ongoing monitoring, exit planning."
+ESG/Sustainability Analyst,13-2051.00,Compliance & Risk,"SEC climate disclosure rules, ISSB standards, ESG rating integration into investment processes."
+Data Privacy Officer,13-1041.00,Compliance & Risk,"Manages compliance with CCPA, GDPR, PIPEDA (Canada), GLBA privacy requirements."
+RegTech Specialist,15-1211.00,Compliance & Risk,"Implements regulatory technology solutions for compliance automation, regulatory reporting, surveillance."
+Operational Resilience Manager,13-1111.00,Compliance & Risk,"Manages business continuity per DORA (EU), FCA/PRA (UK), OCC resilience expectations, OSFI (Canada)."
+Cloud Security Architect,15-1212.00,Compliance & Risk,"Cloud security for regulated environments. SOC 2, FedRAMP, OSFI B-13 (Canada) cloud guidelines."
+Financial Crime Intelligence Analyst,13-2061.00,Compliance & Risk,"Strategic intelligence on money laundering typologies, terrorist financing, proliferation finance."
+KYC/CDD Analyst,43-4141.00,Compliance & Risk,"Customer onboarding due diligence, PEP screening, beneficial ownership verification, periodic reviews."

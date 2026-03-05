@@ -1,0 +1,1299 @@
+onet_soc_code,title,example,commodity_code,commodity_title
+11-1011.00,Chief Executives,10-key calculators,44101809,Desktop calculator
+11-1011.00,Chief Executives,Desktop computers,43211507,Desktop computers
+11-1011.00,Chief Executives,Laptop computers,43211503,Notebook computers
+11-1011.00,Chief Executives,Personal computers,43211508,Personal computers
+11-1011.00,Chief Executives,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+11-1011.00,Chief Executives,Smartphones,43191501,Mobile phones
+11-1011.00,Chief Executives,Universal serial bus USB flash drives,43201813,High capacity removable media drives
+11-1011.03,Chief Sustainability Officers,10-key calculators,44101809,Desktop calculator
+11-1011.03,Chief Sustainability Officers,Computer data input scanners,43211711,Scanners
+11-1011.03,Chief Sustainability Officers,Desktop computers,43211507,Desktop computers
+11-1011.03,Chief Sustainability Officers,Handheld computers,43211715,Portable data input terminals
+11-1011.03,Chief Sustainability Officers,Laptop computers,43211503,Notebook computers
+11-1011.03,Chief Sustainability Officers,Multi-line telephone systems,43191507,Special purpose telephones
+11-1011.03,Chief Sustainability Officers,Personal computers,43211508,Personal computers
+11-1011.03,Chief Sustainability Officers,Photocopying equipment,44101501,Photocopiers
+11-1011.03,Chief Sustainability Officers,Smartphones,43191501,Mobile phones
+11-1011.03,Chief Sustainability Officers,Video teleconferencing systems,45111902,Videoconferencing systems
+11-1021.00,General and Operations Managers,10-key calculators,44101809,Desktop calculator
+11-1021.00,General and Operations Managers,Cell phones,43191501,Mobile phones
+11-1021.00,General and Operations Managers,Computer scanners,43211711,Scanners
+11-1021.00,General and Operations Managers,Credit card processing machines,43211702,Magnetic stripe readers and encoders
+11-1021.00,General and Operations Managers,Desktop computers,43211507,Desktop computers
+11-1021.00,General and Operations Managers,Digital cameras,45121504,Digital cameras
+11-1021.00,General and Operations Managers,Handtrucks,24101504,Hand trucks or accessories
+11-1021.00,General and Operations Managers,Humidity test chambers,41103418,Temperature and humidity walk in environmental chamber
+11-1021.00,General and Operations Managers,Laptop computers,43211503,Notebook computers
+11-1021.00,General and Operations Managers,Magnetic card readers,43211702,Magnetic stripe readers and encoders
+11-1021.00,General and Operations Managers,Personal computers,43211508,Personal computers
+11-1021.00,General and Operations Managers,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+11-1021.00,General and Operations Managers,Photocopying equipment,44101501,Photocopiers
+11-1021.00,General and Operations Managers,Point of sale POS systems,43211505,Point of sale POS terminal
+11-1021.00,General and Operations Managers,Profilometers,41114508,Surface testers
+11-1021.00,General and Operations Managers,Spectrometers,41115403,Spectrometers
+11-1021.00,General and Operations Managers,Surveillance cameras,46171610,Security cameras
+11-1021.00,General and Operations Managers,Vacuum test chambers,41103305,High vacuum equipment
+11-1031.00,Legislators,Computer laser printers,43212105,Laser printers
+11-1031.00,Legislators,Laptop computers,43211503,Notebook computers
+11-1031.00,Legislators,Tablet computers,43211509,Tablet computers
+11-1031.00,Legislators,Wireless desktop printers,43212105,Laser printers
+11-2021.00,Marketing Managers,Desktop computers,43211507,Desktop computers
+11-2021.00,Marketing Managers,Laser facsimile machines,44101508,Laser fax machine
+11-2021.00,Marketing Managers,Notebook computers,43211503,Notebook computers
+11-2021.00,Marketing Managers,Personal computers,43211508,Personal computers
+11-2021.00,Marketing Managers,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+11-2021.00,Marketing Managers,Photocopiers,44101501,Photocopiers
+11-2021.00,Marketing Managers,Scanners,43211711,Scanners
+11-2021.00,Marketing Managers,Tablet computers,43211509,Tablet computers
+11-2022.00,Sales Managers,Desktop computers,43211507,Desktop computers
+11-2022.00,Sales Managers,Notebook computers,43211503,Notebook computers
+11-2022.00,Sales Managers,Personal computers,43211508,Personal computers
+11-2022.00,Sales Managers,Scanners,43211711,Scanners
+11-2022.00,Sales Managers,Tablet computers,43211509,Tablet computers
+11-3013.00,Facilities Managers,10-key calculators,44101809,Desktop calculator
+11-3013.00,Facilities Managers,Desktop computers,43211507,Desktop computers
+11-3013.00,Facilities Managers,Laptop computers,43211503,Notebook computers
+11-3013.00,Facilities Managers,Laser facsimile machines,44101508,Laser fax machine
+11-3013.00,Facilities Managers,Mobile phones,43191501,Mobile phones
+11-3013.00,Facilities Managers,Multi-line telephone systems,43191507,Special purpose telephones
+11-3013.00,Facilities Managers,Notebook computers,43211503,Notebook computers
+11-3013.00,Facilities Managers,Personal computers,43211508,Personal computers
+11-3013.00,Facilities Managers,Photocopying equipment,44101501,Photocopiers
+11-3013.00,Facilities Managers,Scanners,43211711,Scanners
+11-3013.00,Facilities Managers,Tablet computers,43211509,Tablet computers
+11-3013.01,Security Managers,Approach detection systems,46171608,Motion detectors
+11-3013.01,Security Managers,Computer laser printers,43212105,Laser printers
+11-3013.01,Security Managers,Explosives detectors,46171635,Chemical agent detector
+11-3013.01,Security Managers,Fire alarm systems,46171604,Alarm systems
+11-3013.01,Security Managers,Keyless entry systems,46171619,Security or access control systems
+11-3013.01,Security Managers,Laptop computers,43211503,Notebook computers
+11-3013.01,Security Managers,Multiline telephone systems,43191507,Special purpose telephones
+11-3013.01,Security Managers,Personal computers,43211508,Personal computers
+11-3013.01,Security Managers,Physical access control systems,46171619,Security or access control systems
+11-3013.01,Security Managers,Security alarm systems,46171604,Alarm systems
+11-3013.01,Security Managers,Teleconferencing equipment,43221522,Teleconference equipment
+11-3013.01,Security Managers,Video surveillance systems,46171612,Video monitors
+11-3013.01,Security Managers,Videoconferencing equipment,45111902,Videoconferencing systems
+11-3021.00,Computer and Information Systems Managers,Access servers,43222625,Access servers
+11-3021.00,Computer and Information Systems Managers,Computer servers,43211501,Computer servers
+11-3021.00,Computer and Information Systems Managers,Computer tool kits,27113203,Computer tool kits
+11-3021.00,Computer and Information Systems Managers,File servers,43211501,Computer servers
+11-3021.00,Computer and Information Systems Managers,Industry standard architecture/peripheral component interconnect ISA/PCI cards,43201407,Peripheral controller cards
+11-3021.00,Computer and Information Systems Managers,Inkjet printers,43212104,Inkjet printers
+11-3021.00,Computer and Information Systems Managers,Internet Information Services IIS Servers,43211501,Computer servers
+11-3021.00,Computer and Information Systems Managers,Laser facsimile machines,44101508,Laser fax machine
+11-3021.00,Computer and Information Systems Managers,Laser printers,43212105,Laser printers
+11-3021.00,Computer and Information Systems Managers,Mainframe computers,43211512,Mainframe computers
+11-3021.00,Computer and Information Systems Managers,Mid-range computers,43211501,Computer servers
+11-3021.00,Computer and Information Systems Managers,Minicomputers,43211501,Computer servers
+11-3021.00,Computer and Information Systems Managers,Netware servers,43211501,Computer servers
+11-3021.00,Computer and Information Systems Managers,Network analyzers,41113711,Network analyzers
+11-3021.00,Computer and Information Systems Managers,Network interface cards NIC,43201404,Network interface cards
+11-3021.00,Computer and Information Systems Managers,Network routers,43222609,Network routers
+11-3021.00,Computer and Information Systems Managers,Network switches,43222612,Network switches
+11-3021.00,Computer and Information Systems Managers,Personal computers,43211508,Personal computers
+11-3021.00,Computer and Information Systems Managers,Photocopiers,44101501,Photocopiers
+11-3021.00,Computer and Information Systems Managers,Print servers,43201537,Print servers
+11-3021.00,Computer and Information Systems Managers,Punchdown tools,27111505,Punches or nail sets or drifts
+11-3021.00,Computer and Information Systems Managers,Robot automation tool,43222627,Integrated services digital network ISDN access devices
+11-3021.00,Computer and Information Systems Managers,Screwdrivers,27111701,Screwdrivers
+11-3021.00,Computer and Information Systems Managers,Storage servers,43211501,Computer servers
+11-3021.00,Computer and Information Systems Managers,Teleconferencing equipment,43221522,Teleconference equipment
+11-3021.00,Computer and Information Systems Managers,Web servers,43211501,Computer servers
+11-3021.00,Computer and Information Systems Managers,Workstations,43211502,High end computer servers
+11-3031.00,Financial Managers,10-key calculators,44101809,Desktop calculator
+11-3031.00,Financial Managers,Desktop computers,43211507,Desktop computers
+11-3031.00,Financial Managers,Notebook computers,43211503,Notebook computers
+11-3031.00,Financial Managers,Personal computers,43211508,Personal computers
+11-3031.00,Financial Managers,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+11-3031.00,Financial Managers,Scanners,43211711,Scanners
+11-3031.00,Financial Managers,Tablet computers,43211509,Tablet computers
+11-3031.01,Treasurers and Controllers,10-key calculators,44101809,Desktop calculator
+11-3031.01,Treasurers and Controllers,Desktop computers,43211507,Desktop computers
+11-3031.01,Treasurers and Controllers,Notebook computers,43211503,Notebook computers
+11-3031.01,Treasurers and Controllers,Personal computers,43211508,Personal computers
+11-3031.01,Treasurers and Controllers,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+11-3031.01,Treasurers and Controllers,Tablet computers,43211509,Tablet computers
+11-3031.03,Investment Fund Managers,Desktop computers,43211507,Desktop computers
+11-3031.03,Investment Fund Managers,Laptop computers,43211503,Notebook computers
+11-3031.03,Investment Fund Managers,Multiline telephone systems,43191507,Special purpose telephones
+11-3031.03,Investment Fund Managers,Personal computers,43211508,Personal computers
+11-3031.03,Investment Fund Managers,Teleconferencing equipment,43221522,Teleconference equipment
+11-3031.03,Investment Fund Managers,Videoconferencing equipment,45111902,Videoconferencing systems
+11-3111.00,Compensation and Benefits Managers,10-key calculators,44101809,Desktop calculator
+11-3111.00,Compensation and Benefits Managers,Desktop computers,43211507,Desktop computers
+11-3111.00,Compensation and Benefits Managers,Laptop computers,43211503,Notebook computers
+11-3111.00,Compensation and Benefits Managers,Liquid crystal display LCD video projectors,45111614,Liquid crystal display projector
+11-3111.00,Compensation and Benefits Managers,Notebook computers,43211503,Notebook computers
+11-3111.00,Compensation and Benefits Managers,Optical disk drives,43201811,Read write digital versatile disc DVD
+11-3111.00,Compensation and Benefits Managers,Personal computers,43211508,Personal computers
+11-3111.00,Compensation and Benefits Managers,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+11-3111.00,Compensation and Benefits Managers,Photocopying equipment,44101501,Photocopiers
+11-3111.00,Compensation and Benefits Managers,Scanners,43211711,Scanners
+11-3111.00,Compensation and Benefits Managers,Tablet computers,43211509,Tablet computers
+11-3111.00,Compensation and Benefits Managers,Universal serial bus USB flash drives,43201813,High capacity removable media drives
+11-3121.00,Human Resources Managers,Audio recording equipment,46171621,Surveillance video or audio recorders
+11-3121.00,Human Resources Managers,Desktop computers,43211507,Desktop computers
+11-3121.00,Human Resources Managers,Notebook computers,43211503,Notebook computers
+11-3121.00,Human Resources Managers,Personal computers,43211508,Personal computers
+11-3121.00,Human Resources Managers,Scanners,43211711,Scanners
+11-3131.00,Training and Development Managers,Desktop computers,43211507,Desktop computers
+11-3131.00,Training and Development Managers,Laptop computers,43211503,Notebook computers
+11-3131.00,Training and Development Managers,Liquid crystal display LCD video projectors,45111614,Liquid crystal display projector
+11-3131.00,Training and Development Managers,MP3 players,52161543,MP3 players or recorders
+11-3131.00,Training and Development Managers,Personal computers,43211508,Personal computers
+11-3131.00,Training and Development Managers,Universal serial bus USB flash drives,43201813,High capacity removable media drives
+11-3131.00,Training and Development Managers,Videoconferencing equipment,45111902,Videoconferencing systems
+11-9199.01,Regulatory Affairs Managers,Computer laser printers,43212105,Laser printers
+11-9199.01,Regulatory Affairs Managers,Desktop computers,43211507,Desktop computers
+11-9199.01,Regulatory Affairs Managers,Laptop computers,43211503,Notebook computers
+11-9199.01,Regulatory Affairs Managers,Laser facsimile machines,44101508,Laser fax machine
+11-9199.01,Regulatory Affairs Managers,Multi-line telephone systems,43191507,Special purpose telephones
+11-9199.01,Regulatory Affairs Managers,Personal computers,43211508,Personal computers
+11-9199.01,Regulatory Affairs Managers,Photocopying equipment,44101501,Photocopiers
+11-9199.02,Compliance Managers,Computer laser printers,43212105,Laser printers
+11-9199.02,Compliance Managers,Desktop computers,43211507,Desktop computers
+11-9199.02,Compliance Managers,Laptop computers,43211503,Notebook computers
+11-9199.02,Compliance Managers,Laser facsimile machines,44101508,Laser fax machine
+11-9199.02,Compliance Managers,Multi-line telephone systems,43191507,Special purpose telephones
+11-9199.02,Compliance Managers,Personal computers,43211508,Personal computers
+11-9199.02,Compliance Managers,Photocopying equipment,44101501,Photocopiers
+11-9199.08,Loss Prevention Managers,Closed circuit television CCTV monitoring systems,46171622,Closed circuit television CCTV system
+11-9199.08,Loss Prevention Managers,Fire alarm monitoring systems,46182504,Fire alarm control panel
+11-9199.08,Loss Prevention Managers,Laptop computers,43211503,Notebook computers
+11-9199.08,Loss Prevention Managers,Multiline telephone systems,43191507,Special purpose telephones
+11-9199.08,Loss Prevention Managers,Personal computers,43211508,Personal computers
+11-9199.08,Loss Prevention Managers,Physical access control systems,46171619,Security or access control systems
+11-9199.08,Loss Prevention Managers,Security alarm systems,46171604,Alarm systems
+11-9199.08,Loss Prevention Managers,Video surveillance systems,46171612,Video monitors
+11-9199.09,Wind Energy Operations Managers,Adjustable widemouth pliers,27112107,Adjustable widemouth pliers
+11-9199.09,Wind Energy Operations Managers,Adjustable wrenches,27111707,Adjustable wrenches
+11-9199.09,Wind Energy Operations Managers,Amp clamp meters,41113601,Ammeters
+11-9199.09,Wind Energy Operations Managers,Desktop computers,43211507,Desktop computers
+11-9199.09,Wind Energy Operations Managers,Digital calipers,41111621,Calipers
+11-9199.09,Wind Energy Operations Managers,Digital micrometers,41111601,Micrometers
+11-9199.09,Wind Energy Operations Managers,Digital oscilloscopes,41113638,Oscilloscopes
+11-9199.09,Wind Energy Operations Managers,Fall arrest systems,46182306,Safety harnesses or belts
+11-9199.09,Wind Energy Operations Managers,Field forklifts,24101603,Forklifts
+11-9199.09,Wind Energy Operations Managers,Hard hats,46181701,Hard hats
+11-9199.09,Wind Energy Operations Managers,Hydraulic torque machines,27112720,Torque tools
+11-9199.09,Wind Energy Operations Managers,Infrared thermography cameras,41115321,Infrared imagers
+11-9199.09,Wind Energy Operations Managers,Laptop computers,43211503,Notebook computers
+11-9199.09,Wind Energy Operations Managers,Laser facsimile machines,44101508,Laser fax machine
+11-9199.09,Wind Energy Operations Managers,Lubricant oil sampling kits,41113320,Lubricating oil testing kit
+11-9199.09,Wind Energy Operations Managers,Manual torque wrenches,27111715,Torque wrenches
+11-9199.09,Wind Energy Operations Managers,Megohmmeters,41113628,Megohmmeters
+11-9199.09,Wind Energy Operations Managers,Mobile radios,43191510,Two way radios
+11-9199.09,Wind Energy Operations Managers,Multi-line telephone systems,43191507,Special purpose telephones
+11-9199.09,Wind Energy Operations Managers,Personal computers,43211508,Personal computers
+11-9199.09,Wind Energy Operations Managers,Phillips head screwdrivers,27111701,Screwdrivers
+11-9199.09,Wind Energy Operations Managers,Photocopying equipment,44101501,Photocopiers
+11-9199.09,Wind Energy Operations Managers,Programmable logic controllers PLC,32101628,Microcontrollers
+11-9199.09,Wind Energy Operations Managers,Protective ear muffs,46181902,Acoustic ear muffs or defenders
+11-9199.09,Wind Energy Operations Managers,Recording anemometers,41114401,Anemometers
+11-9199.09,Wind Energy Operations Managers,Rigging equipment,24101611,Slings
+11-9199.09,Wind Energy Operations Managers,Safety glasses,46181802,Safety glasses
+11-9199.09,Wind Energy Operations Managers,Safety line evacuation kits,46191609,Fire escape equipment
+11-9199.09,Wind Energy Operations Managers,Straight screwdrivers,27111701,Screwdrivers
+11-9199.09,Wind Energy Operations Managers,Tower cranes,24101623,Tower cranes
+11-9199.09,Wind Energy Operations Managers,Vibration analyis equipment,41114624,Vibration testers
+11-9199.09,Wind Energy Operations Managers,Voltage testers,41113637,Voltage or current meters
+11-9199.10,Wind Energy Development Managers,Barometric pressure sensors,41114402,Barometers
+11-9199.10,Wind Energy Development Managers,Cup anemometers,41114401,Anemometers
+11-9199.10,Wind Energy Development Managers,Dataloggers,43211715,Portable data input terminals
+11-9199.10,Wind Energy Development Managers,Desktop computers,43211507,Desktop computers
+11-9199.10,Wind Energy Development Managers,Digital still cameras,45121504,Digital cameras
+11-9199.10,Wind Energy Development Managers,Digital video cameras,45121516,Digital camcorders or video cameras
+11-9199.10,Wind Energy Development Managers,Electronic temperature sensors,41112105,Temperature transmitters
+11-9199.10,Wind Energy Development Managers,Handheld global positioning system GPS units,52161518,Global positioning system GPS receiver
+11-9199.10,Wind Energy Development Managers,Laptop computers,43211503,Notebook computers
+11-9199.10,Wind Energy Development Managers,Personal computers,43211508,Personal computers
+11-9199.10,Wind Energy Development Managers,Portable meteorological stations,41114410,Weather stations
+11-9199.10,Wind Energy Development Managers,Propeller anemometers,41114401,Anemometers
+11-9199.10,Wind Energy Development Managers,Pyranometers,41114407,Solar radiation surface observing apparatus
+11-9199.10,Wind Energy Development Managers,Recording anemometers,41114401,Anemometers
+11-9199.10,Wind Energy Development Managers,Soil samplers,41113909,Soil core sampling apparatus
+11-9199.10,Wind Energy Development Managers,Wind vanes,41114409,Wind surface observing apparatus
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Computer data input scanners,43211711,Scanners
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Desktop computers,43211507,Desktop computers
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Digital cameras,45121504,Digital cameras
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Global positioning system GPS receivers,52161518,Global positioning system GPS receiver
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Laptop computers,43211503,Notebook computers
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Laser facsimile machines,44101508,Laser fax machine
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Multi-line telephone systems,43191507,Special purpose telephones
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Personal computers,43211508,Personal computers
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Photocopying equipment,44101501,Photocopiers
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Subcentimeter global positioning system GPS units,52161518,Global positioning system GPS receiver
+13-1041.00,Compliance Officers,Barcode scanners,43211701,Bar code reader equipment
+13-1041.00,Compliance Officers,Desktop computers,43211507,Desktop computers
+13-1041.00,Compliance Officers,Digital cameras,45121504,Digital cameras
+13-1041.00,Compliance Officers,Document scanners,43211711,Scanners
+13-1041.00,Compliance Officers,Electric typewriters,44102602,Typewriters
+13-1041.00,Compliance Officers,Facial recognition systems,43211714,Biometric identification equipment
+13-1041.00,Compliance Officers,Fingerprint capture devices,43211714,Biometric identification equipment
+13-1041.00,Compliance Officers,Fingerprint recognition systems,43211714,Biometric identification equipment
+13-1041.00,Compliance Officers,Iris recognition systems,43211714,Biometric identification equipment
+13-1041.00,Compliance Officers,License or identification card printers,43212110,Multi function printers
+13-1041.00,Compliance Officers,Magnetic stripe readers,43211702,Magnetic stripe readers and encoders
+13-1041.00,Compliance Officers,Magnifying glasses,41111713,Magnifiers
+13-1041.00,Compliance Officers,Point of sale POS receipt printers,43212112,Point of sale POS receipt printers
+13-1041.00,Compliance Officers,Snellen eye charts,42183001,Eye charts or vision cards
+13-1041.00,Compliance Officers,Testing workstations,43211510,Mainframe console or dumb terminals
+13-1041.00,Compliance Officers,Ultraviolet UV lights,39101616,Ultraviolet UV lamps
+13-1041.00,Compliance Officers,Vision screening equipment,42183034,Vision testing stereoscopes
+13-1041.01,Environmental Compliance Inspectors,Aluminum ladders,30191501,Ladders
+13-1041.01,Environmental Compliance Inspectors,Atmosphere monitors,41104008,Air samplers or collectors
+13-1041.01,Environmental Compliance Inspectors,Bacon bomb samplers,41104004,Sample preparation bombs
+13-1041.01,Environmental Compliance Inspectors,Benthic grab samplers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Bladder pumps,40151520,Sampling pumps
+13-1041.01,Environmental Compliance Inspectors,Bottom fill bailers,41104005,Laboratory bailers
+13-1041.01,Environmental Compliance Inspectors,Box corers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Bucket augers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Centrifugal water sampling pumps,40151520,Sampling pumps
+13-1041.01,Environmental Compliance Inspectors,Chlorine samplers,41113117,Single gas monitors
+13-1041.01,Environmental Compliance Inspectors,Chlorophyll-a probes,41113002,Chemiluminescence or bioluminescence analyzers
+13-1041.01,Environmental Compliance Inspectors,Colorimetric field sampling devices,41115318,Colorimeters
+13-1041.01,Environmental Compliance Inspectors,Composite liquid waste samplers COLIWASA,41104006,Coliwasas
+13-1041.01,Environmental Compliance Inspectors,Conductance meters,41115609,Conductivity meters
+13-1041.01,Environmental Compliance Inspectors,Continuous flame ionization detectors FID,41113004,Flame ionization analyzers
+13-1041.01,Environmental Compliance Inspectors,Continuous water quality monitors,41113319,Water analyzers
+13-1041.01,Environmental Compliance Inspectors,Dataloggers,43211715,Portable data input terminals
+13-1041.01,Environmental Compliance Inspectors,Desktop computers,43211507,Desktop computers
+13-1041.01,Environmental Compliance Inspectors,Differential photometers,41115311,Photometer
+13-1041.01,Environmental Compliance Inspectors,Dissolved oxygen probes,41115611,Dissolved oxygen meters
+13-1041.01,Environmental Compliance Inspectors,Double check valve bailers,41104005,Laboratory bailers
+13-1041.01,Environmental Compliance Inspectors,Ekman grab samplers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Enzyme immunoassay kits,41113309,Enzyme analyzers
+13-1041.01,Environmental Compliance Inspectors,Extractive Fourier transform infrared FTIR spectrometers,41115408,Infrared spectrometers
+13-1041.01,Environmental Compliance Inspectors,Flowmeters,41112501,Flowmeters
+13-1041.01,Environmental Compliance Inspectors,Fuel fluorescence detectors FFD,41113105,Hydrocarbons analyzers or detectors
+13-1041.01,Environmental Compliance Inspectors,Graphite furnace atomic absorption GFAA spectrometers,41115407,Atomic absorption AA spectrometers
+13-1041.01,Environmental Compliance Inspectors,Gravity corers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Ground penetrating radar GPR,41115201,Radarbased surveillance systems
+13-1041.01,Environmental Compliance Inspectors,Groundwater sampling peristaltic pumps,41105102,Peristaltic pumps
+13-1041.01,Environmental Compliance Inspectors,Hand corers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Hand sampling pumps,40151506,Hand pumps
+13-1041.01,Environmental Compliance Inspectors,Headspace vials,41121806,Laboratory vials
+13-1041.01,Environmental Compliance Inspectors,Helium-neon lasers,41115307,Lasers
+13-1041.01,Environmental Compliance Inspectors,Hydraulic vibracorers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Inductively coupled plasma ICP spectrophotometers,41115411,Inductively coupled plasma ICP spectrometers
+13-1041.01,Environmental Compliance Inspectors,Infrared IR spectrometers,41115408,Infrared spectrometers
+13-1041.01,Environmental Compliance Inspectors,Interferometers,41115306,Interferometers
+13-1041.01,Environmental Compliance Inspectors,Ion selective electrode ISE testers,41115606,Ion selective electrode ISE meters
+13-1041.01,Environmental Compliance Inspectors,Kemmerer depth samplers,41104007,Water samplers
+13-1041.01,Environmental Compliance Inspectors,Laboratory analytical balances,41111517,Analytical balances
+13-1041.01,Environmental Compliance Inspectors,Laboratory dropping pipettes,41121513,Dropping pipettes
+13-1041.01,Environmental Compliance Inspectors,Laptop computers,43211503,Notebook computers
+13-1041.01,Environmental Compliance Inspectors,Laser-induced breakdown spectrometers LIBS,41115403,Spectrometers
+13-1041.01,Environmental Compliance Inspectors,Laser-induced fluorescence LIF instruments,41113105,Hydrocarbons analyzers or detectors
+13-1041.01,Environmental Compliance Inspectors,Liquid chromatographs LC,41115705,Liquid chromatographs
+13-1041.01,Environmental Compliance Inspectors,Liquid grab samplers,41104007,Water samplers
+13-1041.01,Environmental Compliance Inspectors,Magnetic locators,41113806,Magnetometer geophysical instruments
+13-1041.01,Environmental Compliance Inspectors,Mass spectrometers,41115404,Mass spectrometers
+13-1041.01,Environmental Compliance Inspectors,Measuring cylinders,41121805,Laboratory graduated cylinders
+13-1041.01,Environmental Compliance Inspectors,Membrane interface probes MIP,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Mercury vapor analyzers,41113117,Single gas monitors
+13-1041.01,Environmental Compliance Inspectors,Mobile cone penetrometer MCP systems,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Optical beamsplitting devices,31242201,Optical beamsplitters
+13-1041.01,Environmental Compliance Inspectors,Passive diffusion bag PDB samplers,41104007,Water samplers
+13-1041.01,Environmental Compliance Inspectors,pH indicators,41115603,pH meters
+13-1041.01,Environmental Compliance Inspectors,Photoionization detectors PID,41113005,Ion analyzers
+13-1041.01,Environmental Compliance Inspectors,Piezoelectric sensors,41112101,Piezo electric crystals
+13-1041.01,Environmental Compliance Inspectors,Ponar dredge samplers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Pond samplers,41104007,Water samplers
+13-1041.01,Environmental Compliance Inspectors,Portable gas chromatographs GC,41115703,Gas chromatographs
+13-1041.01,Environmental Compliance Inspectors,Portable mass spectrometers MS,41115404,Mass spectrometers
+13-1041.01,Environmental Compliance Inspectors,Portable two way radios,43191510,Two way radios
+13-1041.01,Environmental Compliance Inspectors,Power augers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Progressive cavity sampling pumps,40151553,Progressive cavity pumps
+13-1041.01,Environmental Compliance Inspectors,Reciprocating piston sampling pumps,40151557,Rotating piston pumps
+13-1041.01,Environmental Compliance Inspectors,Rotary hammer systems,20111608,Striking hammers
+13-1041.01,Environmental Compliance Inspectors,Russian peat borers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Sample bottles,41104017,Sample holders
+13-1041.01,Environmental Compliance Inspectors,Sample collection chambers,41104017,Sample holders
+13-1041.01,Environmental Compliance Inspectors,Sampling triers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Sand corers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Scaffolding,30191502,Scaffolding
+13-1041.01,Environmental Compliance Inspectors,Sediment sieves,41105003,Test sieves
+13-1041.01,Environmental Compliance Inspectors,Shelby tube samplers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Specific conductance probes,41115609,Conductivity meters
+13-1041.01,Environmental Compliance Inspectors,Spectrophotometers,41115406,Spectrophotometers
+13-1041.01,Environmental Compliance Inspectors,Split core samplers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Split spoon samplers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Suction-lift pumps,41105102,Peristaltic pumps
+13-1041.01,Environmental Compliance Inspectors,Surface acoustic wave sensors SAWS,41111939,Acoustic sensors
+13-1041.01,Environmental Compliance Inspectors,Syringe pumps,41105104,Syringe pumps
+13-1041.01,Environmental Compliance Inspectors,Thief samplers,41104005,Laboratory bailers
+13-1041.01,Environmental Compliance Inspectors,Total petroleum hydrocarbon TPH analyzers,41113105,Hydrocarbons analyzers or detectors
+13-1041.01,Environmental Compliance Inspectors,Turbidity probes,47101516,Turbidimeters
+13-1041.01,Environmental Compliance Inspectors,Ultraviolet fluorescence UVF test kits,41113105,Hydrocarbons analyzers or detectors
+13-1041.01,Environmental Compliance Inspectors,Van Dorn samplers,41104007,Water samplers
+13-1041.01,Environmental Compliance Inspectors,Van Veen grab samplers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Volatile organic compound VOC measurement devices,41113315,Organic carbon analyzers
+13-1041.01,Environmental Compliance Inspectors,Waste pile samplers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,Wastewater samplers,41104007,Water samplers
+13-1041.01,Environmental Compliance Inspectors,Water quality data sondes,41113319,Water analyzers
+13-1041.01,Environmental Compliance Inspectors,Water sampling gear pumps,40151551,Gear pumps
+13-1041.01,Environmental Compliance Inspectors,Weighted bottle samplers,41104007,Water samplers
+13-1041.01,Environmental Compliance Inspectors,Wheaton dip samplers,41104007,Water samplers
+13-1041.01,Environmental Compliance Inspectors,Wireline samplers,41113909,Soil core sampling apparatus
+13-1041.01,Environmental Compliance Inspectors,X ray fluorescence XRF spectrometers,41115401,Spectrofluorimeters or fluorimeters
+13-1041.03,Equal Opportunity Representatives and Officers,10-key calculators,44101809,Desktop calculator
+13-1041.03,Equal Opportunity Representatives and Officers,Desktop computers,43211507,Desktop computers
+13-1041.03,Equal Opportunity Representatives and Officers,Laptop computers,43211503,Notebook computers
+13-1041.03,Equal Opportunity Representatives and Officers,Multi-line telephone systems,43191507,Special purpose telephones
+13-1041.03,Equal Opportunity Representatives and Officers,Personal computers,43211508,Personal computers
+13-1041.03,Equal Opportunity Representatives and Officers,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+13-1041.04,Government Property Inspectors and Investigators,10-key calculators,44101809,Desktop calculator
+13-1041.04,Government Property Inspectors and Investigators,Desktop computers,43211507,Desktop computers
+13-1041.04,Government Property Inspectors and Investigators,Laptop computers,43211503,Notebook computers
+13-1041.04,Government Property Inspectors and Investigators,Multi-line telephone systems,43191507,Special purpose telephones
+13-1041.04,Government Property Inspectors and Investigators,Personal computers,43211508,Personal computers
+13-1041.04,Government Property Inspectors and Investigators,Radio frequency identification RFID scanners,52161522,Radio frequency scanners
+13-1041.04,Government Property Inspectors and Investigators,Tablet computers,43211509,Tablet computers
+13-1041.06,Coroners,35 millimeter cameras,45121501,Still cameras
+13-1041.06,Coroners,Autopsy bone saws,42261512,Autopsy saws
+13-1041.06,Coroners,Autopsy evidence collection kits,42261904,Biological evidence collection kits
+13-1041.06,Coroners,Autopsy fluid collection vacuum aspirators,42261610,Autopsy fluid collection vacuum aspirators or tubing
+13-1041.06,Coroners,Autopsy knives,42261505,Autopsy knives or blades
+13-1041.06,Coroners,Autopsy saws,42261512,Autopsy saws
+13-1041.06,Coroners,Autopsy scissors,42261501,Autopsy scissors
+13-1041.06,Coroners,Binocular light compound microscopes,41111709,Binocular light compound microscopes
+13-1041.06,Coroners,Bone cutters,42261512,Autopsy saws
+13-1041.06,Coroners,Bone dust collectors,42261601,Bone dust collectors
+13-1041.06,Coroners,Cadaver lifts,42261809,Cadaver lifter or transfer devices
+13-1041.06,Coroners,Desktop computers,43211507,Desktop computers
+13-1041.06,Coroners,Dictation equipment,44102605,Dictation machines
+13-1041.06,Coroners,Digital autopsy scales,42261606,Autopsy hanging scales
+13-1041.06,Coroners,Digital cameras,45121504,Digital cameras
+13-1041.06,Coroners,Digital video cameras,45121516,Digital camcorders or video cameras
+13-1041.06,Coroners,Dissecting knives,42261505,Autopsy knives or blades
+13-1041.06,Coroners,Dissection forceps,42261502,Autopsy dissection forceps for general use
+13-1041.06,Coroners,Dissection scissors,42261501,Autopsy scissors
+13-1041.06,Coroners,Enterotomes,42261501,Autopsy scissors
+13-1041.06,Coroners,Floor scales,41111509,Floor or platform scales
+13-1041.06,Coroners,Laptop computers,43211503,Notebook computers
+13-1041.06,Coroners,Microscope slides,41122601,Microscope slides
+13-1041.06,Coroners,Personal computers,43211508,Personal computers
+13-1041.06,Coroners,Portable x ray machines,42201815,Medical x ray units for general diagnostic use
+13-1041.06,Coroners,Postmortem blood drawing syringes,42261903,Postmortem blood detection kits or supplies
+13-1041.06,Coroners,Postmortem fingerprint equipment,42261901,Postmortem fingerprint or impression materials
+13-1041.06,Coroners,Postmortem suturing needles,42261508,Postmortem needles
+13-1041.06,Coroners,Protective coveralls,42131601,Medical staff aprons or bibs
+13-1041.06,Coroners,Protective eye shields,46181702,Facial shields
+13-1041.06,Coroners,Rib cutters,42261512,Autopsy saws
+13-1041.06,Coroners,Skull chisels,42261506,Autopsy chisels or osteotomes
+13-1041.06,Coroners,Specimen collection containers,42261607,Autopsy specimen bags or containers
+13-1041.06,Coroners,Specimen scales,42261606,Autopsy hanging scales
+13-1041.06,Coroners,Staining dishes,41121810,Laboratory staining dishes or jars
+13-1041.06,Coroners,Stryker saws,42261512,Autopsy saws
+13-1041.06,Coroners,Surgical gloves,42132205,Surgical gloves
+13-1041.06,Coroners,Surgical masks,42131713,Surgical isolation or surgical masks
+13-1041.06,Coroners,Surgical scalpels,42291613,Surgical scalpels or knives or blades or trephines
+13-1041.06,Coroners,Tabletop centrifuges,41103903,Benchtop centrifuges
+13-1041.06,Coroners,Toothed forceps,42261502,Autopsy dissection forceps for general use
+13-1041.06,Coroners,Triple beam balances,41111512,Triple beam balances
+13-1041.07,Regulatory Affairs Specialists,Computer data input scanners,43211711,Scanners
+13-1041.07,Regulatory Affairs Specialists,Desktop computers,43211507,Desktop computers
+13-1041.07,Regulatory Affairs Specialists,Laptop computers,43211503,Notebook computers
+13-1041.07,Regulatory Affairs Specialists,Laser facsimile machines,44101508,Laser fax machine
+13-1041.07,Regulatory Affairs Specialists,Multi-line telephone systems,43191507,Special purpose telephones
+13-1041.07,Regulatory Affairs Specialists,Personal computers,43211508,Personal computers
+13-1041.07,Regulatory Affairs Specialists,Photocopying equipment,44101501,Photocopiers
+13-1041.08,Customs Brokers,Computer data input scanners,43211711,Scanners
+13-1041.08,Customs Brokers,Desktop computers,43211507,Desktop computers
+13-1041.08,Customs Brokers,Laser facsimile machines,44101508,Laser fax machine
+13-1041.08,Customs Brokers,Multiline telephone systems,43191507,Special purpose telephones
+13-1041.08,Customs Brokers,Personal computers,43211508,Personal computers
+13-1041.08,Customs Brokers,Tablet computers,43211509,Tablet computers
+13-1051.00,Cost Estimators,Desktop computers,43211507,Desktop computers
+13-1051.00,Cost Estimators,Notebook computers,43211503,Notebook computers
+13-1051.00,Cost Estimators,Personal computers,43211508,Personal computers
+13-1051.00,Cost Estimators,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+13-1051.00,Cost Estimators,Scanners,43211711,Scanners
+13-1051.00,Cost Estimators,Tablet computers,43211509,Tablet computers
+13-1071.00,Human Resources Specialists,10-key calculators,44101809,Desktop calculator
+13-1071.00,Human Resources Specialists,Computer scanners,43211711,Scanners
+13-1071.00,Human Resources Specialists,Desktop computers,43211507,Desktop computers
+13-1071.00,Human Resources Specialists,Digital audio recorders,52161535,Digital voice recorders
+13-1071.00,Human Resources Specialists,Digital video disk DVD players,52161516,Digital video disk players or recorders
+13-1071.00,Human Resources Specialists,Laptop computers,43211503,Notebook computers
+13-1071.00,Human Resources Specialists,Laser facsimile machines,44101508,Laser fax machine
+13-1071.00,Human Resources Specialists,Liquid crystal display LCD projectors,45111614,Liquid crystal display projector
+13-1071.00,Human Resources Specialists,Multi-line telephone systems,43191507,Special purpose telephones
+13-1071.00,Human Resources Specialists,Office inkjet printers,43212104,Inkjet printers
+13-1071.00,Human Resources Specialists,Personal computers,43211508,Personal computers
+13-1071.00,Human Resources Specialists,Photocopying equipment,44101501,Photocopiers
+13-1071.00,Human Resources Specialists,Video projectors,45111609,Multimedia projectors
+13-1071.00,Human Resources Specialists,Web conferencing cameras,45121506,Video conference cameras
+13-1075.00,Labor Relations Specialists,Digital copiers,44101501,Photocopiers
+13-1075.00,Labor Relations Specialists,Handheld calculators,44101807,Pocket calculator
+13-1075.00,Labor Relations Specialists,Image scanners,43211711,Scanners
+13-1075.00,Labor Relations Specialists,Laptop computers,43211503,Notebook computers
+13-1075.00,Labor Relations Specialists,Laser facsimile machines,44101508,Laser fax machine
+13-1075.00,Labor Relations Specialists,Office inkjet printers,43212104,Inkjet printers
+13-1075.00,Labor Relations Specialists,Personal computers,43211508,Personal computers
+13-1081.00,Logisticians,Desktop computers,43211507,Desktop computers
+13-1081.00,Logisticians,Laptop computers,43211503,Notebook computers
+13-1081.00,Logisticians,Liquid crystal display LCD video projectors,45111614,Liquid crystal display projector
+13-1081.00,Logisticians,Personal computer platforms,43211508,Personal computers
+13-1081.00,Logisticians,Personal computers,43211508,Personal computers
+13-1081.00,Logisticians,Teradyne Catalyst,41113706,Semiconductor testers
+13-1081.00,Logisticians,Teradyne J750 testers,41113706,Semiconductor testers
+13-1081.00,Logisticians,Universal serial bus USB flash drives,43201813,High capacity removable media drives
+13-1081.00,Logisticians,Workstation platforms,43211508,Personal computers
+13-1081.01,Logistics Engineers,Computer laser printers,43212105,Laser printers
+13-1081.01,Logistics Engineers,Desktop computers,43211507,Desktop computers
+13-1081.01,Logistics Engineers,Digital cameras,45121504,Digital cameras
+13-1081.01,Logistics Engineers,Laptop computers,43211503,Notebook computers
+13-1081.01,Logistics Engineers,Laser facsimile machines,44101508,Laser fax machine
+13-1081.01,Logistics Engineers,Multi-line telephone systems,43191507,Special purpose telephones
+13-1081.01,Logistics Engineers,Multimedia projection equipment,45111609,Multimedia projectors
+13-1081.01,Logistics Engineers,Multimedia projectors,45111609,Multimedia projectors
+13-1081.01,Logistics Engineers,Personal computers,43211508,Personal computers
+13-1081.02,Logistics Analysts,Computer data input scanners,43211711,Scanners
+13-1081.02,Logistics Analysts,Computer laser printers,43212105,Laser printers
+13-1081.02,Logistics Analysts,Desktop computers,43211507,Desktop computers
+13-1081.02,Logistics Analysts,Laptop computers,43211503,Notebook computers
+13-1081.02,Logistics Analysts,Laser facsimile machines,44101508,Laser fax machine
+13-1081.02,Logistics Analysts,Multi-line telephone systems,43191507,Special purpose telephones
+13-1081.02,Logistics Analysts,Personal computers,43211508,Personal computers
+13-1081.02,Logistics Analysts,Photocopiers,44101501,Photocopiers
+13-1081.02,Logistics Analysts,Photocopying equipment,44101501,Photocopiers
+13-1111.00,Management Analysts,Desktop computers,43211507,Desktop computers
+13-1111.00,Management Analysts,Laptop computers,43211503,Notebook computers
+13-1111.00,Management Analysts,Liquid crystal display LCD video projectors,45111614,Liquid crystal display projector
+13-1111.00,Management Analysts,Personal computers,43211508,Personal computers
+13-1111.00,Management Analysts,Universal serial bus USB flash drives,43201813,High capacity removable media drives
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",10-key calculators,44101809,Desktop calculator
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Electronic storage devices,43201803,Hard disk drives
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Laser facsimile machines,44101508,Laser fax machine
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Personal computers,43211508,Personal computers
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Photocopying equipment,44101501,Photocopiers
+13-1151.00,Training and Development Specialists,Desktop computers,43211507,Desktop computers
+13-1151.00,Training and Development Specialists,Laptop computers,43211503,Notebook computers
+13-1151.00,Training and Development Specialists,Laser printers,43212105,Laser printers
+13-1151.00,Training and Development Specialists,Liquid crystal display LCD projectors,45111614,Liquid crystal display projector
+13-1151.00,Training and Development Specialists,Overhead display projectors,45111607,Overhead projectors
+13-1151.00,Training and Development Specialists,Personal computers,43211508,Personal computers
+13-1161.00,Market Research Analysts and Marketing Specialists,Desktop computers,43211507,Desktop computers
+13-1161.00,Market Research Analysts and Marketing Specialists,Notebook computers,43211503,Notebook computers
+13-1161.00,Market Research Analysts and Marketing Specialists,Personal computers,43211508,Personal computers
+13-1161.00,Market Research Analysts and Marketing Specialists,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+13-1161.00,Market Research Analysts and Marketing Specialists,Scanners,43211711,Scanners
+13-1161.00,Market Research Analysts and Marketing Specialists,Tablet computers,43211509,Tablet computers
+13-1161.01,Search Marketing Strategists,Desktop computers,43211507,Desktop computers
+13-1161.01,Search Marketing Strategists,Domain name servers DNS,43211501,Computer servers
+13-1161.01,Search Marketing Strategists,Personal computers,43211508,Personal computers
+13-1161.01,Search Marketing Strategists,Teleconferencing equipment,43221522,Teleconference equipment
+13-1161.01,Search Marketing Strategists,Videoconferencing equipment,45111902,Videoconferencing systems
+13-1199.04,Business Continuity Planners,Computer laser printers,43212105,Laser printers
+13-1199.04,Business Continuity Planners,Computer server equipment,43211501,Computer servers
+13-1199.04,Business Continuity Planners,Desktop computers,43211507,Desktop computers
+13-1199.04,Business Continuity Planners,Mainframe computers,43211512,Mainframe computers
+13-1199.04,Business Continuity Planners,Multiline telephone systems,43191507,Special purpose telephones
+13-1199.04,Business Continuity Planners,Personal computers,43211508,Personal computers
+13-1199.04,Business Continuity Planners,Storage area network equipment,43201835,Network attached storage NAS device
+13-1199.04,Business Continuity Planners,Tablet computers,43211509,Tablet computers
+13-1199.04,Business Continuity Planners,Teleconferencing systems,43221522,Teleconference equipment
+13-1199.05,Sustainability Specialists,Computer data input scanners,43211711,Scanners
+13-1199.05,Sustainability Specialists,Computer laser printers,43212105,Laser printers
+13-1199.05,Sustainability Specialists,Desktop computers,43211507,Desktop computers
+13-1199.05,Sustainability Specialists,Laptop computers,43211503,Notebook computers
+13-1199.05,Sustainability Specialists,Laser facsimile machines,44101508,Laser fax machine
+13-1199.05,Sustainability Specialists,Multi-line telephone systems,43191507,Special purpose telephones
+13-1199.05,Sustainability Specialists,Personal computers,43211508,Personal computers
+13-1199.05,Sustainability Specialists,Photocopying equipment,44101501,Photocopiers
+13-1199.06,Online Merchants,Credit card machines,43211702,Magnetic stripe readers and encoders
+13-1199.06,Online Merchants,Desktop computers,43211507,Desktop computers
+13-1199.06,Online Merchants,Dot matrix printers,43212102,Dot matrix printers
+13-1199.06,Online Merchants,External hard drives,43202010,Pen or flash drive
+13-1199.06,Online Merchants,Label printers,43212101,Band printers
+13-1199.06,Online Merchants,Laser facsimile machines,44101508,Laser fax machine
+13-1199.06,Online Merchants,Personal computers,43211508,Personal computers
+13-1199.06,Online Merchants,Tablet computers,43211509,Tablet computers
+13-1199.06,Online Merchants,Thumb drives,43202010,Pen or flash drive
+13-1199.07,Security Management Specialists,Approach detection systems,46171608,Motion detectors
+13-1199.07,Security Management Specialists,Audioconferencing equipment,45111901,Audioconferencing systems
+13-1199.07,Security Management Specialists,Card readers,46171524,Card key lock
+13-1199.07,Security Management Specialists,Closed circuit television CCTV monitoring systems,46171622,Closed circuit television CCTV system
+13-1199.07,Security Management Specialists,Computer network routers,43222609,Network routers
+13-1199.07,Security Management Specialists,Computer server equipment,43211501,Computer servers
+13-1199.07,Security Management Specialists,Desktop computers,43211507,Desktop computers
+13-1199.07,Security Management Specialists,Digital video recorders,45121516,Digital camcorders or video cameras
+13-1199.07,Security Management Specialists,Electronic access control systems,46171619,Security or access control systems
+13-1199.07,Security Management Specialists,Intrusion detection systems,46171604,Alarm systems
+13-1199.07,Security Management Specialists,Magnetometers,41113806,Magnetometer geophysical instruments
+13-1199.07,Security Management Specialists,Mechanical access control systems,46171619,Security or access control systems
+13-1199.07,Security Management Specialists,Network video recorders,45121516,Digital camcorders or video cameras
+13-1199.07,Security Management Specialists,Personal computers,43211508,Personal computers
+13-1199.07,Security Management Specialists,Tablet computers,43211509,Tablet computers
+13-1199.07,Security Management Specialists,Videoconferencing equipment,45111902,Videoconferencing systems
+13-1199.07,Security Management Specialists,X ray screening equipment,41111808,X ray radiography examination equipment
+13-2011.00,Accountants and Auditors,10-key calculators,44101809,Desktop calculator
+13-2011.00,Accountants and Auditors,Computer data input scanners,43211711,Scanners
+13-2011.00,Accountants and Auditors,Desktop computers,43211507,Desktop computers
+13-2011.00,Accountants and Auditors,Laptop computers,43211503,Notebook computers
+13-2011.00,Accountants and Auditors,Laser facsimile machines,44101508,Laser fax machine
+13-2011.00,Accountants and Auditors,Notebook computers,43211503,Notebook computers
+13-2011.00,Accountants and Auditors,Personal computers,43211508,Personal computers
+13-2011.00,Accountants and Auditors,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+13-2011.00,Accountants and Auditors,Photocopying equipment,44101501,Photocopiers
+13-2011.00,Accountants and Auditors,Scanners,43211711,Scanners
+13-2011.00,Accountants and Auditors,Tablet computers,43211509,Tablet computers
+13-2031.00,Budget Analysts,Desktop computers,43211507,Desktop computers
+13-2031.00,Budget Analysts,Laser printers,43212105,Laser printers
+13-2031.00,Budget Analysts,Notebook computers,43211503,Notebook computers
+13-2031.00,Budget Analysts,Personal computers,43211508,Personal computers
+13-2041.00,Credit Analysts,10-key calculators,44101809,Desktop calculator
+13-2041.00,Credit Analysts,Desktop computers,43211507,Desktop computers
+13-2041.00,Credit Analysts,Notebook computers,43211503,Notebook computers
+13-2041.00,Credit Analysts,Personal computers,43211508,Personal computers
+13-2041.00,Credit Analysts,Scanners,43211711,Scanners
+13-2051.00,Financial and Investment Analysts,10-key calculators,44101809,Desktop calculator
+13-2051.00,Financial and Investment Analysts,Computer data input scanners,43211711,Scanners
+13-2051.00,Financial and Investment Analysts,Desktop computers,43211507,Desktop computers
+13-2051.00,Financial and Investment Analysts,Laptop computers,43211503,Notebook computers
+13-2051.00,Financial and Investment Analysts,Laser facsimile machines,44101508,Laser fax machine
+13-2051.00,Financial and Investment Analysts,Multi-line telephone systems,43191507,Special purpose telephones
+13-2051.00,Financial and Investment Analysts,Notebook computers,43211503,Notebook computers
+13-2051.00,Financial and Investment Analysts,Personal computers,43211508,Personal computers
+13-2051.00,Financial and Investment Analysts,Photocopying equipment,44101501,Photocopiers
+13-2051.00,Financial and Investment Analysts,Tablet computers,43211509,Tablet computers
+13-2052.00,Personal Financial Advisors,10-key calculators,44101809,Desktop calculator
+13-2052.00,Personal Financial Advisors,Desktop computers,43211507,Desktop computers
+13-2052.00,Personal Financial Advisors,Notebook computers,43211503,Notebook computers
+13-2052.00,Personal Financial Advisors,Personal computers,43211508,Personal computers
+13-2052.00,Personal Financial Advisors,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+13-2052.00,Personal Financial Advisors,Tablet computers,43211509,Tablet computers
+13-2053.00,Insurance Underwriters,10-key calculators,44101809,Desktop calculator
+13-2053.00,Insurance Underwriters,Desktop computers,43211507,Desktop computers
+13-2053.00,Insurance Underwriters,Laptop computers,43211503,Notebook computers
+13-2053.00,Insurance Underwriters,Notebook computers,43211503,Notebook computers
+13-2053.00,Insurance Underwriters,Personal computers,43211508,Personal computers
+13-2054.00,Financial Risk Specialists,10-key calculators,44101809,Desktop calculator
+13-2054.00,Financial Risk Specialists,Computer data input scanners,43211711,Scanners
+13-2054.00,Financial Risk Specialists,Desktop computers,43211507,Desktop computers
+13-2054.00,Financial Risk Specialists,Laptop computers,43211503,Notebook computers
+13-2054.00,Financial Risk Specialists,Laser facsimile machines,44101508,Laser fax machine
+13-2054.00,Financial Risk Specialists,Multi-line telephone systems,43191507,Special purpose telephones
+13-2054.00,Financial Risk Specialists,Notebook computers,43211503,Notebook computers
+13-2054.00,Financial Risk Specialists,Personal computers,43211508,Personal computers
+13-2054.00,Financial Risk Specialists,Photocopying equipment,44101501,Photocopiers
+13-2054.00,Financial Risk Specialists,Tablet computers,43211509,Tablet computers
+13-2061.00,Financial Examiners,10-key calculators,44101809,Desktop calculator
+13-2061.00,Financial Examiners,Desktop computers,43211507,Desktop computers
+13-2061.00,Financial Examiners,Notebook computers,43211503,Notebook computers
+13-2061.00,Financial Examiners,Personal computers,43211508,Personal computers
+13-2071.00,Credit Counselors,Financial calculators,44101808,Scientific calculator
+13-2071.00,Credit Counselors,Inkjet printers,43212104,Inkjet printers
+13-2071.00,Credit Counselors,Laptop computers,43211503,Notebook computers
+13-2071.00,Credit Counselors,Laser facsimile machines,44101508,Laser fax machine
+13-2071.00,Credit Counselors,Laser printers,43212105,Laser printers
+13-2071.00,Credit Counselors,Multi-line telephone systems,43191507,Special purpose telephones
+13-2071.00,Credit Counselors,Personal computers,43211508,Personal computers
+13-2072.00,Loan Officers,10-key calculators,44101809,Desktop calculator
+13-2072.00,Loan Officers,Autodialers,43221507,Autodialers
+13-2072.00,Loan Officers,Desktop computers,43211507,Desktop computers
+13-2072.00,Loan Officers,Notebook computers,43211503,Notebook computers
+13-2072.00,Loan Officers,Personal computers,43211508,Personal computers
+13-2072.00,Loan Officers,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+13-2072.00,Loan Officers,Scanners,43211711,Scanners
+13-2072.00,Loan Officers,Tablet computers,43211509,Tablet computers
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",10-key calculators,44101809,Desktop calculator
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Computer laser printers,43212105,Laser printers
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Computer scanners,43211711,Scanners
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Desktop computers,43211507,Desktop computers
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Laptop computers,43211503,Notebook computers
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Multi-line telephone systems,43191507,Special purpose telephones
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Personal computers,43211508,Personal computers
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Photocopiers,44101501,Photocopiers
+13-2082.00,Tax Preparers,10-key calculators,44101809,Desktop calculator
+13-2082.00,Tax Preparers,Desktop computers,43211507,Desktop computers
+13-2082.00,Tax Preparers,Notebook computers,43211503,Notebook computers
+13-2099.01,Financial Quantitative Analysts,Computer data input scanners,43211711,Scanners
+13-2099.01,Financial Quantitative Analysts,Desktop computers,43211507,Desktop computers
+13-2099.01,Financial Quantitative Analysts,Laptop computers,43211503,Notebook computers
+13-2099.01,Financial Quantitative Analysts,Mainframe computers,43211512,Mainframe computers
+13-2099.01,Financial Quantitative Analysts,Multi-line telephone systems,43191507,Special purpose telephones
+13-2099.01,Financial Quantitative Analysts,Personal computers,43211508,Personal computers
+13-2099.01,Financial Quantitative Analysts,Photocopying equipment,44101501,Photocopiers
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Desktop computers,43211507,Desktop computers
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Digital audio recorders,52161535,Digital voice recorders
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Digital still cameras,45121504,Digital cameras
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Digital video cameras,45121516,Digital camcorders or video cameras
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Laptop computers,43211503,Notebook computers
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Personal computers,43211508,Personal computers
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Tablet computers,43211509,Tablet computers
+15-1211.00,Computer Systems Analysts,Desktop computers,43211507,Desktop computers
+15-1211.00,Computer Systems Analysts,Mainframe computers,43211512,Mainframe computers
+15-1211.00,Computer Systems Analysts,Notebook computers,43211503,Notebook computers
+15-1211.00,Computer Systems Analysts,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+15-1211.01,Health Informatics Specialists,Desktop computers,43211507,Desktop computers
+15-1211.01,Health Informatics Specialists,Laptop computers,43211503,Notebook computers
+15-1211.01,Health Informatics Specialists,Liquid crystal display LCD projectors,45111614,Liquid crystal display projector
+15-1211.01,Health Informatics Specialists,Medical image database systems,42203603,Medical picture archiving computer systems PACS
+15-1211.01,Health Informatics Specialists,Multi-line telephone systems,43191507,Special purpose telephones
+15-1211.01,Health Informatics Specialists,Overhead projectors,45111607,Overhead projectors
+15-1211.01,Health Informatics Specialists,Personal computers,43211508,Personal computers
+15-1211.01,Health Informatics Specialists,Tablet computers,43211509,Tablet computers
+15-1212.00,Information Security Analysts,Desktop computers,43211507,Desktop computers
+15-1212.00,Information Security Analysts,Local area network LAN analyzers,41113711,Network analyzers
+15-1212.00,Information Security Analysts,Mainframe computers,43211512,Mainframe computers
+15-1212.00,Information Security Analysts,Network analyzers,41113711,Network analyzers
+15-1212.00,Information Security Analysts,Notebook computers,43211503,Notebook computers
+15-1212.00,Information Security Analysts,Protocol analyzers,41113718,Protocol analyzers
+15-1221.00,Computer and Information Research Scientists,Articulated robots,23153202,Pick or place robots
+15-1221.00,Computer and Information Research Scientists,Cluster systems,43211502,High end computer servers
+15-1221.00,Computer and Information Research Scientists,Computer laser printers,43212105,Laser printers
+15-1221.00,Computer and Information Research Scientists,Computer scanners,43211711,Scanners
+15-1221.00,Computer and Information Research Scientists,Digital cameras,45121504,Digital cameras
+15-1221.00,Computer and Information Research Scientists,Digital video cameras,45121516,Digital camcorders or video cameras
+15-1221.00,Computer and Information Research Scientists,Distributed heterogeneous computers,43211502,High end computer servers
+15-1221.00,Computer and Information Research Scientists,File servers,43211501,Computer servers
+15-1221.00,Computer and Information Research Scientists,Free-field speakers,52161512,Loudspeakers
+15-1221.00,Computer and Information Research Scientists,Graphics workstations,43211712,Graphics tablets
+15-1221.00,Computer and Information Research Scientists,Hard disk drives,43201803,Hard disk drives
+15-1221.00,Computer and Information Research Scientists,High end computer servers,43211502,High end computer servers
+15-1221.00,Computer and Information Research Scientists,High-performance cluster HPC computers,43211502,High end computer servers
+15-1221.00,Computer and Information Research Scientists,High-speed networking testbeds,43222604,Content delivery networking equipment
+15-1221.00,Computer and Information Research Scientists,Image capture devices,43211718,Camera based vision systems for automated data collection
+15-1221.00,Computer and Information Research Scientists,Laser scanners,43211711,Scanners
+15-1221.00,Computer and Information Research Scientists,Lighting grids,39111504,Stage or projection or studio lighting system
+15-1221.00,Computer and Information Research Scientists,Magneto optical discs,43202001,Compact disks CDs
+15-1221.00,Computer and Information Research Scientists,Mainframe computers,43211512,Mainframe computers
+15-1221.00,Computer and Information Research Scientists,Massively parallel processors MPP,43211502,High end computer servers
+15-1221.00,Computer and Information Research Scientists,Microcomputers,32101626,Microprocessors
+15-1221.00,Computer and Information Research Scientists,Mobile robots,23153202,Pick or place robots
+15-1221.00,Computer and Information Research Scientists,Network interface cards NIC,43201404,Network interface cards
+15-1221.00,Computer and Information Research Scientists,Network storage arrays,43201802,Hard disk arrays
+15-1221.00,Computer and Information Research Scientists,Pan-tilt-zoom cameras,45121505,Cinematographic cameras
+15-1221.00,Computer and Information Research Scientists,Personal computers,43211508,Personal computers
+15-1221.00,Computer and Information Research Scientists,Quarter inch cartridge QIC tapes,43201806,Tape arrays
+15-1221.00,Computer and Information Research Scientists,Real time motion capture systems,43211718,Camera based vision systems for automated data collection
+15-1221.00,Computer and Information Research Scientists,Render farms,43211502,High end computer servers
+15-1221.00,Computer and Information Research Scientists,Stereographic projectors,45111609,Multimedia projectors
+15-1221.00,Computer and Information Research Scientists,Universal serial bus USB flash drives,43201813,High capacity removable media drives
+15-1221.00,Computer and Information Research Scientists,Video projectors,45111609,Multimedia projectors
+15-1221.00,Computer and Information Research Scientists,Web servers,43211501,Computer servers
+15-1231.00,Computer Network Support Specialists,Asynchronous transfer mode ATM analyzers,41113711,Network analyzers
+15-1231.00,Computer Network Support Specialists,Cable testers,41113637,Voltage or current meters
+15-1231.00,Computer Network Support Specialists,Caching engines,43211501,Computer servers
+15-1231.00,Computer Network Support Specialists,Cisco Systems Cisco Application Visibility and Management AVM Traffic Collector,41113711,Network analyzers
+15-1231.00,Computer Network Support Specialists,Communications analyzers,41113711,Network analyzers
+15-1231.00,Computer Network Support Specialists,Continuity testers,41113642,Circuit tester
+15-1231.00,Computer Network Support Specialists,Copy machines,44101501,Photocopiers
+15-1231.00,Computer Network Support Specialists,Fabric analyzers,41113711,Network analyzers
+15-1231.00,Computer Network Support Specialists,Fibre channel protocol analyzers,41113711,Network analyzers
+15-1231.00,Computer Network Support Specialists,Laptop computers,43211503,Notebook computers
+15-1231.00,Computer Network Support Specialists,Laser facsimile machines,44101508,Laser fax machine
+15-1231.00,Computer Network Support Specialists,Load balancers,43222622,Server load balancer
+15-1231.00,Computer Network Support Specialists,Mainframe computers,43211512,Mainframe computers
+15-1231.00,Computer Network Support Specialists,Network address translation NAT appliances,43211501,Computer servers
+15-1231.00,Computer Network Support Specialists,Personal computers,43211508,Personal computers
+15-1231.00,Computer Network Support Specialists,Port analyzer adapters,41113711,Network analyzers
+15-1231.00,Computer Network Support Specialists,Powerline monitors,41113708,Power meters
+15-1231.00,Computer Network Support Specialists,Redundant array of independent disks RAID systems,43201802,Hard disk arrays
+15-1231.00,Computer Network Support Specialists,Remote access servers,43222625,Access servers
+15-1231.00,Computer Network Support Specialists,Screwdrivers,27111701,Screwdrivers
+15-1231.00,Computer Network Support Specialists,Synchronous optical network SONET analyzers,41113711,Network analyzers
+15-1231.00,Computer Network Support Specialists,T-Birds,41113711,Network analyzers
+15-1231.00,Computer Network Support Specialists,Test lights,41113642,Circuit tester
+15-1231.00,Computer Network Support Specialists,Throughput testers,41113711,Network analyzers
+15-1232.00,Computer User Support Specialists,Computer tool kits,27113203,Computer tool kits
+15-1232.00,Computer User Support Specialists,Desktop computers,43211507,Desktop computers
+15-1232.00,Computer User Support Specialists,Digital tapes,43201806,Tape arrays
+15-1232.00,Computer User Support Specialists,Mainframe computers,43211512,Mainframe computers
+15-1232.00,Computer User Support Specialists,MS-DOS-bootable disks,43202004,Floppy disks
+15-1232.00,Computer User Support Specialists,Multi-line telephone systems,43191507,Special purpose telephones
+15-1232.00,Computer User Support Specialists,Network analyzers,41113711,Network analyzers
+15-1232.00,Computer User Support Specialists,Notebook computers,43211503,Notebook computers
+15-1232.00,Computer User Support Specialists,Power meters,41113708,Power meters
+15-1232.00,Computer User Support Specialists,Punchdown tools,27111505,Punches or nail sets or drifts
+15-1232.00,Computer User Support Specialists,Redundant array of independent disks RAID systems,43201802,Hard disk arrays
+15-1232.00,Computer User Support Specialists,Reflectometers,41115316,Reflectometers
+15-1232.00,Computer User Support Specialists,Screwdrivers,27111701,Screwdrivers
+15-1232.00,Computer User Support Specialists,Wire crimpers,27111518,Wire lug crimping tool
+15-1241.00,Computer Network Architects,Asynchronous transfer mode ATM analyzers,41113711,Network analyzers
+15-1241.00,Computer Network Architects,Backup servers,43211501,Computer servers
+15-1241.00,Computer Network Architects,Bit error rate testers BERT,41111917,Digital testers
+15-1241.00,Computer Network Architects,Broadband aggregation equipment,43222632,Broadband aggregators
+15-1241.00,Computer Network Architects,Cable analyzers,41113711,Network analyzers
+15-1241.00,Computer Network Architects,Cable qualification testers,41113711,Network analyzers
+15-1241.00,Computer Network Architects,Channel banks,43222611,Network channel or data service units
+15-1241.00,Computer Network Architects,Communication cable testers,41113740,Voice data video cable tester
+15-1241.00,Computer Network Architects,Computer network routers,43222609,Network routers
+15-1241.00,Computer Network Architects,Computer network switches,43222612,Network switches
+15-1241.00,Computer Network Architects,Desktop computers,43211507,Desktop computers
+15-1241.00,Computer Network Architects,Domain name servers DNS,43211501,Computer servers
+15-1241.00,Computer Network Architects,Fiber optic power meters,41113708,Power meters
+15-1241.00,Computer Network Architects,File servers,43211501,Computer servers
+15-1241.00,Computer Network Architects,Firewall equipment,43222501,Firewall network security equipment
+15-1241.00,Computer Network Architects,High-end database servers,43211501,Computer servers
+15-1241.00,Computer Network Architects,Integrated services digital network ISDN analyzers,41113715,Integrated services digital network ISDN testers
+15-1241.00,Computer Network Architects,Intelligent hubs,43222610,Network service concentrators or hubs
+15-1241.00,Computer Network Architects,Laptop computers,43211503,Notebook computers
+15-1241.00,Computer Network Architects,Lightweight directory access protocol LDAP servers,43222625,Access servers
+15-1241.00,Computer Network Architects,Link analyzers,41113711,Network analyzers
+15-1241.00,Computer Network Architects,Load balancers,43222622,Server load balancer
+15-1241.00,Computer Network Architects,Local area network LAN analyzers,41113711,Network analyzers
+15-1241.00,Computer Network Architects,Local area network LAN switches,43222612,Network switches
+15-1241.00,Computer Network Architects,Mail transport servers,43211501,Computer servers
+15-1241.00,Computer Network Architects,Mainframe computers,43211512,Mainframe computers
+15-1241.00,Computer Network Architects,Network analyzers,41113711,Network analyzers
+15-1241.00,Computer Network Architects,Network cabling systems,43223305,Network cable management panel assembly
+15-1241.00,Computer Network Architects,Network channel service units CSU or data service units DSU,43222611,Network channel or data service units
+15-1241.00,Computer Network Architects,Network connectivity testers,41113711,Network analyzers
+15-1241.00,Computer Network Architects,Network multimeters,41113630,Multimeters
+15-1241.00,Computer Network Architects,Network routers,43222609,Network routers
+15-1241.00,Computer Network Architects,Network server load balancers,43222622,Server load balancer
+15-1241.00,Computer Network Architects,Network-attached storage NAS equipment,43211501,Computer servers
+15-1241.00,Computer Network Architects,Notebook computers,43211503,Notebook computers
+15-1241.00,Computer Network Architects,Optical spectrum analyzers,41115306,Interferometers
+15-1241.00,Computer Network Architects,Packet analysis equipment,43222634,Network management or monitoring device
+15-1241.00,Computer Network Architects,Personal computers,43211508,Personal computers
+15-1241.00,Computer Network Architects,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+15-1241.00,Computer Network Architects,Power meters,41113708,Power meters
+15-1241.00,Computer Network Architects,Protocol analyzers,41113718,Protocol analyzers
+15-1241.00,Computer Network Architects,Radio frequency RF antennas,43221721,Radio frequency data communication equipment
+15-1241.00,Computer Network Architects,Redundant array of independent disks RAID systems,43201802,Hard disk arrays
+15-1241.00,Computer Network Architects,Remote access servers,43222625,Access servers
+15-1241.00,Computer Network Architects,Spectrum analyzers,41115303,Frequency analyzers
+15-1241.00,Computer Network Architects,Storage area network SAN switches,43222615,Storage area network SAN switch
+15-1241.00,Computer Network Architects,Synchronous optical network SONET analyzers,41113711,Network analyzers
+15-1241.00,Computer Network Architects,T-Birds,41113711,Network analyzers
+15-1241.00,Computer Network Architects,Tablet computers,43211509,Tablet computers
+15-1241.00,Computer Network Architects,Time domain reflectometers,41115316,Reflectometers
+15-1241.00,Computer Network Architects,Videoconferencing equipment,45111902,Videoconferencing systems
+15-1241.00,Computer Network Architects,Voice over internet protocol VoIP systems,43191508,Digital telephones
+15-1241.00,Computer Network Architects,Voice switches,43222612,Network switches
+15-1241.00,Computer Network Architects,Wide area network WAN analyzers,41113711,Network analyzers
+15-1241.00,Computer Network Architects,Wide area network WAN switches,43222612,Network switches
+15-1241.00,Computer Network Architects,Wireless access points WAP,43223108,WLAN wireless access network equipment and components
+15-1241.00,Computer Network Architects,Wireless local area network WLAN controllers,43223108,WLAN wireless access network equipment and components
+15-1241.00,Computer Network Architects,Wireless network controllers,43222644,Network traffic controller
+15-1241.00,Computer Network Architects,Workstations,43211502,High end computer servers
+15-1241.01,Telecommunications Engineering Specialists,Aerial bucket trucks,22101803,Articulating boom lift
+15-1241.01,Telecommunications Engineering Specialists,Amplifier probes,41111928,Current sensors
+15-1241.01,Telecommunications Engineering Specialists,Cable analyzers,41113711,Network analyzers
+15-1241.01,Telecommunications Engineering Specialists,Cable cutters,23241616,Wire or cable cutter
+15-1241.01,Telecommunications Engineering Specialists,Cable plows,22101508,Trenching machines
+15-1241.01,Telecommunications Engineering Specialists,Cable tie guns,27112403,Banders
+15-1241.01,Telecommunications Engineering Specialists,Circuit testers,41113642,Circuit tester
+15-1241.01,Telecommunications Engineering Specialists,Coaxial cable testers,41113637,Voltage or current meters
+15-1241.01,Telecommunications Engineering Specialists,Combo crimping tools,27111518,Wire lug crimping tool
+15-1241.01,Telecommunications Engineering Specialists,Compaction tampers,22101507,Tampers
+15-1241.01,Telecommunications Engineering Specialists,Computer servers,43211501,Computer servers
+15-1241.01,Telecommunications Engineering Specialists,Continuity testers,41113642,Circuit tester
+15-1241.01,Telecommunications Engineering Specialists,Digger derricks,20111616,Derricks
+15-1241.01,Telecommunications Engineering Specialists,Digital power meters,41113708,Power meters
+15-1241.01,Telecommunications Engineering Specialists,Electricity monitors,41113708,Power meters
+15-1241.01,Telecommunications Engineering Specialists,Fiber optic cable splicers,39121718,Cable splicing kits
+15-1241.01,Telecommunications Engineering Specialists,Fiber optic cable strippers,27111510,Stripping tools
+15-1241.01,Telecommunications Engineering Specialists,Fiber optic fault locators,41113716,Fiber optic fault locators
+15-1241.01,Telecommunications Engineering Specialists,Fiber optic fusion splicers,39121718,Cable splicing kits
+15-1241.01,Telecommunications Engineering Specialists,Fiber optic power meters,41113708,Power meters
+15-1241.01,Telecommunications Engineering Specialists,Fiber optic strippers,27111510,Stripping tools
+15-1241.01,Telecommunications Engineering Specialists,Fiber optic tweezers,27112105,Tweezers
+15-1241.01,Telecommunications Engineering Specialists,Fiber scribes,27111510,Stripping tools
+15-1241.01,Telecommunications Engineering Specialists,Field inspection microscopes,41111709,Binocular light compound microscopes
+15-1241.01,Telecommunications Engineering Specialists,Fish tapes,27113101,Fish tape
+15-1241.01,Telecommunications Engineering Specialists,Flat head screwdrivers,27111701,Screwdrivers
+15-1241.01,Telecommunications Engineering Specialists,Infrared fiber meters,41113708,Power meters
+15-1241.01,Telecommunications Engineering Specialists,Infrared thermometers,41112202,Heat tracing equipment
+15-1241.01,Telecommunications Engineering Specialists,Insulation resistance testers,41113623,Insulation resistance meters
+15-1241.01,Telecommunications Engineering Specialists,Jack termination tools,27111511,Wire cutters
+15-1241.01,Telecommunications Engineering Specialists,Laser printers,43212105,Laser printers
+15-1241.01,Telecommunications Engineering Specialists,Local area network LAN analyzers,41113711,Network analyzers
+15-1241.01,Telecommunications Engineering Specialists,Multimeters,41113630,Multimeters
+15-1241.01,Telecommunications Engineering Specialists,Nut drivers,27111702,Nut drivers
+15-1241.01,Telecommunications Engineering Specialists,Open end wrenches,27111706,Open end wrenches
+15-1241.01,Telecommunications Engineering Specialists,Optical power meters,41113708,Power meters
+15-1241.01,Telecommunications Engineering Specialists,Optical time domain reflectometers OTDR,41115316,Reflectometers
+15-1241.01,Telecommunications Engineering Specialists,Personal computers,43211508,Personal computers
+15-1241.01,Telecommunications Engineering Specialists,Phillips head screwdrivers,27111701,Screwdrivers
+15-1241.01,Telecommunications Engineering Specialists,Pipe benders,27112501,Pipe bending tools
+15-1241.01,Telecommunications Engineering Specialists,Polarity testers,41113630,Multimeters
+15-1241.01,Telecommunications Engineering Specialists,Portable drills,27112703,Power drills
+15-1241.01,Telecommunications Engineering Specialists,Power saws,27112709,Power saws
+15-1241.01,Telecommunications Engineering Specialists,Punch down insertion tools,27112603,Insertion tool
+15-1241.01,Telecommunications Engineering Specialists,Radio interference detection RID devices,41111926,Proximity sensors
+15-1241.01,Telecommunications Engineering Specialists,Scanners,43211711,Scanners
+15-1241.01,Telecommunications Engineering Specialists,Soldering irons,23271603,Soldering iron
+15-1241.01,Telecommunications Engineering Specialists,Spectrum analyzers,41115303,Frequency analyzers
+15-1241.01,Telecommunications Engineering Specialists,Tone generators,41115320,Signal generators
+15-1241.01,Telecommunications Engineering Specialists,Tone test sets,41115320,Signal generators
+15-1241.01,Telecommunications Engineering Specialists,Trenchers,22101508,Trenching machines
+15-1241.01,Telecommunications Engineering Specialists,Voltage testers,41113637,Voltage or current meters
+15-1241.01,Telecommunications Engineering Specialists,Winches,24101608,Winches
+15-1241.01,Telecommunications Engineering Specialists,Wire locators,41111930,Electrical power sensors
+15-1241.01,Telecommunications Engineering Specialists,Wire mappers,41113637,Voltage or current meters
+15-1241.01,Telecommunications Engineering Specialists,Wire pullers,27113101,Fish tape
+15-1241.01,Telecommunications Engineering Specialists,Wire wrap guns,27112161,Wire wrapping tool
+15-1242.00,Database Administrators,Desktop computers,43211507,Desktop computers
+15-1242.00,Database Administrators,Hard disk drives,43201803,Hard disk drives
+15-1242.00,Database Administrators,Mainframe computers,43211512,Mainframe computers
+15-1242.00,Database Administrators,Notebook computers,43211503,Notebook computers
+15-1242.00,Database Administrators,Redundant array of independent disks RAID systems,43201802,Hard disk arrays
+15-1242.00,Database Administrators,Tape libraries,43201806,Tape arrays
+15-1243.00,Database Architects,Copy machines,44101501,Photocopiers
+15-1243.00,Database Architects,Desktop computers,43211507,Desktop computers
+15-1243.00,Database Architects,Hard disk drives,43201803,Hard disk drives
+15-1243.00,Database Architects,Laser facsimile machines,44101508,Laser fax machine
+15-1243.00,Database Architects,Load balancers,43222622,Server load balancer
+15-1243.00,Database Architects,Mainframe computers,43211512,Mainframe computers
+15-1243.00,Database Architects,Notebook computers,43211503,Notebook computers
+15-1243.00,Database Architects,Personal computers,43211508,Personal computers
+15-1243.00,Database Architects,Redundant array of independent disks RAID systems,43201802,Hard disk arrays
+15-1243.00,Database Architects,Tape libraries,43201806,Tape arrays
+15-1243.01,Data Warehousing Specialists,Computer servers,43211501,Computer servers
+15-1243.01,Data Warehousing Specialists,Data warehouse appliances,43211502,High end computer servers
+15-1243.01,Data Warehousing Specialists,Desktop computers,43211507,Desktop computers
+15-1243.01,Data Warehousing Specialists,Laptop computers,43211503,Notebook computers
+15-1243.01,Data Warehousing Specialists,Mainframe computers,43211512,Mainframe computers
+15-1243.01,Data Warehousing Specialists,Multi-line telephone systems,43191507,Special purpose telephones
+15-1243.01,Data Warehousing Specialists,Personal computers,43211508,Personal computers
+15-1243.01,Data Warehousing Specialists,Storage servers,43211501,Computer servers
+15-1244.00,Network and Computer Systems Administrators,Asynchronous transfer mode ATM analyzers,41113711,Network analyzers
+15-1244.00,Network and Computer Systems Administrators,Bit error rate testers BERT,41111917,Digital testers
+15-1244.00,Network and Computer Systems Administrators,Cable verifiers,26121630,Cable accessories
+15-1244.00,Network and Computer Systems Administrators,Communications analyzers,41113711,Network analyzers
+15-1244.00,Network and Computer Systems Administrators,Computer tool kits,27113203,Computer tool kits
+15-1244.00,Network and Computer Systems Administrators,Desktop computers,43211507,Desktop computers
+15-1244.00,Network and Computer Systems Administrators,Load balancers,43222622,Server load balancer
+15-1244.00,Network and Computer Systems Administrators,Mainframe computers,43211512,Mainframe computers
+15-1244.00,Network and Computer Systems Administrators,Network analyzers,41113711,Network analyzers
+15-1244.00,Network and Computer Systems Administrators,Network switches,43222612,Network switches
+15-1244.00,Network and Computer Systems Administrators,Notebook computers,43211503,Notebook computers
+15-1244.00,Network and Computer Systems Administrators,Optical spectrum analyzers,41115306,Interferometers
+15-1244.00,Network and Computer Systems Administrators,Optical time domain reflectometers OTDR,41115316,Reflectometers
+15-1244.00,Network and Computer Systems Administrators,Power meters,41113708,Power meters
+15-1244.00,Network and Computer Systems Administrators,Powerline monitors,41113708,Power meters
+15-1244.00,Network and Computer Systems Administrators,Protocol analyzers,41113718,Protocol analyzers
+15-1244.00,Network and Computer Systems Administrators,Punchdown tools,27111505,Punches or nail sets or drifts
+15-1244.00,Network and Computer Systems Administrators,Redundant array of independent disks RAID systems,43201802,Hard disk arrays
+15-1244.00,Network and Computer Systems Administrators,Screwdrivers,27111701,Screwdrivers
+15-1244.00,Network and Computer Systems Administrators,Synchronous optical network SONET analyzers,41113711,Network analyzers
+15-1244.00,Network and Computer Systems Administrators,T-Birds,41113711,Network analyzers
+15-1244.00,Network and Computer Systems Administrators,Tape libraries,43201806,Tape arrays
+15-1244.00,Network and Computer Systems Administrators,Wire crimpers,27111518,Wire lug crimping tool
+15-1251.00,Computer Programmers,Computer servers,43211501,Computer servers
+15-1251.00,Computer Programmers,Desktop computers,43211507,Desktop computers
+15-1251.00,Computer Programmers,Mainframe computers,43211512,Mainframe computers
+15-1251.00,Computer Programmers,Mainframe operating systems,43211512,Mainframe computers
+15-1251.00,Computer Programmers,Serial port cards,43201559,Serial port cards
+15-1252.00,Software Developers,Application servers,43211501,Computer servers
+15-1252.00,Software Developers,Computer servers,43211501,Computer servers
+15-1252.00,Software Developers,Desktop computers,43211507,Desktop computers
+15-1252.00,Software Developers,Digital cameras,45121504,Digital cameras
+15-1252.00,Software Developers,Directory servers,43211502,High end computer servers
+15-1252.00,Software Developers,Flash disks,43202005,Flash memory storage card
+15-1252.00,Software Developers,Graphics processing unit GPU,43201503,Central processing unit CPU processors
+15-1252.00,Software Developers,In circuit emulators ICE,41113704,Integrated circuit testers
+15-1252.00,Software Developers,Logic analyzers,41113704,Integrated circuit testers
+15-1252.00,Software Developers,Mainframe computers,43211512,Mainframe computers
+15-1252.00,Software Developers,Multi-core central processing unit CPU,43201503,Central processing unit CPU processors
+15-1252.00,Software Developers,Notebook computers,43211503,Notebook computers
+15-1253.00,Software Quality Assurance Analysts and Testers,Application servers,43211501,Computer servers
+15-1253.00,Software Quality Assurance Analysts and Testers,Computer network routers,43222609,Network routers
+15-1253.00,Software Quality Assurance Analysts and Testers,Computer servers,43211501,Computer servers
+15-1253.00,Software Quality Assurance Analysts and Testers,Desktop computers,43211507,Desktop computers
+15-1253.00,Software Quality Assurance Analysts and Testers,Digital cameras,45121504,Digital cameras
+15-1253.00,Software Quality Assurance Analysts and Testers,Directory servers,43211502,High end computer servers
+15-1253.00,Software Quality Assurance Analysts and Testers,Flash disks,43202005,Flash memory storage card
+15-1253.00,Software Quality Assurance Analysts and Testers,Graphics processing unit GPU,43201503,Central processing unit CPU processors
+15-1253.00,Software Quality Assurance Analysts and Testers,In circuit emulators ICE,41113704,Integrated circuit testers
+15-1253.00,Software Quality Assurance Analysts and Testers,Laptop computers,43211503,Notebook computers
+15-1253.00,Software Quality Assurance Analysts and Testers,Logic analyzers,41113704,Integrated circuit testers
+15-1253.00,Software Quality Assurance Analysts and Testers,Mainframe computers,43211512,Mainframe computers
+15-1253.00,Software Quality Assurance Analysts and Testers,Mainframe operating systems,43211512,Mainframe computers
+15-1253.00,Software Quality Assurance Analysts and Testers,Multi-core central processing unit CPU,43201503,Central processing unit CPU processors
+15-1253.00,Software Quality Assurance Analysts and Testers,Notebook computers,43211503,Notebook computers
+15-1253.00,Software Quality Assurance Analysts and Testers,Personal computers,43211508,Personal computers
+15-1253.00,Software Quality Assurance Analysts and Testers,Supercomputers,43211512,Mainframe computers
+15-1254.00,Web Developers,Application servers,43211501,Computer servers
+15-1254.00,Web Developers,Desktop computers,43211507,Desktop computers
+15-1254.00,Web Developers,Laptop computers,43211503,Notebook computers
+15-1254.00,Web Developers,Personal computers,43211508,Personal computers
+15-1254.00,Web Developers,Universal serial bus USB flash drives,43201813,High capacity removable media drives
+15-1254.00,Web Developers,Web servers,43211501,Computer servers
+15-1255.00,Web and Digital Interface Designers,Application servers,43211501,Computer servers
+15-1255.00,Web and Digital Interface Designers,Desktop computers,43211507,Desktop computers
+15-1255.00,Web and Digital Interface Designers,Laptop computers,43211503,Notebook computers
+15-1255.00,Web and Digital Interface Designers,Personal computers,43211508,Personal computers
+15-1255.00,Web and Digital Interface Designers,Universal serial bus USB flash drives,43201813,High capacity removable media drives
+15-1255.00,Web and Digital Interface Designers,Web servers,43211501,Computer servers
+15-1255.01,Video Game Designers,Audioconferencing systems,45111901,Audioconferencing systems
+15-1255.01,Video Game Designers,Computer data input scanners,43211711,Scanners
+15-1255.01,Video Game Designers,Desktop computers,43211507,Desktop computers
+15-1255.01,Video Game Designers,Laptop computers,43211503,Notebook computers
+15-1255.01,Video Game Designers,Personal computers,43211508,Personal computers
+15-1255.01,Video Game Designers,Smart phones,43191501,Mobile phones
+15-1255.01,Video Game Designers,Tablet computers,43211509,Tablet computers
+15-1255.01,Video Game Designers,Video gaming equipment,52161557,Fixed computer gaming console
+15-1299.01,Web Administrators,Computer data input scanners,43211711,Scanners
+15-1299.01,Web Administrators,Desktop computers,43211507,Desktop computers
+15-1299.01,Web Administrators,Laptop computers,43211503,Notebook computers
+15-1299.01,Web Administrators,Personal computers,43211508,Personal computers
+15-1299.01,Web Administrators,Web servers,43211501,Computer servers
+15-1299.02,Geographic Information Systems Technologists and Technicians,Computer data input scanners,43211711,Scanners
+15-1299.02,Geographic Information Systems Technologists and Technicians,Computer laser printers,43212105,Laser printers
+15-1299.02,Geographic Information Systems Technologists and Technicians,Computer servers,43211501,Computer servers
+15-1299.02,Geographic Information Systems Technologists and Technicians,Desktop computers,43211507,Desktop computers
+15-1299.02,Geographic Information Systems Technologists and Technicians,Digital cameras,45121504,Digital cameras
+15-1299.02,Geographic Information Systems Technologists and Technicians,Digitizers,43211711,Scanners
+15-1299.02,Geographic Information Systems Technologists and Technicians,Global positioning system GPS receivers,52161518,Global positioning system GPS receiver
+15-1299.02,Geographic Information Systems Technologists and Technicians,Laptop computers,43211503,Notebook computers
+15-1299.02,Geographic Information Systems Technologists and Technicians,Large-format plotters,43212107,Plotter printers
+15-1299.02,Geographic Information Systems Technologists and Technicians,Laser facsimile machines,44101508,Laser fax machine
+15-1299.02,Geographic Information Systems Technologists and Technicians,Light detection and ranging LIDAR systems,41115201,Radarbased surveillance systems
+15-1299.02,Geographic Information Systems Technologists and Technicians,Mainframe computers,43211512,Mainframe computers
+15-1299.02,Geographic Information Systems Technologists and Technicians,Multi-line telephone systems,43191507,Special purpose telephones
+15-1299.02,Geographic Information Systems Technologists and Technicians,Personal computers,43211508,Personal computers
+15-1299.02,Geographic Information Systems Technologists and Technicians,Photocopying equipment,44101501,Photocopiers
+15-1299.02,Geographic Information Systems Technologists and Technicians,Plotters,43212107,Plotter printers
+15-1299.02,Geographic Information Systems Technologists and Technicians,Portable data collectors,43211715,Portable data input terminals
+15-1299.02,Geographic Information Systems Technologists and Technicians,Synthetic aperture radar SAR,41115201,Radarbased surveillance systems
+15-1299.03,Document Management Specialists,Cloud computing servers,43211501,Computer servers
+15-1299.03,Document Management Specialists,Computer hard disk drives,43201803,Hard disk drives
+15-1299.03,Document Management Specialists,Content servers,43211501,Computer servers
+15-1299.03,Document Management Specialists,Magneto optical drives,43201812,Magneto optical MO drives
+15-1299.03,Document Management Specialists,Scanners,43211711,Scanners
+15-1299.03,Document Management Specialists,Tape libraries,43201806,Tape arrays
+15-1299.08,Computer Systems Engineers/Architects,Blade servers,43211501,Computer servers
+15-1299.08,Computer Systems Engineers/Architects,Computer network routers,43222609,Network routers
+15-1299.08,Computer Systems Engineers/Architects,Desktop computers,43211507,Desktop computers
+15-1299.08,Computer Systems Engineers/Architects,Graphics display cards,43201401,Graphics or video accelerator cards
+15-1299.08,Computer Systems Engineers/Architects,Laptop computers,43211503,Notebook computers
+15-1299.08,Computer Systems Engineers/Architects,Lightweight directory access protocol LDAP servers,43222625,Access servers
+15-1299.08,Computer Systems Engineers/Architects,Mainframe computers,43211512,Mainframe computers
+15-1299.08,Computer Systems Engineers/Architects,Mass storage devices,43201813,High capacity removable media drives
+15-1299.08,Computer Systems Engineers/Architects,Motherboards,43201513,Motherboards
+15-1299.08,Computer Systems Engineers/Architects,Multi-conductor cables,26121604,Signal cable
+15-1299.08,Computer Systems Engineers/Architects,Personal computers,43211508,Personal computers
+15-1299.08,Computer Systems Engineers/Architects,Radio frequency cables,26121623,Radio frequency RF cable
+15-1299.08,Computer Systems Engineers/Architects,Smartphones,43191501,Mobile phones
+15-1299.08,Computer Systems Engineers/Architects,Tablet computers,43211509,Tablet computers
+15-1299.08,Computer Systems Engineers/Architects,Web servers,43211501,Computer servers
+15-1299.09,Information Technology Project Managers,Application servers,43211501,Computer servers
+15-1299.09,Information Technology Project Managers,Desktop computers,43211507,Desktop computers
+15-1299.09,Information Technology Project Managers,Laptop computers,43211503,Notebook computers
+15-1299.09,Information Technology Project Managers,Laser printers,43212105,Laser printers
+15-1299.09,Information Technology Project Managers,Multi-line telephone systems,43191507,Special purpose telephones
+15-1299.09,Information Technology Project Managers,Personal computers,43211508,Personal computers
+15-1299.09,Information Technology Project Managers,Smartphones,43191501,Mobile phones
+15-1299.09,Information Technology Project Managers,Tablet computers,43211509,Tablet computers
+15-1299.09,Information Technology Project Managers,Universal serial bus USB flash drives,43201813,High capacity removable media drives
+15-1299.09,Information Technology Project Managers,Web servers,43211501,Computer servers
+15-2011.00,Actuaries,10-key calculators,44101809,Desktop calculator
+15-2011.00,Actuaries,Desktop computers,43211507,Desktop computers
+15-2011.00,Actuaries,Notebook computers,43211503,Notebook computers
+15-2011.00,Actuaries,Personal computers,43211508,Personal computers
+15-2031.00,Operations Research Analysts,Desktop computers,43211507,Desktop computers
+15-2031.00,Operations Research Analysts,Laptop computers,43211503,Notebook computers
+15-2031.00,Operations Research Analysts,Mainframe computers,43211512,Mainframe computers
+15-2031.00,Operations Research Analysts,Personal computers,43211508,Personal computers
+15-2041.00,Statisticians,Desktop computers,43211507,Desktop computers
+15-2041.00,Statisticians,Laptop computers,43211503,Notebook computers
+15-2041.00,Statisticians,Personal computers,43211508,Personal computers
+15-2041.01,Biostatisticians,Computer data input scanners,43211711,Scanners
+15-2041.01,Biostatisticians,Computer laser printers,43212105,Laser printers
+15-2041.01,Biostatisticians,Desktop computers,43211507,Desktop computers
+15-2041.01,Biostatisticians,Laptop computers,43211503,Notebook computers
+15-2041.01,Biostatisticians,Mainframe computers,43211512,Mainframe computers
+15-2041.01,Biostatisticians,Personal computers,43211508,Personal computers
+15-2041.01,Biostatisticians,Plotters,43212107,Plotter printers
+15-2051.01,Business Intelligence Analysts,Computer servers,43211501,Computer servers
+15-2051.01,Business Intelligence Analysts,Data warehouse appliances,43211502,High end computer servers
+15-2051.01,Business Intelligence Analysts,Laser facsimile machines,44101508,Laser fax machine
+15-2051.01,Business Intelligence Analysts,Photocopiers,44101501,Photocopiers
+15-2051.01,Business Intelligence Analysts,Scanners,43211711,Scanners
+15-2051.01,Business Intelligence Analysts,Storage servers,43211501,Computer servers
+15-2051.02,Clinical Data Managers,Handheld computers,43211715,Portable data input terminals
+15-2051.02,Clinical Data Managers,Laptop computers,43211503,Notebook computers
+15-2051.02,Clinical Data Managers,Smartphones,43191501,Mobile phones
+15-2099.01,Bioinformatics Technicians,Computer clusters,43211515,Computer workstation
+15-2099.01,Bioinformatics Technicians,Computer workstation setups,43211515,Computer workstation
+15-2099.01,Bioinformatics Technicians,Desktop computers,43211507,Desktop computers
+15-2099.01,Bioinformatics Technicians,High throughput screening HTS systems,41105505,High throughput screening HTS systems in nucleic acid purification
+15-2099.01,Bioinformatics Technicians,Network file servers,43211502,High end computer servers
+15-2099.01,Bioinformatics Technicians,Nuclear magnetic resonance NMR spectrometers,41115409,Nuclear magnetic resonance NMR spectrometers
+15-2099.01,Bioinformatics Technicians,Semiconductor-based sequencers,41115811,Deoxyribonucleic sequence analyzers
+15-2099.01,Bioinformatics Technicians,Web servers,43211502,High end computer servers
+23-1011.00,Lawyers,Compact disk CD recorders,52161515,Compact disk players or recorders
+23-1011.00,Lawyers,Computer data input scanners,43211711,Scanners
+23-1011.00,Lawyers,Desktop computers,43211507,Desktop computers
+23-1011.00,Lawyers,Digital photocopiers,44101501,Photocopiers
+23-1011.00,Lawyers,Digital video disk DVD recorders,52161516,Digital video disk players or recorders
+23-1011.00,Lawyers,Laptop computers,43211503,Notebook computers
+23-1011.00,Lawyers,Liquid crystal display LCD projectors,45111614,Liquid crystal display projector
+23-1011.00,Lawyers,Optical character readers,43211717,Optical character recognition systems
+23-1011.00,Lawyers,Overhead projectors,45111607,Overhead projectors
+23-1011.00,Lawyers,Personal computers,43211508,Personal computers
+23-1011.00,Lawyers,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+23-1011.00,Lawyers,Universal serial bus USB flash drives,43201813,High capacity removable media drives
+23-1012.00,Judicial Law Clerks,Computer inkjet printers,43212104,Inkjet printers
+23-1012.00,Judicial Law Clerks,Computer laser printers,43212105,Laser printers
+23-1012.00,Judicial Law Clerks,Document scanners,43211711,Scanners
+23-1012.00,Judicial Law Clerks,Laser facsimile machines,44101508,Laser fax machine
+23-1012.00,Judicial Law Clerks,Personal computers,43211508,Personal computers
+23-1012.00,Judicial Law Clerks,Photocopying equipment,44101501,Photocopiers
+23-1012.00,Judicial Law Clerks,Tablet computers,43211509,Tablet computers
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Computer data input scanners,43211711,Scanners
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Desktop computers,43211507,Desktop computers
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Laser facsimile machines,44101508,Laser fax machine
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Multi-line telephone systems,43191507,Special purpose telephones
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Notebook computers,43211503,Notebook computers
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Personal computers,43211508,Personal computers
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Photocopying equipment,44101501,Photocopiers
+23-2011.00,Paralegals and Legal Assistants,Desktop computers,43211507,Desktop computers
+23-2011.00,Paralegals and Legal Assistants,Image scanners,43211711,Scanners
+23-2011.00,Paralegals and Legal Assistants,Laser facsimile machines,44101508,Laser fax machine
+23-2011.00,Paralegals and Legal Assistants,Notebook computers,43211503,Notebook computers
+23-2011.00,Paralegals and Legal Assistants,Optical character recognition equipment,43211717,Optical character recognition systems
+23-2011.00,Paralegals and Legal Assistants,Personal computers,43211508,Personal computers
+23-2011.00,Paralegals and Legal Assistants,Photocopiers,44101501,Photocopiers
+23-2011.00,Paralegals and Legal Assistants,Scanners,43211711,Scanners
+27-3031.00,Public Relations Specialists,Computer laser printers,43212105,Laser printers
+27-3031.00,Public Relations Specialists,Desktop computers,43211507,Desktop computers
+27-3031.00,Public Relations Specialists,Laptop computers,43211503,Notebook computers
+27-3031.00,Public Relations Specialists,Multi-line telephone systems,43191507,Special purpose telephones
+27-3031.00,Public Relations Specialists,Personal computers,43211508,Personal computers
+27-3031.00,Public Relations Specialists,Photocopying equipment,44101501,Photocopiers
+27-3042.00,Technical Writers,Compact digital cameras,45121504,Digital cameras
+27-3042.00,Technical Writers,Computer data input scanners,43211711,Scanners
+27-3042.00,Technical Writers,Desktop computers,43211507,Desktop computers
+27-3042.00,Technical Writers,Laptop computers,43211503,Notebook computers
+27-3042.00,Technical Writers,Personal computers,43211508,Personal computers
+27-3042.00,Technical Writers,Universal serial bus USB flash drives,43201813,High capacity removable media drives
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",10-key calculators,44101809,Desktop calculator
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Computer data input scanners,43211711,Scanners
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Desktop computers,43211507,Desktop computers
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Laptop computers,43211503,Notebook computers
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Laser facsimile machines,44101508,Laser fax machine
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Mobile computing devices,43211511,Wearable computing devices
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Multi-line telephone systems,43191507,Special purpose telephones
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Notebook computers,43211503,Notebook computers
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Personal computers,43211508,Personal computers
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Photocopying equipment,44101501,Photocopiers
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Tablet computers,43211509,Tablet computers
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Desktop computers,43211507,Desktop computers
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Laptop computers,43211503,Notebook computers
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Laser printers,43212105,Laser printers
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Light-emitting diode LED projectors,45111614,Liquid crystal display projector
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Mobile telephones,43191501,Mobile phones
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Notebook computers,43211503,Notebook computers
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Personal computers,43211508,Personal computers
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,10-key calculators,44101809,Desktop calculator
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Computer data input scanners,43211711,Scanners
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Computer laser printers,43212105,Laser printers
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Desktop computers,43211507,Desktop computers
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Laptop computers,43211503,Notebook computers
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Laser facsimile machines,44101508,Laser fax machine
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Liquid crystal display LCD projectors,45111614,Liquid crystal display projector
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Multi-line telephone systems,43191507,Special purpose telephones
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Personal computers,43211508,Personal computers
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Photocopiers,44101501,Photocopiers
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Photocopying equipment,44101501,Photocopiers
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Postal scales,41111510,Postal scales
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Scanners,43211711,Scanners
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Voice mail systems,43221519,Voice mail systems
+43-3011.00,Bill and Account Collectors,Amplified telephones,43191507,Special purpose telephones
+43-3011.00,Bill and Account Collectors,Autodialers,43221507,Autodialers
+43-3011.00,Bill and Account Collectors,Laptop computers,43211503,Notebook computers
+43-3011.00,Bill and Account Collectors,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+43-3011.00,Bill and Account Collectors,Predictive dialers,43221507,Autodialers
+43-3011.00,Bill and Account Collectors,Scanners,43211711,Scanners
+43-3021.00,Billing and Posting Clerks,10-key calculators,44101809,Desktop calculator
+43-3021.00,Billing and Posting Clerks,Billing machines,44101803,Accounting machines
+43-3021.00,Billing and Posting Clerks,Bookkeeping machines,44101803,Accounting machines
+43-3021.00,Billing and Posting Clerks,Check and document signers,44101901,Check endorsing machines
+43-3021.00,Billing and Posting Clerks,Check cancelling machines,44101901,Check endorsing machines
+43-3021.00,Billing and Posting Clerks,Check filing cabinets,56101702,Filing cabinets or accessories
+43-3021.00,Billing and Posting Clerks,Check sorting machines,44102502,Sorters
+43-3021.00,Billing and Posting Clerks,Desktop computers,43211507,Desktop computers
+43-3021.00,Billing and Posting Clerks,Digital cameras,45121504,Digital cameras
+43-3021.00,Billing and Posting Clerks,Digital postal meters,44102101,Franking or postage machines
+43-3021.00,Billing and Posting Clerks,Envelope opening machines,44102102,Mail opening machines
+43-3021.00,Billing and Posting Clerks,Envelope sealing machines,44102103,Mail sealing machines
+43-3021.00,Billing and Posting Clerks,Envelope stuffers,44102103,Mail sealing machines
+43-3021.00,Billing and Posting Clerks,Handheld calculators,44101807,Pocket calculator
+43-3021.00,Billing and Posting Clerks,Laser facsimile machines,44101508,Laser fax machine
+43-3021.00,Billing and Posting Clerks,Magnetic ink character recognition MICR encoding machines,43211717,Optical character recognition systems
+43-3021.00,Billing and Posting Clerks,Magnetic ink character recognition MICR printers,43212114,Digital image printers
+43-3021.00,Billing and Posting Clerks,Magnetic ink character recognition MICR readers,43211717,Optical character recognition systems
+43-3021.00,Billing and Posting Clerks,Mechanical postal meters,44102101,Franking or postage machines
+43-3021.00,Billing and Posting Clerks,Microfilm cameras,45121801,Microfilm cameras
+43-3021.00,Billing and Posting Clerks,Paper collaters,44101606,Paper sorting machines
+43-3021.00,Billing and Posting Clerks,Paper folders,44102106,Letter folders
+43-3021.00,Billing and Posting Clerks,Photocopiers,44101501,Photocopiers
+43-3021.00,Billing and Posting Clerks,Proof machines,44101808,Scientific calculator
+43-3021.00,Billing and Posting Clerks,Scanners,43211711,Scanners
+43-3021.00,Billing and Posting Clerks,Shipping scales,41111510,Postal scales
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",10-key calculators,44101809,Desktop calculator
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Desktop computers,43211507,Desktop computers
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Financial calculators,44101808,Scientific calculator
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Image scanners,43211711,Scanners
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Ledger sheets,14111513,Ledger paper
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Notebook computers,43211503,Notebook computers
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Receipt books,14111802,Receipts or receipt books
+43-3041.00,Gambling Cage Workers,10-key calculators,44101809,Desktop calculator
+43-3041.00,Gambling Cage Workers,Automatic coin sorters,44102502,Sorters
+43-3041.00,Gambling Cage Workers,Automatic coin wrappers,44102503,Coin wrapper machines
+43-3041.00,Gambling Cage Workers,Cash advance terminals,48111404,Electronic funds transfer point of sale equipment
+43-3041.00,Gambling Cage Workers,Cash registers,44101804,Cash registers
+43-3041.00,Gambling Cage Workers,Coin sorting setups,44111603,Coin sorters
+43-3041.00,Gambling Cage Workers,Credit card processing machines,43211702,Magnetic stripe readers and encoders
+43-3041.00,Gambling Cage Workers,Currency scanners,44102501,Money counting machines
+43-3041.00,Gambling Cage Workers,Desktop computers,43211507,Desktop computers
+43-3041.00,Gambling Cage Workers,Personal computers,43211508,Personal computers
+43-3041.00,Gambling Cage Workers,Security alarm systems,46171604,Alarm systems
+43-3051.00,Payroll and Timekeeping Clerks,10-key calculators,44101809,Desktop calculator
+43-3051.00,Payroll and Timekeeping Clerks,Computer terminals,43211510,Mainframe console or dumb terminals
+43-3051.00,Payroll and Timekeeping Clerks,Desktop computers,43211507,Desktop computers
+43-3051.00,Payroll and Timekeeping Clerks,Personal computers,43211508,Personal computers
+43-3061.00,Procurement Clerks,Copy machines,44101501,Photocopiers
+43-3061.00,Procurement Clerks,Document scanners,43211711,Scanners
+43-3061.00,Procurement Clerks,Electronic cash registers,44101804,Cash registers
+43-3061.00,Procurement Clerks,Laser facsimile machines,44101508,Laser fax machine
+43-3061.00,Procurement Clerks,Multiline telephone systems,43191507,Special purpose telephones
+43-3061.00,Procurement Clerks,Personal computers,43211508,Personal computers
+43-3071.00,Tellers,10-key calculators,44101809,Desktop calculator
+43-3071.00,Tellers,Automatic teller machines ATMs,48111401,Automatic teller machines ATMs
+43-3071.00,Tellers,Cash advance terminals,48111404,Electronic funds transfer point of sale equipment
+43-3071.00,Tellers,Check encoders,44101901,Check endorsing machines
+43-3071.00,Tellers,Check validation printers,43212110,Multi function printers
+43-3071.00,Tellers,Checkwriters,44101902,Check writing machines
+43-3071.00,Tellers,Currency counters,44102501,Money counting machines
+43-3071.00,Tellers,Desktop computers,43211507,Desktop computers
+43-3071.00,Tellers,Document printers,43212105,Laser printers
+43-3071.00,Tellers,Filmers,45121801,Microfilm cameras
+43-3071.00,Tellers,Journal printers,43212110,Multi function printers
+43-3071.00,Tellers,Microfilmers,45121804,Microfilm processors
+43-3071.00,Tellers,Official check imprinters,44101901,Check endorsing machines
+43-3071.00,Tellers,Online video terminals,45111902,Videoconferencing systems
+43-3071.00,Tellers,Passbook printers,43212110,Multi function printers
+43-3071.00,Tellers,Personal computers,43211508,Personal computers
+43-3071.00,Tellers,Receipt printers,43212112,Point of sale POS receipt printers
+43-3071.00,Tellers,Scanners,43211711,Scanners
+43-3071.00,Tellers,Teller alarms,46171604,Alarm systems
+43-3071.00,Tellers,Teller terminals,43211510,Mainframe console or dumb terminals
+43-3071.00,Tellers,Vault security alarms,46171604,Alarm systems
+43-4011.00,Brokerage Clerks,10-key calculators,44101809,Desktop calculator
+43-4011.00,Brokerage Clerks,Desktop computers,43211507,Desktop computers
+43-4011.00,Brokerage Clerks,Multi-line telephone systems,43191507,Special purpose telephones
+43-4011.00,Brokerage Clerks,Personal computers,43211508,Personal computers
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Computer data input scanners,43211711,Scanners
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Computer laser printers,43212105,Laser printers
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Copy machines,44101501,Photocopiers
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Credit card processing machines,43211702,Magnetic stripe readers and encoders
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Electric typewriters,44102602,Typewriters
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Laser facsimile machines,44101508,Laser fax machine
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Multiline telephone systems,43191507,Special purpose telephones
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Personal computers,43211508,Personal computers
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Printing calculators,44101810,Printer calculator
+43-4051.00,Customer Service Representatives,Autodialing systems,43221507,Autodialers
+43-4051.00,Customer Service Representatives,Automatic call distribution ACD system,43221502,Automatic call distributor ACD
+43-4051.00,Customer Service Representatives,Calling line identification equipment,43221505,Standalone telephone caller identification
+43-4051.00,Customer Service Representatives,Cash registers,44101804,Cash registers
+43-4051.00,Customer Service Representatives,Desktop computers,43211507,Desktop computers
+43-4051.00,Customer Service Representatives,Dialed number identification systems DNIS,43221505,Standalone telephone caller identification
+43-4051.00,Customer Service Representatives,Global positioning system GPS receivers,52161518,Global positioning system GPS receiver
+43-4051.00,Customer Service Representatives,Multi-line telephone systems,43191507,Special purpose telephones
+43-4051.00,Customer Service Representatives,On hold players,43221523,Music or message on hold player
+43-4051.00,Customer Service Representatives,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+43-4051.00,Customer Service Representatives,Predictive dialers,43221507,Autodialers
+43-4051.00,Customer Service Representatives,Scanners,43211711,Scanners
+43-4051.00,Customer Service Representatives,Voice broadcasting systems,43221501,Automated attendant systems
+43-4051.00,Customer Service Representatives,Wireless telephone headsets,43191609,Phone headsets
+43-4051.00,Customer Service Representatives,Wireless telephone systems,43191508,Digital telephones
+43-4141.00,New Accounts Clerks,10-key calculators,44101809,Desktop calculator
+43-4141.00,New Accounts Clerks,Personal computers,43211508,Personal computers
+43-4141.00,New Accounts Clerks,Teller terminals,43211510,Mainframe console or dumb terminals
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",10-key calculators,44101809,Desktop calculator
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",Desktop computers,43211507,Desktop computers
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",Document binding equipment,44101602,Paper punching or binding machines
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",Laser facsimile machines,44101508,Laser fax machine
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",Mainframe computers,43211512,Mainframe computers
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",Personal computers,43211508,Personal computers
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",Photocopiers,44101501,Photocopiers
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",Photocopying equipment,44101501,Photocopiers
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",Scanners,43211711,Scanners
+43-4171.00,Receptionists and Information Clerks,Credit card processing machines,43211702,Magnetic stripe readers and encoders
+43-4171.00,Receptionists and Information Clerks,Data input scanners,43211711,Scanners
+43-4171.00,Receptionists and Information Clerks,Desktop computers,43211507,Desktop computers
+43-4171.00,Receptionists and Information Clerks,Dictation equipment,44102605,Dictation machines
+43-4171.00,Receptionists and Information Clerks,Electric typewriters,44102602,Typewriters
+43-4171.00,Receptionists and Information Clerks,Filing Cabinets,56101702,Filing cabinets or accessories
+43-4171.00,Receptionists and Information Clerks,Handheld calculators,44101807,Pocket calculator
+43-4171.00,Receptionists and Information Clerks,Laser facsimile machines,44101508,Laser fax machine
+43-4171.00,Receptionists and Information Clerks,Multi-line switchboards,43221504,Premise branch exchange PBX systems
+43-4171.00,Receptionists and Information Clerks,Multi-line telephone systems,43191507,Special purpose telephones
+43-4171.00,Receptionists and Information Clerks,Personal computers,43211508,Personal computers
+43-4171.00,Receptionists and Information Clerks,Photocopying equipment,44101501,Photocopiers
+43-4171.00,Receptionists and Information Clerks,Postage machines,44102101,Franking or postage machines
+43-4171.00,Receptionists and Information Clerks,Public address PA systems,45111705,Public address systems
+43-4171.00,Receptionists and Information Clerks,Scanners,43211711,Scanners
+43-4171.00,Receptionists and Information Clerks,Switchboards,43221504,Premise branch exchange PBX systems
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,10-key calculators,44101809,Desktop calculator
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Data input scanners,43211711,Scanners
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Desktop computers,43211507,Desktop computers
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Dictation equipment,44102605,Dictation machines
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Digital cameras,45121504,Digital cameras
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Electric typewriters,44102602,Typewriters
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Handheld calculators,44101807,Pocket calculator
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Handheld computers,43211715,Portable data input terminals
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Laptop computers,43211503,Notebook computers
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Laser facsimile machines,44101508,Laser fax machine
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Liquid crystal display LCD video projectors,45111614,Liquid crystal display projector
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Multi-line telephone systems,43191507,Special purpose telephones
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Pagers,43191502,Pagers
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Personal computers,43211508,Personal computers
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Photocopying equipment,44101501,Photocopiers
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Scanners,43211711,Scanners
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Data input scanners,43211711,Scanners
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Desktop computers,43211507,Desktop computers
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Dictation equipment,44102605,Dictation machines
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Digital cameras,45121504,Digital cameras
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Handheld calculators,44101807,Pocket calculator
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Handheld computers,43211715,Portable data input terminals
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Laptop computers,43211503,Notebook computers
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Laser facsimile machines,44101508,Laser fax machine
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Mobile phones,43191501,Mobile phones
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Multi-line telephone systems,43191507,Special purpose telephones
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Pagers,43191502,Pagers
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Personal computers,43211508,Personal computers
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Personal digital assistants PDA,43211504,Personal digital assistant PDAs or organizers
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Photocopiers,44101501,Photocopiers
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Photocopying equipment,44101501,Photocopiers
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Scanners,43211711,Scanners
+43-9061.00,"Office Clerks, General",10-key calculators,44101809,Desktop calculator
+43-9061.00,"Office Clerks, General",Computer laser printers,43212105,Laser printers
+43-9061.00,"Office Clerks, General",Computer terminals,43211510,Mainframe console or dumb terminals
+43-9061.00,"Office Clerks, General",Data input scanners,43211711,Scanners
+43-9061.00,"Office Clerks, General",Desktop computers,43211507,Desktop computers
+43-9061.00,"Office Clerks, General",Dictation equipment,44102605,Dictation machines
+43-9061.00,"Office Clerks, General",Digital duplicating machines,44101505,Digital duplicators
+43-9061.00,"Office Clerks, General",Electric typewriters,44102602,Typewriters
+43-9061.00,"Office Clerks, General",Laptop computers,43211503,Notebook computers
+43-9061.00,"Office Clerks, General",Laser facsimile machines,44101508,Laser fax machine
+43-9061.00,"Office Clerks, General",Letter folding machines,44102106,Letter folders
+43-9061.00,"Office Clerks, General",Multi-line telephone systems,43191507,Special purpose telephones
+43-9061.00,"Office Clerks, General",Personal computers,43211508,Personal computers
+43-9061.00,"Office Clerks, General",Photocopiers,44101501,Photocopiers
+43-9061.00,"Office Clerks, General",Photocopying equipment,44101501,Photocopiers
+43-9061.00,"Office Clerks, General",Postage machines,44102101,Franking or postage machines
+43-9061.00,"Office Clerks, General",Scanners,43211711,Scanners
+43-9061.00,"Office Clerks, General",Switchboards,43221504,Premise branch exchange PBX systems
+43-9061.00,"Office Clerks, General",Typewriters,44102602,Typewriters
+43-9061.00,"Office Clerks, General",Voice mail systems,43221519,Voice mail systems
+43-9111.00,Statistical Assistants,10-key calculators,44101809,Desktop calculator
+43-9111.00,Statistical Assistants,Desktop computers,43211507,Desktop computers
+43-9111.00,Statistical Assistants,Graphing calculators,44101808,Scientific calculator
+43-9111.00,Statistical Assistants,Laptop computers,43211503,Notebook computers
+43-9111.00,Statistical Assistants,Liquid crystal display LCD video projectors,45111614,Liquid crystal display projector
+43-9111.00,Statistical Assistants,Personal computers,43211508,Personal computers
+43-9111.00,Statistical Assistants,Supercomputers,43211512,Mainframe computers
+43-9111.00,Statistical Assistants,Universal serial bus USB flash drives,43201813,High capacity removable media drives

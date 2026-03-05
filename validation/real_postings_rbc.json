@@ -1,0 +1,190 @@
+{
+  "source": "LinkedIn",
+  "extraction_date": "2026-03-04",
+  "bank": "RBC",
+  "postings": [
+    {
+      "job_id": 4380159907,
+      "title": "Director, Consumer Insights Transformation",
+      "location": "Toronto ON",
+      "tasks": [
+        "Lead the evolution of RBC's consumer insights practice by developing strategies that enable the triangulation of multiple sources of insight at scale.",
+        "Leverage mixed method customer research and data analytics to develop and maintain a holistic understanding of RBC customers' needs and contexts.",
+        "Act as a strategic storyteller, providing consistency and simplicity in our customer experience insights across a variety of audiences",
+        "Support additional research and CX responsibilities as needed, including contributing to special projects, operational coordination, and cross-functional initiatives"
+      ]
+    },
+    {
+      "job_id": 4372226208,
+      "title": "Senior Manager, Reporting and Analytics",
+      "location": "Toronto ON",
+      "tasks": [
+        "Lead end-to-end analytics projects and deliver actionable insights to stakeholders",
+        "Develop and maintain reporting frameworks and dashboards",
+        "Manage team of analysts and coordinate cross-functional data initiatives",
+        "Present findings and recommendations to senior leadership",
+        "Drive continuous improvement in reporting processes and analytics capabilities",
+        "Establish data quality standards and governance practices"
+      ]
+    },
+    {
+      "job_id": 4375448733,
+      "title": "Sr. Manager, Reporting & Analytics",
+      "location": "Toronto ON",
+      "tasks": [
+        "System Migration & Modernization: Lead the migration of reports from legacy SAS systems to Snowflake/Tableau, ensuring seamless transitions and minimal business disruption",
+        "Requirements Gathering & Analysis: Conduct discovery sessions with business stakeholders to understand reporting needs, pain points, and analytics requirements; document and prioritize requirements to inform solution design",
+        "Dashboard & Report Development: Design and build intuitive dashboards and reports for diverse WMC stakeholders including Investment Advisors, Branch Managers, Regional Managers, and Head Office teams",
+        "Data Ecosystem Expertise: Develop deep knowledge of our data landscape, identify authoritative data sources, and become a go-to resource for data location and accessibility questions",
+        "Collaboration & Stakeholder Management: Work closely with data engineering, IT, and business units to ensure alignment on data strategies, reporting standards, and platform adoption",
+        "Training & Enablement: Champion self-service analytics by guiding business users in effectively leveraging BI tools and interpreting data",
+        "Data Governance & Quality: Establish and enforce data quality standards, documentation practices, and metadata management to ensure trust and consistency in reporting",
+        "Strategic Planning: Contribute to the team's analytics roadmap by identifying opportunities for automation, innovation, and efficiency improvements",
+        "Performance Monitoring: Track and report on key performance metrics, identify trends and anomalies, and proactively surface insights to drive business decisions",
+        "Risk & Compliance Alignment: Ensure all reporting solutions comply with internal policies, regulatory requirements, and audit expectations",
+        "Vendor & Tool Evaluation: Assess emerging analytics tools and technologies and make recommendations to leadership on best-fit solutions",
+        "Cross-functional Support: Provide ad hoc analytical support to various business lines during peak periods, regulatory reviews, or special initiatives",
+        "Process Documentation: Maintain comprehensive documentation of all reports, data flows, and business logic to ensure continuity and knowledge sharing"
+      ]
+    },
+    {
+      "job_id": 4364495434,
+      "title": "Senior Manager, Reporting & Analytics",
+      "location": "Toronto ON",
+      "tasks": [
+        "Lead and develop a team of reporting analysts, providing mentorship, coaching, and career development support",
+        "Design and implement comprehensive reporting frameworks that align with business objectives and strategic priorities",
+        "Oversee the development and maintenance of dashboards, scorecards, and reports for senior leadership and business units",
+        "Partner with data engineering teams to improve data infrastructure, ensure data quality, and optimize data flows for reporting",
+        "Drive adoption of modern BI tools and analytics platforms across the organization",
+        "Manage stakeholder relationships and translate business requirements into actionable analytics solutions",
+        "Ensure compliance with regulatory reporting requirements and internal audit standards",
+        "Identify opportunities for process automation and efficiency improvements in reporting workflows",
+        "Lead special projects and cross-functional initiatives related to data and analytics strategy",
+        "Establish and maintain data governance standards, policies, and best practices for the reporting function",
+        "Present insights and recommendations to executive leadership and cross-functional stakeholders",
+        "Contribute to the development of the annual analytics roadmap and strategic planning process",
+        "Monitor industry trends and emerging technologies to recommend improvements to the analytics ecosystem"
+      ]
+    },
+    {
+      "job_id": 4370926293,
+      "title": "Director, Talent Cycle Operations",
+      "location": "Mississauga ON",
+      "tasks": [
+        "Lead the design and implementation of enterprise-wide talent management processes and programs",
+        "Drive continuous improvement of talent cycle operations including performance management, succession planning, and talent reviews",
+        "Partner with HR Business Partners and business leaders to ensure talent programs align with organizational strategy",
+        "Oversee the development and maintenance of talent management technology platforms and tools",
+        "Develop metrics and analytics frameworks to measure the effectiveness of talent programs",
+        "Manage vendor relationships and evaluate third-party talent management solutions",
+        "Lead change management efforts for new talent program implementations",
+        "Ensure compliance with regulatory requirements and internal policies related to talent management",
+        "Build and maintain strong relationships with key stakeholders across the organization",
+        "Design training programs and resources to support talent management capabilities",
+        "Lead cross-functional project teams to deliver talent-related strategic initiatives",
+        "Analyze talent trends and develop insights to inform workforce planning decisions",
+        "Present recommendations and progress updates to senior leadership and governance committees",
+        "Develop and maintain documentation of talent processes, policies, and procedures",
+        "Drive innovation in talent management practices by staying current with industry best practices",
+        "Manage program budgets and resource allocation for talent management initiatives",
+        "Coordinate with global HR teams to ensure consistency in talent management approaches",
+        "Support annual employee engagement survey processes and action planning",
+        "Establish and maintain data quality standards for talent-related data",
+        "Monitor and report on key talent metrics including retention, diversity, and succession readiness",
+        "Lead the integration of new acquisitions into enterprise talent management frameworks",
+        "Oversee the development of talent program communications and change management plans",
+        "Manage relationships with academic institutions and external talent development organizations"
+      ]
+    },
+    {
+      "job_id": 4377013691,
+      "title": "Director, Process Practice Management and Strategy Office",
+      "location": "Toronto ON",
+      "tasks": [
+        "Lead the development and execution of the enterprise process management strategy",
+        "Establish and maintain process governance frameworks, standards, and best practices",
+        "Drive continuous improvement initiatives across the organization using lean and agile methodologies",
+        "Partner with senior leadership to align process improvement priorities with business strategy",
+        "Oversee the process management practice including methodology, tools, and training programs",
+        "Manage the strategy office function including strategic planning, reporting, and portfolio management",
+        "Build and develop a high-performing team of process improvement professionals",
+        "Develop metrics and analytics frameworks to measure process performance and improvement impact",
+        "Lead change management efforts for large-scale process transformation initiatives"
+      ]
+    },
+    {
+      "job_id": 4376136958,
+      "title": "Senior Manager, Business Intelligence and Analytics",
+      "location": "Toronto ON",
+      "tasks": [
+        "Lead the development and implementation of business intelligence solutions across the organization",
+        "Design and build advanced analytics models and dashboards to support data-driven decision making",
+        "Partner with business stakeholders to identify analytics opportunities and translate requirements into solutions",
+        "Manage and develop a team of BI analysts and data professionals",
+        "Establish data governance standards and best practices for BI reporting",
+        "Drive adoption of self-service analytics tools and data literacy across the organization",
+        "Ensure data quality, accuracy, and consistency across all BI solutions",
+        "Evaluate emerging BI technologies and make recommendations for platform improvements",
+        "Present insights and recommendations to senior leadership and executive stakeholders",
+        "Lead cross-functional analytics projects and coordinate with IT and data engineering teams",
+        "Develop and maintain documentation of BI solutions, data models, and business logic",
+        "Contribute to the annual analytics strategy and technology roadmap"
+      ]
+    },
+    {
+      "job_id": 4379992640,
+      "title": "Senior Manager, People Risk Reporting & Analytics",
+      "location": "Toronto ON",
+      "tasks": [
+        "Lead the development and maintenance of people risk reporting frameworks and dashboards",
+        "Design and implement analytics solutions to identify, measure, and monitor people-related risks",
+        "Partner with HR Business Partners and risk management teams to ensure alignment on people risk metrics",
+        "Develop predictive analytics models to identify emerging workforce risks and trends",
+        "Present people risk insights and recommendations to senior leadership and governance committees",
+        "Ensure compliance with regulatory requirements related to workforce risk reporting",
+        "Manage and develop a team of analysts focused on people risk data and reporting",
+        "Establish data quality standards and governance practices for people-related data",
+        "Lead the integration of people risk analytics into enterprise risk management frameworks",
+        "Evaluate emerging analytics tools and technologies for people risk applications",
+        "Coordinate with global HR teams to ensure consistency in people risk reporting across regions",
+        "Develop training programs to build people risk analytics capabilities across HR",
+        "Drive process automation and efficiency improvements in people risk reporting workflows",
+        "Lead cross-functional projects related to workforce analytics and risk management",
+        "Contribute to the development of people risk policies, standards, and procedures",
+        "Monitor industry trends and best practices in people risk analytics and reporting",
+        "Support internal and external audit processes related to people risk data and reporting",
+        "Develop and maintain comprehensive documentation of people risk reporting methodologies"
+      ]
+    },
+    {
+      "job_id": 4375620720,
+      "title": "Senior Manager, Analytics & Measurement",
+      "location": "Toronto ON",
+      "tasks": [
+        "Lead the development and implementation of analytics and measurement frameworks",
+        "Design and execute A/B testing and experimentation programs to optimize business outcomes",
+        "Partner with marketing and product teams to develop attribution models and measure campaign effectiveness",
+        "Manage and mentor a team of analytics professionals",
+        "Present insights and recommendations to senior leadership",
+        "Establish measurement standards and best practices across the organization",
+        "Drive adoption of advanced analytics techniques including machine learning and predictive modeling",
+        "Ensure data quality and consistency across measurement platforms"
+      ]
+    },
+    {
+      "job_id": 4378706023,
+      "title": "Manager, Business Performance & Analytics",
+      "location": "Toronto ON",
+      "tasks": [
+        "Lead business performance analysis and reporting for key business lines",
+        "Develop and maintain performance dashboards and scorecards for senior leadership",
+        "Conduct ad hoc analysis to support strategic decision making",
+        "Partner with business units to identify performance improvement opportunities",
+        "Present findings and recommendations to stakeholders",
+        "Drive process improvements in reporting and analytics workflows",
+        "Manage relationships with data providers and technology vendors"
+      ]
+    }
+  ]
+}

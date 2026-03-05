@@ -1,0 +1,956 @@
+onet_soc_code,title,reported_job_title,shown_in_my_next_move
+11-1011.00,Chief Executives,CEO (Chief Executive Officer),Y
+11-1011.00,Chief Executives,Chief Diversity Officer (CDO),N
+11-1011.00,Chief Executives,Chief Financial Officer (CFO),Y
+11-1011.00,Chief Executives,Chief Information Officer (CIO),N
+11-1011.00,Chief Executives,Chief Operating Officer (COO),Y
+11-1011.00,Chief Executives,Chief Technical Officer (CTO),N
+11-1011.00,Chief Executives,Executive Director,N
+11-1011.00,Chief Executives,Executive Vice President (EVP),N
+11-1011.00,Chief Executives,Operations Vice President (Operations VP),N
+11-1011.00,Chief Executives,President,Y
+11-1011.03,Chief Sustainability Officers,Chief Sustainability Officer (CSO),Y
+11-1011.03,Chief Sustainability Officers,Corporate Sustainability Process Manager,N
+11-1011.03,Chief Sustainability Officers,CSR and Sustainability VP (Corporate Social Responsibility and Sustainability Vice President),N
+11-1011.03,Chief Sustainability Officers,Sustainability Chancellor,N
+11-1011.03,Chief Sustainability Officers,Sustainability Chief,N
+11-1011.03,Chief Sustainability Officers,Sustainability Director,Y
+11-1011.03,Chief Sustainability Officers,Sustainability Initiatives Vice President (Sustainability Initiatives VP),N
+11-1011.03,Chief Sustainability Officers,Sustainability Manager,Y
+11-1011.03,Chief Sustainability Officers,Sustainability Programs Director,N
+11-1011.03,Chief Sustainability Officers,Sustainable Design Director,Y
+11-1021.00,General and Operations Managers,Business Manager,N
+11-1021.00,General and Operations Managers,Center Manager,N
+11-1021.00,General and Operations Managers,Department Manager,N
+11-1021.00,General and Operations Managers,District Manager,N
+11-1021.00,General and Operations Managers,General Manager (GM),Y
+11-1021.00,General and Operations Managers,Operations Director,Y
+11-1021.00,General and Operations Managers,Operations General Manager (Operations GM),N
+11-1021.00,General and Operations Managers,Operations Manager,Y
+11-1021.00,General and Operations Managers,Plant Superintendent,N
+11-1021.00,General and Operations Managers,Store Manager,Y
+11-2021.00,Marketing Managers,Account Supervisor,N
+11-2021.00,Marketing Managers,Brand Manager,Y
+11-2021.00,Marketing Managers,Business Development Director,N
+11-2021.00,Marketing Managers,Business Development Manager,Y
+11-2021.00,Marketing Managers,Commercial Lines Manager,N
+11-2021.00,Marketing Managers,Market Development Executive,N
+11-2021.00,Marketing Managers,Marketing Coordinator,N
+11-2021.00,Marketing Managers,Marketing Director,Y
+11-2021.00,Marketing Managers,Marketing Manager,Y
+11-2021.00,Marketing Managers,Product Manager,N
+11-2022.00,Sales Managers,District Sales Manager,Y
+11-2022.00,Sales Managers,National Sales Manager,N
+11-2022.00,Sales Managers,Regional Sales Manager,N
+11-2022.00,Sales Managers,Sales and Marketing Vice President (Sales and Marketing VP),N
+11-2022.00,Sales Managers,Sales Director,Y
+11-2022.00,Sales Managers,Sales Manager,Y
+11-2022.00,Sales Managers,Sales Supervisor,N
+11-2022.00,Sales Managers,Sales Vice President (Sales VP),Y
+11-3013.00,Facilities Managers,Building Maintenance Superintendent,N
+11-3013.00,Facilities Managers,Building Services Supervisor,N
+11-3013.00,Facilities Managers,Facilities Coordinator,N
+11-3013.00,Facilities Managers,Facilities Director,Y
+11-3013.00,Facilities Managers,Facilities Engineer,N
+11-3013.00,Facilities Managers,Facilities Maintenance Manager,Y
+11-3013.00,Facilities Managers,Facilities Manager,Y
+11-3013.00,Facilities Managers,Facilities Operations Manager (Facilities Ops Manager),Y
+11-3013.00,Facilities Managers,Facilities Operations Specialist (Facilities Ops Specialist),N
+11-3013.00,Facilities Managers,Maintenance Superintendent,N
+11-3013.01,Security Managers,Corporate Physical Security Supervisor,Y
+11-3013.01,Security Managers,Corporate Security Manager,Y
+11-3013.01,Security Managers,Security Director,Y
+11-3013.01,Security Managers,Security Manager,Y
+11-3021.00,Computer and Information Systems Managers,Application Development Director,N
+11-3021.00,Computer and Information Systems Managers,Computing Services Director,N
+11-3021.00,Computer and Information Systems Managers,Data Processing Manager,N
+11-3021.00,Computer and Information Systems Managers,Information Systems Director (IS Director),Y
+11-3021.00,Computer and Information Systems Managers,Information Systems Manager (IS Manager),Y
+11-3021.00,Computer and Information Systems Managers,Information Systems Supervisor (IS Supervisor),N
+11-3021.00,Computer and Information Systems Managers,Information Technology Director (IT Director),Y
+11-3021.00,Computer and Information Systems Managers,Information Technology Manager (IT Manager),Y
+11-3021.00,Computer and Information Systems Managers,MIS Director (Management Information Systems Director),N
+11-3021.00,Computer and Information Systems Managers,Technical Services Manager,N
+11-3031.00,Financial Managers,Accounting Supervisor,N
+11-3031.00,Financial Managers,Banking Center Manager (BCM),Y
+11-3031.00,Financial Managers,Branch Manager,Y
+11-3031.00,Financial Managers,Business Banking Manager,N
+11-3031.00,Financial Managers,Credit Administration Manager,Y
+11-3031.00,Financial Managers,Credit Manager,N
+11-3031.00,Financial Managers,Financial Center Manager,Y
+11-3031.00,Financial Managers,Financial Planning Manager,N
+11-3031.00,Financial Managers,Financial Reporting Manager,N
+11-3031.00,Financial Managers,Financial Systems Manager,N
+11-3031.01,Treasurers and Controllers,Comptroller,Y
+11-3031.01,Treasurers and Controllers,Controller,Y
+11-3031.01,Treasurers and Controllers,Corporate Controller,N
+11-3031.01,Treasurers and Controllers,Corporate Treasurer,Y
+11-3031.01,Treasurers and Controllers,Regional Controller,N
+11-3031.01,Treasurers and Controllers,School Treasurer,N
+11-3031.01,Treasurers and Controllers,Treasurer,Y
+11-3031.01,Treasurers and Controllers,Treasury Consultant,N
+11-3031.03,Investment Fund Managers,Fixed Income Portfolio Manager,Y
+11-3031.03,Investment Fund Managers,Fixed Income Vice President (Fixed Income VP),Y
+11-3031.03,Investment Fund Managers,Investment Analysis Vice President (Investment Analysis VP),Y
+11-3031.03,Investment Fund Managers,Portfolio Manager,Y
+11-3111.00,Compensation and Benefits Managers,Benefits Coordinator,N
+11-3111.00,Compensation and Benefits Managers,Benefits Director,N
+11-3111.00,Compensation and Benefits Managers,Benefits Manager,Y
+11-3111.00,Compensation and Benefits Managers,Compensation and Benefits Director,N
+11-3111.00,Compensation and Benefits Managers,Compensation and Benefits Manager,Y
+11-3111.00,Compensation and Benefits Managers,Compensation Director,Y
+11-3111.00,Compensation and Benefits Managers,Compensation Manager,Y
+11-3111.00,Compensation and Benefits Managers,Employee Benefits Coordinator,N
+11-3111.00,Compensation and Benefits Managers,Employee Benefits Manager,N
+11-3111.00,Compensation and Benefits Managers,Payroll Manager,N
+11-3121.00,Human Resources Managers,Employee Relations Manager,Y
+11-3121.00,Human Resources Managers,HR Administration Director (Human Resources Administration Director),Y
+11-3121.00,Human Resources Managers,Human Resources Director (HR Director),Y
+11-3121.00,Human Resources Managers,Human Resources Manager (HR Manager),Y
+11-3121.00,Human Resources Managers,Human Resources Operations Manager,N
+11-3131.00,Training and Development Managers,Education and Development Manager,N
+11-3131.00,Training and Development Managers,L and D Director (Learning and Development Director),Y
+11-3131.00,Training and Development Managers,Learning Manager,Y
+11-3131.00,Training and Development Managers,Organizational Development Manager (OD Manager),N
+11-3131.00,Training and Development Managers,Staff Development Director,N
+11-3131.00,Training and Development Managers,Staff Training and Development Manager,N
+11-3131.00,Training and Development Managers,Training and Development Coordinator (T and D Coordinator),N
+11-3131.00,Training and Development Managers,Training and Development Director (T and D Director),N
+11-3131.00,Training and Development Managers,Training Director,Y
+11-3131.00,Training and Development Managers,Training Manager,Y
+11-9199.01,Regulatory Affairs Managers,"CMC Director (Chemistry, Manufacturing, and Controls Director)",N
+11-9199.01,Regulatory Affairs Managers,Compliance Director,Y
+11-9199.01,Regulatory Affairs Managers,Global RA Director (Global Regulatory Affairs Director),N
+11-9199.01,Regulatory Affairs Managers,Global RA Manager (Global Regulatory Affairs Manager),Y
+11-9199.01,Regulatory Affairs Managers,RA Director (Regulatory Affairs Director),Y
+11-9199.01,Regulatory Affairs Managers,RA Manager (Regulatory Affairs Manager),Y
+11-9199.01,Regulatory Affairs Managers,RA QA Director (Regulatory Affairs Quality Assurance Director),N
+11-9199.01,Regulatory Affairs Managers,RA VP (Regulatory Affairs Vice President),N
+11-9199.01,Regulatory Affairs Managers,Regulatory Director,N
+11-9199.01,Regulatory Affairs Managers,Vaccine RA Director (Vaccine Regulatory Affairs Director),N
+11-9199.02,Compliance Managers,Accreditation Lieutenant,N
+11-9199.02,Compliance Managers,Accreditation Manager,N
+11-9199.02,Compliance Managers,Compliance Director,Y
+11-9199.02,Compliance Managers,Compliance Manager,Y
+11-9199.02,Compliance Managers,Compliance Operations Manager,N
+11-9199.02,Compliance Managers,Environmental Health and Safety Director,N
+11-9199.02,Compliance Managers,Environmental Manager,Y
+11-9199.02,Compliance Managers,Environmental Program Manager,Y
+11-9199.02,Compliance Managers,"Health, Safety, and Environmental Manager (HSE Manager)",N
+11-9199.02,Compliance Managers,Risk Manager,N
+11-9199.08,Loss Prevention Managers,Asset Protection Manager,Y
+11-9199.08,Loss Prevention Managers,Logistics Loss Prevention Manager,N
+11-9199.08,Loss Prevention Managers,Loss Control Manager,N
+11-9199.08,Loss Prevention Managers,Loss Prevention Director,Y
+11-9199.08,Loss Prevention Managers,Loss Prevention Manager,Y
+11-9199.08,Loss Prevention Managers,Loss Prevention Operations Director,N
+11-9199.08,Loss Prevention Managers,Loss Prevention Operations Manager,Y
+11-9199.08,Loss Prevention Managers,Loss Prevention Supervisor,N
+11-9199.08,Loss Prevention Managers,Market Asset Protection Manager,N
+11-9199.09,Wind Energy Operations Managers,Service Site Manager,N
+11-9199.09,Wind Energy Operations Managers,Site Manager,Y
+11-9199.09,Wind Energy Operations Managers,Turbine Site Manager,N
+11-9199.09,Wind Energy Operations Managers,Wind Facilities Manager,N
+11-9199.09,Wind Energy Operations Managers,Wind Operations Supervisor,Y
+11-9199.09,Wind Energy Operations Managers,Wind Plant Manager,Y
+11-9199.09,Wind Energy Operations Managers,Wind Plant Operations Manager,N
+11-9199.09,Wind Energy Operations Managers,Wind Site Manager,Y
+11-9199.09,Wind Energy Operations Managers,Wind Site Supervisor,N
+11-9199.09,Wind Energy Operations Managers,Wind Technician Leader,N
+11-9199.10,Wind Energy Development Managers,Business Development Director,Y
+11-9199.10,Wind Energy Development Managers,Business Development Manager,Y
+11-9199.10,Wind Energy Development Managers,Development Director,Y
+11-9199.10,Wind Energy Development Managers,Development Manager,Y
+11-9199.10,Wind Energy Development Managers,Project Development Leader,N
+11-9199.10,Wind Energy Development Managers,Renewable Project Management and Construction Director,N
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Brownfield Program Director,Y
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Brownfield Program Manager,N
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Brownfield Redevelopment Coordinator,Y
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Brownfields Practice Leader,Y
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Brownfields Program Coordinator,N
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Brownfields Program Manager,N
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Environmental Practice Leader,N
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Environmental Program Manager,Y
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Environmental Quality Division Manager,N
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Environmental Quality Specialist,N
+13-1041.00,Compliance Officers,Driver Examiner,N
+13-1041.00,Compliance Officers,Driver License Agent,N
+13-1041.00,Compliance Officers,Driver License Examiner,Y
+13-1041.00,Compliance Officers,Examiner,N
+13-1041.00,Compliance Officers,License Examiner,Y
+13-1041.00,Compliance Officers,License Registration Examiner,N
+13-1041.00,Compliance Officers,Licensing Analyst,N
+13-1041.00,Compliance Officers,Motor Vehicle Clerk,Y
+13-1041.00,Compliance Officers,Public Service Representative (PSR),Y
+13-1041.00,Compliance Officers,Transportation Services Representative (TSR),N
+13-1041.01,Environmental Compliance Inspectors,Air Permitting and Enforcement Inspector,N
+13-1041.01,Environmental Compliance Inspectors,Compliance Investigator,N
+13-1041.01,Environmental Compliance Inspectors,Enforcement Officer,Y
+13-1041.01,Environmental Compliance Inspectors,Environmental Compliance Inspector,N
+13-1041.01,Environmental Compliance Inspectors,Environmental Inspector,Y
+13-1041.01,Environmental Compliance Inspectors,Environmental Protection Specialist,Y
+13-1041.01,Environmental Compliance Inspectors,Environmental Quality Analyst,Y
+13-1041.01,Environmental Compliance Inspectors,Resource Conservation and Recovery Act Enforcement Officer (RCRA Enforcement Officer),N
+13-1041.01,Environmental Compliance Inspectors,Toxics Program Officer,N
+13-1041.01,Environmental Compliance Inspectors,Waste Management Specialist,N
+13-1041.03,Equal Opportunity Representatives and Officers,Affirmative Action Officer (AA Officer),Y
+13-1041.03,Equal Opportunity Representatives and Officers,Civil Rights Investigator,Y
+13-1041.03,Equal Opportunity Representatives and Officers,Civil Rights Representative,N
+13-1041.03,Equal Opportunity Representatives and Officers,Complaint Investigations Officer,N
+13-1041.03,Equal Opportunity Representatives and Officers,Equal Employment Opportunity Officer (EEO Officer),Y
+13-1041.03,Equal Opportunity Representatives and Officers,Equal Employment Opportunity Representative (EEO Representative),N
+13-1041.03,Equal Opportunity Representatives and Officers,Equal Opportunity Specialist,Y
+13-1041.04,Government Property Inspectors and Investigators,Airport Operations Officer,N
+13-1041.04,Government Property Inspectors and Investigators,Housing Inspector,Y
+13-1041.04,Government Property Inspectors and Investigators,Housing Management Representative,N
+13-1041.04,Government Property Inspectors and Investigators,Housing Quality Standard Inspector (HQS Inspector),Y
+13-1041.04,Government Property Inspectors and Investigators,Neighborhood Conservation Officer,N
+13-1041.04,Government Property Inspectors and Investigators,Quality Assurance Specialist,Y
+13-1041.04,Government Property Inspectors and Investigators,Rehabilitation Construction Specialist,Y
+13-1041.06,Coroners,Autopsy Facilities Manager,Y
+13-1041.06,Coroners,Coroner,Y
+13-1041.06,Coroners,County Coroner,N
+13-1041.06,Coroners,Death Investigator,N
+13-1041.06,Coroners,Forensic Pathologist,N
+13-1041.06,Coroners,MDI (Medicolegal Death Investigator),Y
+13-1041.06,Coroners,Medical Examiner,Y
+13-1041.06,Coroners,Medical Legal Death Investigator,N
+13-1041.06,Coroners,Medicolegal Investigator,N
+13-1041.06,Coroners,MLI (Medical Legal Investigator),N
+13-1041.07,Regulatory Affairs Specialists,Drug Regulatory Affairs Specialist,N
+13-1041.07,Regulatory Affairs Specialists,Regulatory Affairs Analyst (RA Analyst),N
+13-1041.07,Regulatory Affairs Specialists,Regulatory Affairs Associate (RA Associate),Y
+13-1041.07,Regulatory Affairs Specialists,Regulatory Affairs Consultant (RA Consultant),Y
+13-1041.07,Regulatory Affairs Specialists,Regulatory Affairs Specialist (RA Specialist),Y
+13-1041.07,Regulatory Affairs Specialists,Regulatory Affairs Strategist (RA Strategist),N
+13-1041.07,Regulatory Affairs Specialists,Regulatory Engineer,Y
+13-1041.07,Regulatory Affairs Specialists,Regulatory Services Consultant,N
+13-1041.07,Regulatory Affairs Specialists,Regulatory Specialist,N
+13-1041.07,Regulatory Affairs Specialists,Regulatory Submissions Associate,N
+13-1041.08,Customs Brokers,Corporate Licensed Broker,Y
+13-1041.08,Customs Brokers,Customs Broker,Y
+13-1051.00,Cost Estimators,Acquisition Cost Estimator,N
+13-1051.00,Cost Estimators,Analyst,N
+13-1051.00,Cost Estimators,Construction Estimator,Y
+13-1051.00,Cost Estimators,Cost Analyst,Y
+13-1051.00,Cost Estimators,Cost Consultant,N
+13-1051.00,Cost Estimators,Cost Engineer,N
+13-1051.00,Cost Estimators,Cost Estimating Analyst,N
+13-1051.00,Cost Estimators,Cost Estimator,Y
+13-1051.00,Cost Estimators,Estimating Specialist,N
+13-1051.00,Cost Estimators,Estimator,Y
+13-1071.00,Human Resources Specialists,Corporate Recruiter,N
+13-1071.00,Human Resources Specialists,Employment Representative,N
+13-1071.00,Human Resources Specialists,HR Analyst (Human Resources Analyst),N
+13-1071.00,Human Resources Specialists,HR Coordinator (Human Resources Coordinator),Y
+13-1071.00,Human Resources Specialists,HR Generalist (Human Resources Generalist),Y
+13-1071.00,Human Resources Specialists,Human Resources Representative (HR Rep),N
+13-1071.00,Human Resources Specialists,Human Resources Specialist (HR Specialist),Y
+13-1071.00,Human Resources Specialists,Personnel Analyst,N
+13-1071.00,Human Resources Specialists,Personnel Officer,N
+13-1071.00,Human Resources Specialists,Recruiter,Y
+13-1075.00,Labor Relations Specialists,Business Agent,Y
+13-1075.00,Labor Relations Specialists,Business Representative,Y
+13-1075.00,Labor Relations Specialists,Grievance Manager,N
+13-1075.00,Labor Relations Specialists,Labor Relations Specialist,Y
+13-1075.00,Labor Relations Specialists,Labor Specialist,Y
+13-1081.00,Logisticians,Client Services Administrator,Y
+13-1081.00,Logisticians,Logistician,Y
+13-1081.00,Logisticians,Production Planner,Y
+13-1081.00,Logisticians,Supply Management Specialist,Y
+13-1081.01,Logistics Engineers,Acquisition Logistics Engineer,N
+13-1081.01,Logistics Engineers,Logistics Engineer,Y
+13-1081.01,Logistics Engineers,Reliability Engineer,Y
+13-1081.01,Logistics Engineers,Supportability Engineer,Y
+13-1081.01,Logistics Engineers,Systems Engineer,Y
+13-1081.02,Logistics Analysts,Global Logistics Analyst,N
+13-1081.02,Logistics Analysts,Logistics Analyst,Y
+13-1081.02,Logistics Analysts,Logistics Management Analyst,Y
+13-1081.02,Logistics Analysts,Material Supply Planner,N
+13-1081.02,Logistics Analysts,Supply Chain Analyst,Y
+13-1081.02,Logistics Analysts,Transportation Analyst,Y
+13-1111.00,Management Analysts,Administrative Analyst,N
+13-1111.00,Management Analysts,Business Analyst,Y
+13-1111.00,Management Analysts,Business Consultant,Y
+13-1111.00,Management Analysts,Employment Programs Analyst,N
+13-1111.00,Management Analysts,Management Analyst,Y
+13-1111.00,Management Analysts,Management Consultant,Y
+13-1111.00,Management Analysts,Organizational Development Consultant,N
+13-1111.00,Management Analysts,Performance Management Analyst,N
+13-1111.00,Management Analysts,Program Management Analyst,N
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Benefits Analyst,Y
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Benefits Consultant,N
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Benefits Specialist,Y
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Compensation Analyst,Y
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Compensation and Benefits Analyst,N
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Compensation and Benefits Specialist,N
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Compensation Consultant,N
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Compensation Specialist,Y
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Employee Benefits Specialist,N
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",Position Classification Specialist,N
+13-1151.00,Training and Development Specialists,Computer Training Specialist,N
+13-1151.00,Training and Development Specialists,Corporate Trainer,Y
+13-1151.00,Training and Development Specialists,Job Training Specialist,Y
+13-1151.00,Training and Development Specialists,Leadership Development Specialist,N
+13-1151.00,Training and Development Specialists,Learning and Development Consultant,N
+13-1151.00,Training and Development Specialists,Learning and Development Specialist (L and D Specialist),Y
+13-1151.00,Training and Development Specialists,Management Development Specialist,N
+13-1151.00,Training and Development Specialists,Trainer,N
+13-1151.00,Training and Development Specialists,Training and Development Consultant,N
+13-1151.00,Training and Development Specialists,Training Specialist,Y
+13-1161.00,Market Research Analysts and Marketing Specialists,Business Development Specialist,N
+13-1161.00,Market Research Analysts and Marketing Specialists,Communications Specialist,N
+13-1161.00,Market Research Analysts and Marketing Specialists,Demographic Analyst,N
+13-1161.00,Market Research Analysts and Marketing Specialists,Market Analyst,Y
+13-1161.00,Market Research Analysts and Marketing Specialists,Market Research Analyst,Y
+13-1161.00,Market Research Analysts and Marketing Specialists,Market Research Consultant,Y
+13-1161.00,Market Research Analysts and Marketing Specialists,Market Research Specialist,Y
+13-1161.00,Market Research Analysts and Marketing Specialists,Market Researcher,N
+13-1161.01,Search Marketing Strategists,Digital Marketing Strategist,N
+13-1161.01,Search Marketing Strategists,Digital Media Planner,Y
+13-1161.01,Search Marketing Strategists,Internet Marketing Specialist,N
+13-1161.01,Search Marketing Strategists,Marketing Consultant,N
+13-1161.01,Search Marketing Strategists,Online Marketing Consultant,Y
+13-1161.01,Search Marketing Strategists,Paid Search Consultant,N
+13-1161.01,Search Marketing Strategists,Paid Search Strategist,Y
+13-1161.01,Search Marketing Strategists,Search Engine Optimization Consultant (SEO Consultant),N
+13-1161.01,Search Marketing Strategists,SEO Strategist (Search Engine Optimization Strategist),Y
+13-1161.01,Search Marketing Strategists,Social Media Specialist,N
+13-1199.04,Business Continuity Planners,Business Continuity Administrator,Y
+13-1199.04,Business Continuity Planners,Business Continuity Analyst,Y
+13-1199.04,Business Continuity Planners,Business Continuity and Disaster Recovery Consultant,N
+13-1199.04,Business Continuity Planners,Business Continuity Consultant,Y
+13-1199.04,Business Continuity Planners,Business Continuity Coordinator,Y
+13-1199.04,Business Continuity Planners,Business Continuity Professional,N
+13-1199.05,Sustainability Specialists,Campus Energy Coordinator,N
+13-1199.05,Sustainability Specialists,Energy and Sustainability Strategic Advisor,N
+13-1199.05,Sustainability Specialists,Sustainability Advisor,N
+13-1199.05,Sustainability Specialists,Sustainability Champion,N
+13-1199.05,Sustainability Specialists,Sustainability Consultant,Y
+13-1199.05,Sustainability Specialists,Sustainability Coordinator,Y
+13-1199.05,Sustainability Specialists,Sustainability Specialist,Y
+13-1199.05,Sustainability Specialists,Sustainable Design Champion,N
+13-1199.05,Sustainability Specialists,Sustainable Design Consultant,N
+13-1199.05,Sustainability Specialists,Sustainable Design Coordinator,Y
+13-1199.06,Online Merchants,Online Services Manager,Y
+13-1199.07,Security Management Specialists,Physical Security Engineer,Y
+13-1199.07,Security Management Specialists,Physical Security Specialist,Y
+13-1199.07,Security Management Specialists,Security Analyst,Y
+13-1199.07,Security Management Specialists,Security Consultant,Y
+13-1199.07,Security Management Specialists,Security Specialist,N
+13-2011.00,Accountants and Auditors,Accountant,Y
+13-2011.00,Accountants and Auditors,Accounting Officer,N
+13-2011.00,Accountants and Auditors,Audit Partner,N
+13-2011.00,Accountants and Auditors,Auditor,Y
+13-2011.00,Accountants and Auditors,Certified Public Accountant (CPA),Y
+13-2011.00,Accountants and Auditors,Cost Accountant,N
+13-2011.00,Accountants and Auditors,Financial Auditor,Y
+13-2011.00,Accountants and Auditors,General Accountant,N
+13-2011.00,Accountants and Auditors,Internal Auditor,N
+13-2011.00,Accountants and Auditors,Revenue Tax Specialist,N
+13-2031.00,Budget Analysts,Budget Analyst,Y
+13-2031.00,Budget Analysts,Budget and Policy Analyst,Y
+13-2031.00,Budget Analysts,Budget Coordinator,N
+13-2031.00,Budget Analysts,Budget Officer,Y
+13-2031.00,Budget Analysts,Budget Planning Analyst,Y
+13-2031.00,Budget Analysts,Cost Analyst,N
+13-2031.00,Budget Analysts,Financial Services Officer,N
+13-2031.00,Budget Analysts,Fiscal Analyst,N
+13-2031.00,Budget Analysts,Fiscal Budget Analyst,N
+13-2041.00,Credit Analysts,Credit Administrator,Y
+13-2041.00,Credit Analysts,Credit Analyst,Y
+13-2041.00,Credit Analysts,Credit and Collections Analyst,N
+13-2041.00,Credit Analysts,Credit Officer,Y
+13-2041.00,Credit Analysts,Credit Representative,Y
+13-2041.00,Credit Analysts,Credit Risk Analyst,N
+13-2041.00,Credit Analysts,Municipal Fixed Income Analyst,N
+13-2051.00,Financial and Investment Analysts,Analyst,Y
+13-2051.00,Financial and Investment Analysts,Credit Products Officer,N
+13-2051.00,Financial and Investment Analysts,Equity Research Analyst,N
+13-2051.00,Financial and Investment Analysts,Financial Analyst,Y
+13-2051.00,Financial and Investment Analysts,Investment Analyst,Y
+13-2051.00,Financial and Investment Analysts,Planning Analyst,N
+13-2051.00,Financial and Investment Analysts,Portfolio Manager,N
+13-2051.00,Financial and Investment Analysts,Real Estate Analyst,N
+13-2051.00,Financial and Investment Analysts,Securities Analyst,Y
+13-2051.00,Financial and Investment Analysts,Trust Officer,N
+13-2052.00,Personal Financial Advisors,Certified Financial Planner (CFP),Y
+13-2052.00,Personal Financial Advisors,Financial Advisor,Y
+13-2052.00,Personal Financial Advisors,Financial Consultant,N
+13-2052.00,Personal Financial Advisors,Financial Counselor,N
+13-2052.00,Personal Financial Advisors,Financial Life Planner,N
+13-2052.00,Personal Financial Advisors,Financial Planner,Y
+13-2052.00,Personal Financial Advisors,Investment Advisor,N
+13-2052.00,Personal Financial Advisors,Portfolio Manager,Y
+13-2052.00,Personal Financial Advisors,Wealth Advisor,N
+13-2052.00,Personal Financial Advisors,Wealth Manager,N
+13-2053.00,Insurance Underwriters,Account Underwriter,Y
+13-2053.00,Insurance Underwriters,Automobile and Property Underwriter,N
+13-2053.00,Insurance Underwriters,Commercial Lines Underwriter,N
+13-2053.00,Insurance Underwriters,Health Underwriter,N
+13-2053.00,Insurance Underwriters,Life Underwriter,Y
+13-2053.00,Insurance Underwriters,Personal Lines Underwriter,Y
+13-2053.00,Insurance Underwriters,Underwriter,Y
+13-2053.00,Insurance Underwriters,Underwriting Consultant,N
+13-2054.00,Financial Risk Specialists,Analyst,Y
+13-2054.00,Financial Risk Specialists,Equity Research Analyst,N
+13-2054.00,Financial Risk Specialists,Risk Analyst,Y
+13-2054.00,Financial Risk Specialists,Risk Manager,N
+13-2054.00,Financial Risk Specialists,Risk Specialist,Y
+13-2054.00,Financial Risk Specialists,Securities Analyst,Y
+13-2061.00,Financial Examiners,Bank Examiner,Y
+13-2061.00,Financial Examiners,Bank Secrecy Act Anti-Money Laundering Officer (BSA/AML Officer),Y
+13-2061.00,Financial Examiners,Community Reinvestment Act Officer (CRA Officer),N
+13-2061.00,Financial Examiners,Compliance Analyst,N
+13-2061.00,Financial Examiners,Compliance Specialist,N
+13-2061.00,Financial Examiners,Credit Union Examiner,Y
+13-2061.00,Financial Examiners,Credit Union Field Examiner,N
+13-2061.00,Financial Examiners,Examining Officer,Y
+13-2061.00,Financial Examiners,Internal Auditor,N
+13-2071.00,Credit Counselors,Accredited Financial Counselor,N
+13-2071.00,Credit Counselors,Certified Consumer Credit and Housing Counselor,Y
+13-2071.00,Credit Counselors,Certified Credit and Housing Counselor,N
+13-2071.00,Credit Counselors,Certified Credit Consultant,N
+13-2071.00,Credit Counselors,Certified Credit Counselor,Y
+13-2071.00,Credit Counselors,Credit Counselor,Y
+13-2071.00,Credit Counselors,Financial Health Counselor,N
+13-2071.00,Credit Counselors,Housing Counselor,Y
+13-2071.00,Credit Counselors,Personal Finance Counselor,N
+13-2072.00,Loan Officers,Commercial Banker,N
+13-2072.00,Loan Officers,Commercial Loan Officer,Y
+13-2072.00,Loan Officers,Corporate Banking Officer,N
+13-2072.00,Loan Officers,Financial Aid Advisor,N
+13-2072.00,Loan Officers,Financial Aid Counselor,Y
+13-2072.00,Loan Officers,Financial Aid Officer,N
+13-2072.00,Loan Officers,Financial Counselor,N
+13-2072.00,Loan Officers,Loan Counselor,Y
+13-2072.00,Loan Officers,Loan Officer,Y
+13-2072.00,Loan Officers,Mortgage Loan Officer,N
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",City Tax Auditor,N
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Collections Specialist,N
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Revenue Agent,Y
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Revenue Collector,N
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Revenue Officer,N
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Revenue Specialist,N
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Tax Collector,Y
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Tax Compliance Officer,Y
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Tax Examiner,Y
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Tax Examining Technician,N
+13-2082.00,Tax Preparers,Certified Income Tax Preparer (CTP),N
+13-2082.00,Tax Preparers,Corporate Tax Preparer,N
+13-2082.00,Tax Preparers,Enrolled Agent,Y
+13-2082.00,Tax Preparers,Income Tax Preparer,N
+13-2082.00,Tax Preparers,Tax Advisor,Y
+13-2082.00,Tax Preparers,Tax Associate,N
+13-2082.00,Tax Preparers,Tax Consultant,Y
+13-2082.00,Tax Preparers,Tax Preparer,Y
+13-2082.00,Tax Preparers,Tax Professional,N
+13-2082.00,Tax Preparers,Tax Specialist,N
+13-2099.01,Financial Quantitative Analysts,Investment Portfolio Control Consultant,N
+13-2099.01,Financial Quantitative Analysts,Investment Strategist,Y
+13-2099.01,Financial Quantitative Analysts,Portfolio Manager,Y
+13-2099.01,Financial Quantitative Analysts,Quantitative Analyst,Y
+13-2099.01,Financial Quantitative Analysts,Quantitative Equity Analyst,Y
+13-2099.01,Financial Quantitative Analysts,Quantitative Research Analyst,N
+13-2099.01,Financial Quantitative Analysts,Quantitative Strategy Analyst,N
+13-2099.01,Financial Quantitative Analysts,Research Analyst,N
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Anti-Fraud Operations Analyst,N
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Casino Gaming Regulator,N
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Certified Fraud Examiner (CFE),Y
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Confidential Investigator,N
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Financial Crimes Investigator,N
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Financial Investigator,N
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Forensic Accountant,Y
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Fraud Analyst,N
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Investigator,Y
+13-2099.04,"Fraud Examiners, Investigators and Analysts",Special Investigations Unit Investigator (SIU Investigator),Y
+15-1211.00,Computer Systems Analysts,Applications Analyst,N
+15-1211.00,Computer Systems Analysts,Business Systems Analyst,Y
+15-1211.00,Computer Systems Analysts,Computer Analyst,N
+15-1211.00,Computer Systems Analysts,Computer Systems Analyst,Y
+15-1211.00,Computer Systems Analysts,Computer Systems Consultant,N
+15-1211.00,Computer Systems Analysts,Information Systems Analyst (ISA),N
+15-1211.00,Computer Systems Analysts,IT Analyst (Information Technology Analyst),N
+15-1211.00,Computer Systems Analysts,IT Systems Analyst (Information Technology Systems Analyst),N
+15-1211.00,Computer Systems Analysts,Programmer Analyst,Y
+15-1211.00,Computer Systems Analysts,Systems Analyst,Y
+15-1211.01,Health Informatics Specialists,Clinical Electronic Health Record Nurse (Clinical EHR Nurse),N
+15-1211.01,Health Informatics Specialists,Clinical Informaticist,Y
+15-1211.01,Health Informatics Specialists,Clinical Informatics Analyst,N
+15-1211.01,Health Informatics Specialists,Clinical Informatics Nurse,N
+15-1211.01,Health Informatics Specialists,Clinical Informatics Specialist,Y
+15-1211.01,Health Informatics Specialists,Health Informaticist,Y
+15-1211.01,Health Informatics Specialists,Nursing Informatics Officer,N
+15-1211.01,Health Informatics Specialists,Nursing Informatics Specialist,Y
+15-1211.01,Health Informatics Specialists,RN Clinical Information Systems Coordinator (Registered Nurse Clinical Information Systems Coordinator),N
+15-1211.01,Health Informatics Specialists,RN Clinical Information Systems Educator (Registered Nurse Clinical Information Systems Educator),N
+15-1212.00,Information Security Analysts,Information Security Officer,Y
+15-1212.00,Information Security Analysts,Information Security Specialist,N
+15-1212.00,Information Security Analysts,Information Systems Security Analyst,N
+15-1212.00,Information Security Analysts,Information Systems Security Officer (ISSO),Y
+15-1212.00,Information Security Analysts,Information Technology Security Analyst (IT Security Analyst),Y
+15-1212.00,Information Security Analysts,Network Security Analyst,Y
+15-1212.00,Information Security Analysts,Security Analyst,N
+15-1212.00,Information Security Analysts,Systems Analyst,N
+15-1221.00,Computer and Information Research Scientists,Computer Scientist,Y
+15-1221.00,Computer and Information Research Scientists,Computer Specialist,Y
+15-1221.00,Computer and Information Research Scientists,Control System Computer Scientist,Y
+15-1221.00,Computer and Information Research Scientists,Research Scientist,Y
+15-1221.00,Computer and Information Research Scientists,Scientific Programmer Analyst,N
+15-1231.00,Computer Network Support Specialists,Computer Network Specialist,N
+15-1231.00,Computer Network Support Specialists,IT Consultant (Information Technology Consultant),N
+15-1231.00,Computer Network Support Specialists,Network Specialist,Y
+15-1231.00,Computer Network Support Specialists,Network Support Specialist,N
+15-1231.00,Computer Network Support Specialists,Network Technical Analyst,Y
+15-1231.00,Computer Network Support Specialists,Network Technician,Y
+15-1231.00,Computer Network Support Specialists,Personal Computer Network Analyst,N
+15-1231.00,Computer Network Support Specialists,Systems Specialist,Y
+15-1232.00,Computer User Support Specialists,Computer Support Specialist,Y
+15-1232.00,Computer User Support Specialists,Computer Tech (Computer Technician),Y
+15-1232.00,Computer User Support Specialists,Desktop Support Technician (Desktop Support Tech),N
+15-1232.00,Computer User Support Specialists,Help Desk Analyst,N
+15-1232.00,Computer User Support Specialists,Help Desk Tech (Help Desk Technician),N
+15-1232.00,Computer User Support Specialists,IS Tech (Information Systems Technician),Y
+15-1232.00,Computer User Support Specialists,IT Specialist (Information Technology Specialist),Y
+15-1232.00,Computer User Support Specialists,IT Support Specialist (Information Technology Support Specialist),N
+15-1232.00,Computer User Support Specialists,IT Tech (Information Technology Technician),N
+15-1232.00,Computer User Support Specialists,Technical Support Specialist,N
+15-1241.00,Computer Network Architects,Computer Network Technologist,Y
+15-1241.00,Computer Network Architects,Network Analyst,Y
+15-1241.00,Computer Network Architects,Network Consultant,N
+15-1241.00,Computer Network Architects,Network Systems Consultant,N
+15-1241.00,Computer Network Architects,Networking Systems Engineer,N
+15-1241.00,Computer Network Architects,Solutions Architect,Y
+15-1241.00,Computer Network Architects,System Programmer,N
+15-1241.00,Computer Network Architects,Systems Engineer,Y
+15-1241.00,Computer Network Architects,WAN Engineer (Wide Area Network Engineer),N
+15-1241.00,Computer Network Architects,Wireless Network Engineer,N
+15-1241.01,Telecommunications Engineering Specialists,Communications Engineer,Y
+15-1241.01,Telecommunications Engineering Specialists,Engineer,Y
+15-1241.01,Telecommunications Engineering Specialists,Infrastructure Engineer,Y
+15-1241.01,Telecommunications Engineering Specialists,Network Engineer,N
+15-1241.01,Telecommunications Engineering Specialists,Registered Communications Distribution Designer (RCDD),N
+15-1241.01,Telecommunications Engineering Specialists,Telecommunication Design Analyst (Telecom Design Analyst),N
+15-1241.01,Telecommunications Engineering Specialists,Telecommunication Design Engineer (Telecom Design Engineer),N
+15-1241.01,Telecommunications Engineering Specialists,Telecommunication Engineer (Telecom Engineer),N
+15-1241.01,Telecommunications Engineering Specialists,Telecommunication Systems Designer (Telecom Systems Designer),N
+15-1241.01,Telecommunications Engineering Specialists,Telecommunications Consultant (Telecom Consultant),Y
+15-1242.00,Database Administrators,Database Administration Manager,Y
+15-1242.00,Database Administrators,Database Administrator (DBA),Y
+15-1242.00,Database Administrators,Database Analyst,Y
+15-1242.00,Database Administrators,Database Coordinator,N
+15-1242.00,Database Administrators,Database Engineer,N
+15-1242.00,Database Administrators,Database Manager,N
+15-1242.00,Database Administrators,Development and Database Administration Manager,N
+15-1242.00,Database Administrators,IS Admin (Information Systems Administrator),N
+15-1242.00,Database Administrators,Systems Administrator (Systems Admin),Y
+15-1243.00,Database Architects,Data Architect,N
+15-1243.00,Database Architects,Data Engineer,N
+15-1243.00,Database Architects,Data Officer,N
+15-1243.00,Database Architects,Database Analyst,Y
+15-1243.00,Database Architects,Database Architect,N
+15-1243.00,Database Architects,Database Consultant,N
+15-1243.00,Database Architects,Database Developer,Y
+15-1243.00,Database Architects,Database Programmer,Y
+15-1243.00,Database Architects,Enterprise Architect,N
+15-1243.00,Database Architects,Information Architect,Y
+15-1243.01,Data Warehousing Specialists,Data Warehouse Analyst,Y
+15-1243.01,Data Warehousing Specialists,Data Warehouse Solution Architect,Y
+15-1244.00,Network and Computer Systems Administrators,Information Analyst,N
+15-1244.00,Network and Computer Systems Administrators,Information Technology Specialist (IT Specialist),Y
+15-1244.00,Network and Computer Systems Administrators,LAN Specialist (Local Area Network Specialist),N
+15-1244.00,Network and Computer Systems Administrators,Local Area Network Administrator (LAN Administrator),Y
+15-1244.00,Network and Computer Systems Administrators,Network Administrator,Y
+15-1244.00,Network and Computer Systems Administrators,Network Coordinator,N
+15-1244.00,Network and Computer Systems Administrators,Network Manager,N
+15-1244.00,Network and Computer Systems Administrators,Systems Administrator,Y
+15-1251.00,Computer Programmers,Analyst Programmer,Y
+15-1251.00,Computer Programmers,Application Programmer Analyst,N
+15-1251.00,Computer Programmers,Computer Programmer,Y
+15-1251.00,Computer Programmers,Computer Programmer Analyst,N
+15-1251.00,Computer Programmers,Internet Programmer,N
+15-1251.00,Computer Programmers,Java Developer,N
+15-1251.00,Computer Programmers,Programmer,Y
+15-1251.00,Computer Programmers,Programmer Analyst,Y
+15-1251.00,Computer Programmers,Web Applications Programmer,N
+15-1251.00,Computer Programmers,Web Programmer,N
+15-1252.00,Software Developers,Application Developer,Y
+15-1252.00,Software Developers,Application Integration Engineer,Y
+15-1252.00,Software Developers,Developer,N
+15-1252.00,Software Developers,Infrastructure Engineer,N
+15-1252.00,Software Developers,Network Engineer,N
+15-1252.00,Software Developers,Software Architect,Y
+15-1252.00,Software Developers,Software Developer,Y
+15-1252.00,Software Developers,Software Development Engineer,N
+15-1252.00,Software Developers,Software Engineer,N
+15-1252.00,Software Developers,Systems Engineer,N
+15-1253.00,Software Quality Assurance Analysts and Testers,Automation Tester,N
+15-1253.00,Software Quality Assurance Analysts and Testers,Information Technology Analyst (IT Analyst),N
+15-1253.00,Software Quality Assurance Analysts and Testers,Quality Assurance Analyst (QA Analyst),Y
+15-1253.00,Software Quality Assurance Analysts and Testers,Quality Assurance Engineer (QA Engineer),N
+15-1253.00,Software Quality Assurance Analysts and Testers,Quality Engineer,N
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Assurance Analyst (SQA Analyst),N
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Assurance Engineer (SQA Engineer),Y
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Engineer,Y
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Test Engineer,Y
+15-1253.00,Software Quality Assurance Analysts and Testers,Test Engineer,N
+15-1254.00,Web Developers,Technology Applications Engineer,N
+15-1254.00,Web Developers,Web Architect,Y
+15-1254.00,Web Developers,Web Design Specialist,Y
+15-1254.00,Web Developers,Web Developer,Y
+15-1254.00,Web Developers,Webmaster,Y
+15-1255.00,Web and Digital Interface Designers,Technology Applications Engineer,N
+15-1255.00,Web and Digital Interface Designers,Web Architect,Y
+15-1255.00,Web and Digital Interface Designers,Web Design Specialist,Y
+15-1255.00,Web and Digital Interface Designers,Web Designer,Y
+15-1255.00,Web and Digital Interface Designers,Webmaster,Y
+15-1255.01,Video Game Designers,Design Director,Y
+15-1255.01,Video Game Designers,Designer,Y
+15-1255.01,Video Game Designers,Environmental Artist,N
+15-1255.01,Video Game Designers,Game Design Consultant,N
+15-1255.01,Video Game Designers,Game Designer,Y
+15-1255.01,Video Game Designers,Gamemaster,N
+15-1255.01,Video Game Designers,Level Designer,N
+15-1255.01,Video Game Designers,World Designer,Y
+15-1299.01,Web Administrators,Corporate Webmaster,Y
+15-1299.01,Web Administrators,Web Administrator,N
+15-1299.01,Web Administrators,Web Content Coordinator,N
+15-1299.01,Web Administrators,Web Content Manager,N
+15-1299.01,Web Administrators,Web Director,N
+15-1299.01,Web Administrators,Web Manager,N
+15-1299.01,Web Administrators,Web Site Manager,Y
+15-1299.01,Web Administrators,Web Technologies Administrator,Y
+15-1299.01,Web Administrators,Webmaster,Y
+15-1299.02,Geographic Information Systems Technologists and Technicians,Geographic Information System Analyst (GIS Analyst),Y
+15-1299.02,Geographic Information Systems Technologists and Technicians,Geographic Information Systems Administrator (GIS Administrator),N
+15-1299.02,Geographic Information Systems Technologists and Technicians,Geographic Information Systems Analyst (GIS Analyst),Y
+15-1299.02,Geographic Information Systems Technologists and Technicians,Geographic Information Systems Coordinator (GIS Coordinator),N
+15-1299.02,Geographic Information Systems Technologists and Technicians,GIS Specialist (Geographic Information Systems Specialist),Y
+15-1299.02,Geographic Information Systems Technologists and Technicians,GIS Technician (Geographic Information Systems Technician),Y
+15-1299.02,Geographic Information Systems Technologists and Technicians,Resource Analyst,N
+15-1299.03,Document Management Specialists,Business Records Manager,N
+15-1299.03,Document Management Specialists,Certified Document Imaging Architect,N
+15-1299.03,Document Management Specialists,Document Control Manager,Y
+15-1299.03,Document Management Specialists,Document Management Consultant,N
+15-1299.03,Document Management Specialists,ECM Consultant (Enterprise Content Management Consultant),Y
+15-1299.03,Document Management Specialists,Electronic Content Manager,Y
+15-1299.03,Document Management Specialists,Record Systems Analyst,N
+15-1299.03,Document Management Specialists,Records and Information Management Consultant (RIM Consultant),N
+15-1299.03,Document Management Specialists,Records and Information Management Specialist (RIM Specialist),N
+15-1299.03,Document Management Specialists,Records Manager,Y
+15-1299.08,Computer Systems Engineers/Architects,Infrastructure Engineer,Y
+15-1299.08,Computer Systems Engineers/Architects,IT Architect (Information Technology Architect),Y
+15-1299.08,Computer Systems Engineers/Architects,IT Engineer (Information Technology Engineer),N
+15-1299.08,Computer Systems Engineers/Architects,Network and Infrastructure Engineer,N
+15-1299.08,Computer Systems Engineers/Architects,Solutions Architect,Y
+15-1299.08,Computer Systems Engineers/Architects,Systems Application Engineer,N
+15-1299.08,Computer Systems Engineers/Architects,Systems Architect,N
+15-1299.08,Computer Systems Engineers/Architects,Systems Consultant,N
+15-1299.08,Computer Systems Engineers/Architects,Systems Engineer,Y
+15-1299.08,Computer Systems Engineers/Architects,Web Architect,N
+15-1299.09,Information Technology Project Managers,Cloud Product Director,Y
+15-1299.09,Information Technology Project Managers,Cybersecurity Project Manager,Y
+15-1299.09,Information Technology Project Managers,Data Center Product Director,N
+15-1299.09,Information Technology Project Managers,Information Systems Project Manager (IS Project Manager),N
+15-1299.09,Information Technology Project Managers,IT Manager (Information Technology Manager),Y
+15-1299.09,Information Technology Project Managers,IT Program Manager (Information Technology Program Manager),N
+15-1299.09,Information Technology Project Managers,IT Project Manager (Information Technology Project Manager),Y
+15-1299.09,Information Technology Project Managers,Scrum Master,N
+15-1299.09,Information Technology Project Managers,Transition Program Manager,N
+15-2011.00,Actuaries,Actuarial Analyst,Y
+15-2011.00,Actuaries,Actuarial Associate,N
+15-2011.00,Actuaries,Actuarial Consultant,N
+15-2011.00,Actuaries,Actuary,Y
+15-2011.00,Actuaries,Consulting Actuary,Y
+15-2011.00,Actuaries,Corporate Actuary,N
+15-2011.00,Actuaries,Health Actuary,N
+15-2011.00,Actuaries,Pricing Actuary,Y
+15-2011.00,Actuaries,Product Development Actuary,N
+15-2011.00,Actuaries,Reserving Actuary,N
+15-2031.00,Operations Research Analysts,Advanced Analytics Associate,N
+15-2031.00,Operations Research Analysts,Analytical Strategist,Y
+15-2031.00,Operations Research Analysts,Decision Analyst,N
+15-2031.00,Operations Research Analysts,Operations Research Analyst (Ops Research Analyst),Y
+15-2031.00,Operations Research Analysts,Operations Research Scientist (Ops Research Scientist),Y
+15-2031.00,Operations Research Analysts,Optimization Analyst,N
+15-2031.00,Operations Research Analysts,Researcher,Y
+15-2041.00,Statisticians,Database Analyst,Y
+15-2041.00,Statisticians,Demographer,N
+15-2041.00,Statisticians,Education Research Analyst,N
+15-2041.00,Statisticians,Mathematical Statistician,Y
+15-2041.00,Statisticians,Psychometric Consultant,N
+15-2041.00,Statisticians,Quantitative Methodologist,N
+15-2041.00,Statisticians,Statistical Analyst,Y
+15-2041.00,Statisticians,Statistical Consultant,N
+15-2041.00,Statisticians,Statistical Reporting Analyst,N
+15-2041.00,Statisticians,Statistician,Y
+15-2041.01,Biostatisticians,Biometrician,Y
+15-2041.01,Biostatisticians,Biostatistical Consultant,N
+15-2041.01,Biostatisticians,Biostatistician,Y
+15-2041.01,Biostatisticians,Research Scientist,Y
+15-2041.01,Biostatisticians,Statistical Scientist,Y
+15-2051.01,Business Intelligence Analysts,Business Analyst,N
+15-2051.01,Business Intelligence Analysts,Business Intelligence Analyst (BI Analyst),Y
+15-2051.01,Business Intelligence Analysts,Business Intelligence Consultant (BI Consultant),N
+15-2051.01,Business Intelligence Analysts,Business Intelligence Coordinator (BI Coordinator),N
+15-2051.01,Business Intelligence Analysts,Business Intelligence Specialist (BI Specialist),N
+15-2051.01,Business Intelligence Analysts,Competitive Intelligence Analyst,Y
+15-2051.01,Business Intelligence Analysts,Intelligence Analyst,Y
+15-2051.01,Business Intelligence Analysts,Market Intelligence Analyst,N
+15-2051.01,Business Intelligence Analysts,Market Intelligence Consultant,Y
+15-2051.01,Business Intelligence Analysts,Strategic Business and Technology Intelligence Consultant,N
+15-2051.02,Clinical Data Managers,Clinical Data Management Director (CDM Director),Y
+15-2051.02,Clinical Data Managers,Clinical Data Management Manager (CDM Manager),Y
+15-2051.02,Clinical Data Managers,Clinical Data Manager,Y
+15-2051.02,Clinical Data Managers,Clinical Informatics Manager,N
+15-2051.02,Clinical Data Managers,Data Deliverables Manager,N
+15-2051.02,Clinical Data Managers,Data Management Manager,Y
+15-2099.01,Bioinformatics Technicians,Bioinformatics Analyst,Y
+15-2099.01,Bioinformatics Technicians,Bioinformatics Specialist,Y
+15-2099.01,Bioinformatics Technicians,Bioinformatics Technician,N
+15-2099.01,Bioinformatics Technicians,Biotechnician,Y
+15-2099.01,Bioinformatics Technicians,Museum Informatics Specialist,N
+15-2099.01,Bioinformatics Technicians,Research Scientist,N
+15-2099.01,Bioinformatics Technicians,Scientific Informatics Analyst,Y
+23-1011.00,Lawyers,Attorney,Y
+23-1011.00,Lawyers,Attorney at Law,N
+23-1011.00,Lawyers,Attorney General,Y
+23-1011.00,Lawyers,Counsel,Y
+23-1011.00,Lawyers,County Attorney,N
+23-1011.00,Lawyers,District Attorney,N
+23-1011.00,Lawyers,General Counsel,N
+23-1011.00,Lawyers,Lawyer,Y
+23-1011.00,Lawyers,Prosecuting Attorney,N
+23-1011.00,Lawyers,Prosecutor,N
+23-1012.00,Judicial Law Clerks,Appellate Law Clerk,N
+23-1012.00,Judicial Law Clerks,Career Judicial Law Clerk,N
+23-1012.00,Judicial Law Clerks,Career Law Clerk,N
+23-1012.00,Judicial Law Clerks,Judicial Assistant,Y
+23-1012.00,Judicial Law Clerks,Judicial Clerk,Y
+23-1012.00,Judicial Law Clerks,Judicial Law Clerk,Y
+23-1012.00,Judicial Law Clerks,Law Clerk,Y
+23-1012.00,Judicial Law Clerks,Law Researcher,N
+23-1012.00,Judicial Law Clerks,Pro Se Law Clerk,N
+23-1012.00,Judicial Law Clerks,Term Law Clerk,N
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Alternative Dispute Resolution Coordinator (ADR Coordinator),Y
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Arbiter,N
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Arbitrator,Y
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Divorce Mediator,N
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Family Mediator,N
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Federal Mediator,N
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Labor Arbitrator,Y
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Labor Mediator,N
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Mediator,Y
+23-1022.00,"Arbitrators, Mediators, and Conciliators",Public Employment Mediator,N
+23-2011.00,Paralegals and Legal Assistants,Immigration Paralegal,N
+23-2011.00,Paralegals and Legal Assistants,Law Associate,N
+23-2011.00,Paralegals and Legal Assistants,Legal Analyst,N
+23-2011.00,Paralegals and Legal Assistants,Legal Assistant,Y
+23-2011.00,Paralegals and Legal Assistants,Legal Clerk,Y
+23-2011.00,Paralegals and Legal Assistants,Legal Processing Assistant,N
+23-2011.00,Paralegals and Legal Assistants,Litigation Paralegal,N
+23-2011.00,Paralegals and Legal Assistants,Paralegal,Y
+23-2011.00,Paralegals and Legal Assistants,Paralegal Specialist,Y
+23-2011.00,Paralegals and Legal Assistants,Real Estate Paralegal,N
+27-3031.00,Public Relations Specialists,Communications Specialist,Y
+27-3031.00,Public Relations Specialists,Community Relations Coordinator,N
+27-3031.00,Public Relations Specialists,Corporate Communications Specialist,N
+27-3031.00,Public Relations Specialists,Information and Communications Specialist,N
+27-3031.00,Public Relations Specialists,Media Relations Specialist,N
+27-3031.00,Public Relations Specialists,Public Affairs Specialist,Y
+27-3031.00,Public Relations Specialists,Public Information Officer,Y
+27-3031.00,Public Relations Specialists,Public Information Specialist,N
+27-3031.00,Public Relations Specialists,Public Relations Coordinator (PR Coordinator),N
+27-3031.00,Public Relations Specialists,Public Relations Specialist (PR Specialist),Y
+27-3042.00,Technical Writers,Documentation Designer,N
+27-3042.00,Technical Writers,Documentation Specialist,Y
+27-3042.00,Technical Writers,Engineering Writer,N
+27-3042.00,Technical Writers,Information Developer,Y
+27-3042.00,Technical Writers,Medical Writer,N
+27-3042.00,Technical Writers,Narrative Writer,N
+27-3042.00,Technical Writers,Requirements Analyst,N
+27-3042.00,Technical Writers,Technical Communicator,Y
+27-3042.00,Technical Writers,Technical Writer,Y
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Broker,Y
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Commodities Broker,N
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Equity Trader,Y
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Financial Advisor,Y
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Financial Consultant,Y
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Investment Representative,N
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Investments Advisor,N
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Investments Specialist,N
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Personal Banker,N
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Trader,N
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Account Representative,N
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Customer Account Technician,N
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Inside Salesperson,N
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Outside Sales Representative,Y
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Route Sales Representative,N
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Sales Consultant,Y
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Sales Professional,N
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Sales Representative (Sales Rep),Y
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Salesman,Y
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Salesperson,N
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Accounting Manager,Y
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Accounts Payable Supervisor,N
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Accounts Receivable Manager,N
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Administrative Supervisor,N
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Customer Service Manager,Y
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Customer Service Supervisor,Y
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Office Coordinator,N
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Office Manager,Y
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Office Supervisor,N
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Staff Services Manager,N
+43-3011.00,Bill and Account Collectors,Account Representative,N
+43-3011.00,Bill and Account Collectors,Accounts Receivable Specialist (AR Specialist),N
+43-3011.00,Bill and Account Collectors,Collection Agent,N
+43-3011.00,Bill and Account Collectors,Collection Specialist,N
+43-3011.00,Bill and Account Collectors,Collector,Y
+43-3011.00,Bill and Account Collectors,Debt Collector,Y
+43-3011.00,Bill and Account Collectors,Patient Access Specialist,Y
+43-3011.00,Bill and Account Collectors,Patient Account Representative,Y
+43-3011.00,Bill and Account Collectors,Telephone Collector,N
+43-3021.00,Billing and Posting Clerks,Account Services Representative (Accounts Services Rep),N
+43-3021.00,Billing and Posting Clerks,Biller,N
+43-3021.00,Billing and Posting Clerks,Billing Clerk,Y
+43-3021.00,Billing and Posting Clerks,Billing Coordinator,Y
+43-3021.00,Billing and Posting Clerks,Item Processing Clerk (IP Clerk),N
+43-3021.00,Billing and Posting Clerks,Medical Biller,N
+43-3021.00,Billing and Posting Clerks,Pre-Audit Clerk,Y
+43-3021.00,Billing and Posting Clerks,Statement Clerk,Y
+43-3021.00,Billing and Posting Clerks,Statement Distribution Clerk,N
+43-3021.00,Billing and Posting Clerks,Statement Services Representative (Statement Services Rep),N
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Account Clerk,Y
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Accounting Assistant,Y
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Accounting Associate,N
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Accounting Clerk,Y
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Accounting Specialist,N
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Accounting Technician,N
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Accounts Payable Clerk,N
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Accounts Payable Specialist,N
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Accounts Payables Clerk,Y
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Accounts Receivable Clerk,N
+43-3041.00,Gambling Cage Workers,Cage and Players Club Rep (Cage and Players Club Representative),N
+43-3041.00,Gambling Cage Workers,Cage Cashier,Y
+43-3041.00,Gambling Cage Workers,Casino Cage Cashier,Y
+43-3041.00,Gambling Cage Workers,Casino Cashier,Y
+43-3041.00,Gambling Cage Workers,Casino Services Rep (Casino Services Representative),N
+43-3041.00,Gambling Cage Workers,Dual Rate Banker,N
+43-3041.00,Gambling Cage Workers,Gaming Cage Worker,N
+43-3041.00,Gambling Cage Workers,Gaming Cashier,N
+43-3041.00,Gambling Cage Workers,Mutuel Clerk,N
+43-3041.00,Gambling Cage Workers,Vault Cashier,Y
+43-3051.00,Payroll and Timekeeping Clerks,Payroll Assistant,Y
+43-3051.00,Payroll and Timekeeping Clerks,Payroll Clerk,Y
+43-3051.00,Payroll and Timekeeping Clerks,Payroll Coordinator,Y
+43-3051.00,Payroll and Timekeeping Clerks,Payroll Representative,N
+43-3051.00,Payroll and Timekeeping Clerks,Payroll Specialist,Y
+43-3051.00,Payroll and Timekeeping Clerks,Payroll Technician,N
+43-3051.00,Payroll and Timekeeping Clerks,Personnel Assistant,N
+43-3051.00,Payroll and Timekeeping Clerks,Personnel Technician,N
+43-3051.00,Payroll and Timekeeping Clerks,Timekeeper,N
+43-3061.00,Procurement Clerks,Buyer,Y
+43-3061.00,Procurement Clerks,Procurement Assistant,N
+43-3061.00,Procurement Clerks,Procurement Officer,N
+43-3061.00,Procurement Clerks,Procurement Specialist,Y
+43-3061.00,Procurement Clerks,Purchasing Assistant,N
+43-3061.00,Procurement Clerks,Purchasing Associate,N
+43-3061.00,Procurement Clerks,Purchasing Clerk,Y
+43-3061.00,Procurement Clerks,Purchasing Coordinator,N
+43-3061.00,Procurement Clerks,Purchasing Specialist,Y
+43-3061.00,Procurement Clerks,Warehouse Clerk,N
+43-3071.00,Tellers,Account Representative,N
+43-3071.00,Tellers,Bank Teller,Y
+43-3071.00,Tellers,Branch Operations Specialist,N
+43-3071.00,Tellers,Customer Relationship Specialist,N
+43-3071.00,Tellers,Customer Service Associate (CSA),N
+43-3071.00,Tellers,Financial Services Representative (FSR),Y
+43-3071.00,Tellers,Member Services Representative,Y
+43-3071.00,Tellers,Personal Banking Representative,N
+43-3071.00,Tellers,Roving Teller,N
+43-3071.00,Tellers,Teller,Y
+43-4011.00,Brokerage Clerks,Account Administrator,N
+43-4011.00,Brokerage Clerks,Client Associate,N
+43-4011.00,Brokerage Clerks,Client Service Associate,N
+43-4011.00,Brokerage Clerks,Operations Clerk,N
+43-4011.00,Brokerage Clerks,Operations Coordinator,N
+43-4011.00,Brokerage Clerks,Registered Account Administrator,N
+43-4011.00,Brokerage Clerks,Registered Sales Assistant,Y
+43-4011.00,Brokerage Clerks,Sales Assistant,Y
+43-4011.00,Brokerage Clerks,Sales Trader,Y
+43-4011.00,Brokerage Clerks,Trading Assistant,Y
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Commercial Credit Reviewer,Y
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Commercial Loan Reviewer,N
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Credit Investigator,Y
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Credit Processor,Y
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",Credit Representative,Y
+43-4051.00,Customer Service Representatives,Account Representative,Y
+43-4051.00,Customer Service Representatives,Call Center Representative,N
+43-4051.00,Customer Service Representatives,Client Services Representative,N
+43-4051.00,Customer Service Representatives,Customer Care Representative (CCR),N
+43-4051.00,Customer Service Representatives,Customer Service Agent,N
+43-4051.00,Customer Service Representatives,Customer Service Representative (CSR),Y
+43-4051.00,Customer Service Representatives,Customer Service Specialist,Y
+43-4051.00,Customer Service Representatives,Customer Support Representative (Customer Support Rep),N
+43-4051.00,Customer Service Representatives,Guest Service Agent,N
+43-4051.00,Customer Service Representatives,Member Services Representative (Member Services Rep),Y
+43-4141.00,New Accounts Clerks,Banking Services Representative,N
+43-4141.00,New Accounts Clerks,Customer Service Specialist,N
+43-4141.00,New Accounts Clerks,Financial Service Representative,N
+43-4141.00,New Accounts Clerks,Financial Services Representative,Y
+43-4141.00,New Accounts Clerks,Member Service Representative,Y
+43-4141.00,New Accounts Clerks,New Accounts Clerk,N
+43-4141.00,New Accounts Clerks,New Accounts Representative,Y
+43-4141.00,New Accounts Clerks,Personal Banker,Y
+43-4141.00,New Accounts Clerks,Relationship Banker,N
+43-4141.00,New Accounts Clerks,Universal Banker,N
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",Human Resources Administrative Assistant (HR Administrative Assistant),Y
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",Human Resources Assistant (HR Assistant),Y
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",Human Resources Associate (HR Associate),Y
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",Personnel Clerk,Y
+43-4171.00,Receptionists and Information Clerks,Clerk Specialist,N
+43-4171.00,Receptionists and Information Clerks,Front Desk Receptionist,Y
+43-4171.00,Receptionists and Information Clerks,Greeter,Y
+43-4171.00,Receptionists and Information Clerks,Information Assistant (Info Assistant),N
+43-4171.00,Receptionists and Information Clerks,Medical Receptionist,N
+43-4171.00,Receptionists and Information Clerks,Member Services Representative (Member Services Rep),N
+43-4171.00,Receptionists and Information Clerks,Office Assistant,Y
+43-4171.00,Receptionists and Information Clerks,Receptionist,Y
+43-4171.00,Receptionists and Information Clerks,Registration Clerk,N
+43-4171.00,Receptionists and Information Clerks,Scheduler,N
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Administrative Aide,N
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Administrative Assistant,Y
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Administrative Associate,N
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Administrative Coordinator,N
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Administrative Secretary,Y
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Administrative Specialist,N
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Executive Administrative Assistant,N
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Executive Assistant,Y
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Executive Secretary,Y
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Office Assistant,N
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Administrative Assistant (Admin Assistant),Y
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Administrative Clerk,N
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Administrative Secretary (Admin Secretary),Y
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Administrative Specialist (Admin Specialist),N
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Administrative Support Assistant (ASA),N
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Administrative Technician,N
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Department Secretary,N
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Office Assistant,Y
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Secretary,Y
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Staff Assistant,N
+43-9061.00,"Office Clerks, General",Administrative Clerk (Admin Clerk),N
+43-9061.00,"Office Clerks, General",Clerical Aide,N
+43-9061.00,"Office Clerks, General",Clerical Assistant,N
+43-9061.00,"Office Clerks, General",Clerk,Y
+43-9061.00,"Office Clerks, General",General Clerk,N
+43-9061.00,"Office Clerks, General",Office Assistant,Y
+43-9061.00,"Office Clerks, General",Office Clerk,Y
+43-9061.00,"Office Clerks, General",Office Services Specialist,Y
+43-9061.00,"Office Clerks, General",Office Support Assistant,N
+43-9111.00,Statistical Assistants,Actuarial Analyst,Y
+43-9111.00,Statistical Assistants,Actuarial Assistant,Y
+43-9111.00,Statistical Assistants,Actuarial Technician,Y
+43-9111.00,Statistical Assistants,Administrative Analyst,N
+43-9111.00,Statistical Assistants,Research Assistant,Y
+43-9111.00,Statistical Assistants,Statistical Clerk,N
+43-9111.00,Statistical Assistants,Statistical Technician,N

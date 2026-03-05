@@ -1,0 +1,58 @@
+# O*NET FinServ Database - License
+
+This project combines data from multiple sources with different licenses. Please refer to the appropriate license for the component you are using.
+
+## Overall Project License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The curated O*NET FinServ database, including the schema design, data enrichment, and validation analysis, is licensed under CC BY 4.0.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/
+
+### You are free to:
+- Share — copy and redistribute the material in any medium or format
+- Adapt — remix, transform, and build upon the material for any purpose, even commercially
+
+### Under the following terms:
+- Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made
+
+## Component-Specific Licenses
+
+### O*NET Database (Public Domain)
+
+The underlying O*NET OnLine data is in the **public domain** in the United States and may be used without restriction.
+
+Source: https://www.onetcenter.org/
+License: Public Domain (U.S. Government Work)
+
+### ESCO Skills Framework (CC BY 4.0)
+
+Where ESCO (European Skills, Competences, and Occupations) data is included, it is licensed under CC BY 4.0.
+
+Source: https://ec.europa.eu/esco/
+License: CC BY 4.0
+
+### Real LinkedIn Job Postings and Validation Data
+
+The real job posting data collected from LinkedIn and the associated validation analysis are provided under CC BY 4.0 with the following considerations:
+
+- The job postings are real data points that are now part of this research analysis
+- You are required to attribute the analysis to the O*NET FinServ project
+- Commercial use is permitted with attribution
+
+### Historical Synthesized Data (Reference Only)
+
+The originally-synthesized job postings in `validation/synthesized_baseline/` are provided for baseline comparison purposes and are also under CC BY 4.0.
+
+## How to Attribute
+
+When using this dataset, please include:
+
+> O*NET FinServ Database by Wes Barlow, licensed under CC BY 4.0. Contains O*NET data (public domain, U.S. Department of Labor) and ESCO data (CC BY 4.0).
+
+## Questions?
+
+For questions about licensing or attribution, please refer to the project README or open an issue on the GitHub repository.
+
+---
+
+Last Updated: March 5, 2026

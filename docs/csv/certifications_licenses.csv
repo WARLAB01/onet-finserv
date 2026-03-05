@@ -1,0 +1,25 @@
+credential_name,credential_type,issuing_body,required_or_preferred,regulatory_requirement,applicable_onet_soc_codes
+SIE (Securities Industry Essentials),License,FINRA,Required,Y,"41-3031.00,13-2051.00,13-2052.00,13-2072.00"
+Series 7 (General Securities Representative),License,FINRA,Required,Y,"41-3031.00,13-2051.00,13-2052.00"
+Series 63 (Uniform Securities Agent State Law),License,NASAA/FINRA,Required,Y,"41-3031.00,13-2051.00,13-2052.00"
+Series 65 (Uniform Investment Adviser Law),License,NASAA/FINRA,Required,Y,13-2052.00
+Series 66 (Uniform Combined State Law),License,NASAA/FINRA,Preferred,Y,"41-3031.00,13-2051.00,13-2052.00"
+Series 24 (General Securities Principal),License,FINRA,Required,Y,11-3031.00
+Series 3 (National Commodities Futures),License,FINRA/NFA,Required,Y,"41-3031.00,13-2051.00"
+Series 79 (Investment Banking Representative),License,FINRA,Required,Y,"13-2051.00,41-3031.00"
+CFA (Chartered Financial Analyst),Designation,CFA Institute,Preferred,N,"13-2051.00,13-2052.00,11-3031.00"
+CFP (Certified Financial Planner),Certification,CFP Board,Preferred,N,13-2052.00
+CPA (Certified Public Accountant),License,State Boards of Accountancy,Required,Y,"13-2011.00,11-3031.00"
+FRM (Financial Risk Manager),Certification,GARP,Preferred,N,"13-2054.00,13-2051.00"
+CAIA (Chartered Alternative Investment Analyst),Designation,CAIA Association,Preferred,N,13-2051.00
+CAMS (Certified Anti-Money Laundering Specialist),Certification,ACAMS,Preferred,N,"13-2061.00,13-1041.00"
+CIA (Certified Internal Auditor),Certification,IIA,Preferred,N,13-2011.00
+CISA (Certified Information Systems Auditor),Certification,ISACA,Preferred,N,"13-2011.00,15-1212.00"
+CISSP (Certified Information Systems Security Professional),Certification,ISC2,Preferred,N,"15-1212.00,15-1299.05"
+PMP (Project Management Professional),Certification,PMI,Preferred,N,"13-1082.00,13-1111.00"
+CSC (Canadian Securities Course),License,CSI (Canada),Required,Y,"41-3031.00,13-2051.00,13-2052.00"
+CIM (Chartered Investment Manager),Designation,CSI (Canada),Preferred,N,"13-2051.00,13-2052.00,11-3031.00"
+SAS/Python/R Certification,Certification,Various,Preferred,N,"15-2051.00,15-2041.00"
+AWS/Azure/GCP Cloud Certification,Certification,AWS/Microsoft/Google,Preferred,N,"15-1241.00,15-1244.00,15-1243.00"
+CRISC (Certified in Risk and Information Systems Control),Certification,ISACA,Preferred,N,"13-2054.00,15-1212.00"
+SOC 2 Type II Examiner,Certification,AICPA,Preferred,N,"13-2011.00,15-1212.00"

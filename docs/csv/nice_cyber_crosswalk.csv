@@ -1,0 +1,21 @@
+nice_work_role_id,nice_work_role_name,nice_category,onet_soc_code,finserv_context
+SP-RSK-001,Authorizing Official/Designating Representative,"Oversee, Govern",15-1212.00,Senior official authorizing IT systems; certifies risk acceptance for financial systems
+OV-MGT-001,Information Systems Security Manager,"Oversee, Govern",15-1212.00,"Manages cybersecurity program; ensures compliance with NYDFS 23 NYCRR 500, FFIEC, PCI-DSS"
+OV-MGT-002,Communications Security (COMSEC) Manager,"Oversee, Govern",15-1212.00,Manages secure communications; critical for trading floor and cross-border banking communications
+PR-CDA-001,Cyber Defense Analyst,"Protect, Defend",15-1212.00,Analyzes cybersecurity threats to financial systems; monitors SIEM alerts and threat intelligence
+PR-INF-001,Cyber Defense Infrastructure Support Specialist,"Protect, Defend",15-1212.00,Maintains and secures network infrastructure for financial services environments
+PR-CIR-001,Cyber Defense Incident Responder,"Protect, Defend",15-1212.00,Responds to cybersecurity incidents affecting financial systems; manages incident lifecycle
+PR-VAM-001,Vulnerability Assessment Analyst,"Protect, Defend",15-1212.00,Conducts vulnerability assessments of financial services IT infrastructure and applications
+AN-TGT-001,Threat/Warning Analyst,Analyze,15-1212.00,Analyzes cyber threat landscape for financial sector; tracks threat actors targeting banks
+AN-ASA-001,All-Source Analyst,Analyze,15-1212.00,Integrates multiple intelligence sources to assess threats to financial infrastructure
+SP-ARC-001,Security Architect,Securely Provision,15-1299.05,"Designs security architecture for financial services platforms, cloud migration, API security"
+SP-DEV-001,Secure Software Assessor,Securely Provision,15-1253.00,"Assesses software security for banking applications, trading platforms, mobile banking apps"
+SP-SYS-001,Information Systems Security Developer,Securely Provision,15-1252.00,"Develops secure financial applications with encryption, secure coding, OWASP compliance"
+OM-DTA-001,Database Administrator,"Operate, Maintain",15-1242.00,Manages database security for financial data; implements encryption at rest and in transit
+OM-NET-001,Network Operations Specialist,"Operate, Maintain",15-1244.00,Operates and monitors network infrastructure for financial services
+IN-FOR-001,Cyber Crime Investigator,Investigate,15-1299.06,Investigates cyber crimes targeting financial institutions; supports law enforcement coordination
+IN-FOR-002,Digital Forensics Analyst,Investigate,15-1299.06,Collects and analyzes digital evidence related to financial fraud and cyber incidents
+OV-TEA-001,Cyber Instructional Curriculum Developer,"Oversee, Govern",13-1151.00,Develops cybersecurity awareness training for financial services employees
+OV-SPP-001,Cyber Workforce Developer and Manager,"Oversee, Govern",11-3021.00,Plans and manages the cybersecurity workforce for financial organizations
+SP-RSK-002,Security Control Assessor,Securely Provision,15-1212.00,Assesses security controls effectiveness; supports SOC 2 audits and regulatory examinations
+OV-LGA-001,Cyber Legal Advisor,"Oversee, Govern",23-1011.00,"Provides legal guidance on cybersecurity regulations, breach notification, and privacy laws"

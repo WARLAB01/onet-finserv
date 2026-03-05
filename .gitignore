@@ -1,0 +1,68 @@
+# OS files
+.DS_Store
+.fuse_hidden*
+Thumbs.db
+
+# SQLite databases and temporary files
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# Temporary files
+*.tmp
+*.bak
+.env
+.env.local
+
+# Data (keep data/onet_finserv.db committed, but ignore generated CSVs)
+data/*.csv
+
+# Node modules (if any web tooling is added)
+node_modules/
+
+# Build artifacts
+dist/
+build/
+
+# Legacy files (from pre-repo work, safe to delete)
+ANALYSIS_INDEX.json
+MATCH_ANALYSIS.md
+REAL_MATCH_ANALYSIS_SUMMARY.md
+job_postings_summary.csv
+docs/README.md

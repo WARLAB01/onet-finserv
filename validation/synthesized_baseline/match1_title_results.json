@@ -1,0 +1,5020 @@
+[
+  {
+    "posting_id": "JP-001",
+    "posting_title": "Investment Banking Analyst",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "13-2051.00",
+    "best_onet_title": "Financial and Investment Analysts",
+    "best_score": 0.11690585799799626,
+    "top3": [
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.11690585799799626
+      ],
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.09752165824995132
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.07954388926813133
+      ]
+    ]
+  },
+  {
+    "posting_id": "JP-002",
+    "posting_title": "M&A Analyst",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "13-2051.00",
+    "best_onet_title": "Financial and Investment Analysts",
+    "best_score": 0.08807703776521328,
+    "top3": [
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.08807703776521328
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.08400379292824826
+      ],
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.07745474740523402
+      ]
+    ]
+  },
+  {
+    "posting_id": "JP-003",
+    "posting_title": "Capital Markets Analyst",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "Bank of America",
+    "best_onet_code": "13-1161.00",
+    "best_onet_title": "Market Research Analysts and Marketing Specialists",
+    "best_score": 0.14792914393934786,
+    "top3": [
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.14792914393934786
+      ],
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.07321561178629528
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.0586632795352386
+      ]
+    ]
+  },
+  {
+    "posting_id": "JP-004",
+    "posting_title": "Private Equity Analyst",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "13-2051.00",
+    "best_onet_title": "Financial and Investment Analysts",
+    "best_score": 0.11026185211557465,
+    "top3": [
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.11026185211557465
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.09854807687146384
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.0854680054371516
+      ]
+    ]
+  },
+  {
+    "posting_id": "JP-005",
+    "posting_title": "Senior Investment Banking Analyst",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "Citi",
+    "best_onet_code": "13-2051.00",
+    "best_onet_title": "Financial and Investment Analysts",
+    "best_score": 0.08648264480545467,
+    "top3": [
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.08648264480545467
+      ],
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.06067265271754724
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.05806284327726453
+      ]
+    ]
+  },
+  {
+    "posting_id": "JP-006",
+    "posting_title": "Senior M&A Analyst",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "Wells Fargo",
+    "best_onet_code": "13-2051.00",
+    "best_onet_title": "Financial and Investment Analysts",
+    "best_score": 0.0688287924005537,
+    "top3": [
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.0688287924005537
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.06564570938148763
+      ],
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.06052788405308682
+      ]
+    ]
+  },
+  {
+    "posting_id": "JP-007",
+    "posting_title": "Capital Markets Manager",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "BlackRock",
+    "best_onet_code": "11-3031.03",
+    "best_onet_title": "Investment Fund Managers",
+    "best_score": 0.0747657605622535,
+    "top3": [
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.0747657605622535
+      ],
+      [
+        "11-3031.00",
+        "Financial Managers",
+        0.05798683026429016
+      ],
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.050670854565413835
+      ]
+    ]
+  },
+  {
+    "posting_id": "JP-008",
+    "posting_title": "Capital Markets Associate",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "Fidelity Investments",
+    "best_onet_code": "15-2051.00",
+    "best_onet_title": "Data Scientists",
+    "best_score": 0.0541423263624997,
+    "top3": [
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.0541423263624997
+      ],
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.052012319120159474
+      ],
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.04609241919242205
+      ]
+    ]
+  },
+  {
+    "posting_id": "RM-001",
+    "posting_title": "Risk Analyst",
+    "category": "Risk Management",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.29307348796684723,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.29307348796684723
+      ],
+      [
+        "43-9111.00",
+        "Statistical Assistants",
+        0.09871723423784401
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.0981533904502239
+      ]
+    ]
+  },
+  {
+    "posting_id": "RM-002",
+    "posting_title": "Model Validator",
+    "category": "Risk Management",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.2173164884862905,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.2173164884862905
+      ],
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.11959131291870133
+      ],
+      [
+        "43-9111.00",
+        "Statistical Assistants",
+        0.038263522142346684
+      ]
+    ]
+  },
+  {
+    "posting_id": "RM-003",
+    "posting_title": "Market Risk Analyst",
+    "category": "Risk Management",
+    "institution": "Bank of America",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.3715129807854221,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.3715129807854221
+      ],
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.08347354944868741
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.07768161447211996
+      ]
+    ]
+  },
+  {
+    "posting_id": "RM-004",
+    "posting_title": "Operational Risk Manager",
+    "category": "Risk Management",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.41872946154112045,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.41872946154112045
+      ],
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.06374720432692225
+      ],
+      [
+        "11-3131.00",
+        "Training and Development Managers",
+        0.062197990954066834
+      ]
+    ]
+  },
+  {
+    "posting_id": "RM-005",
+    "posting_title": "Senior Risk Analyst",
+    "category": "Risk Management",
+    "institution": "Citi",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.29481461823312044,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.29481461823312044
+      ],
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.0815267918544561
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.08085395693127118
+      ]
+    ]
+  },
+  {
+    "posting_id": "RM-006",
+    "posting_title": "Credit Risk Analyst",
+    "category": "Risk Management",
+    "institution": "Wells Fargo",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.30685233278540663,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.30685233278540663
+      ],
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.2752639879819699
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.17335060207841543
+      ]
+    ]
+  },
+  {
+    "posting_id": "RM-007",
+    "posting_title": "Liquidity Risk Manager",
+    "category": "Risk Management",
+    "institution": "BlackRock",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.2539291377949097,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.2539291377949097
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.07476467618335214
+      ],
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.0646798567466887
+      ]
+    ]
+  },
+  {
+    "posting_id": "RM-008",
+    "posting_title": "Risk Modeling Specialist",
+    "category": "Risk Management",
+    "institution": "Fidelity Investments",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.17000660063475834,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.17000660063475834
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.14101666722841472
+      ],
+      [
+        "27-3042.00",
+        "Technical Writers",
+        0.05147611420752107
+      ]
+    ]
+  },
+  {
+    "posting_id": "COMP-001",
+    "posting_title": "Compliance Officer",
+    "category": "Compliance & Legal",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "11-9199.02",
+    "best_onet_title": "Compliance Managers",
+    "best_score": 0.15654325486524703,
+    "top3": [
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.15654325486524703
+      ],
+      [
+        "13-1041.00",
+        "Compliance Officers",
+        0.146808195939998
+      ],
+      [
+        "13-2061.00",
+        "Financial Examiners",
+        0.14392872668744386
+      ]
+    ]
+  },
+  {
+    "posting_id": "COMP-002",
+    "posting_title": "AML Analyst",
+    "category": "Compliance & Legal",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "13-2061.00",
+    "best_onet_title": "Financial Examiners",
+    "best_score": 0.07976382394940441,
+    "top3": [
+      [
+        "13-2061.00",
+        "Financial Examiners",
+        0.07976382394940441
+      ],
+      [
+        "23-2011.00",
+        "Paralegals and Legal Assistants",
+        0.07159919577953372
+      ],
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.06720005884696828
+      ]
+    ]
+  },
+  {
+    "posting_id": "COMP-003",
+    "posting_title": "Legal Counsel",
+    "category": "Compliance & Legal",
+    "institution": "Bank of America",
+    "best_onet_code": "23-2011.00",
+    "best_onet_title": "Paralegals and Legal Assistants",
+    "best_score": 0.26263138942978526,
+    "top3": [
+      [
+        "23-2011.00",
+        "Paralegals and Legal Assistants",
+        0.26263138942978526
+      ],
+      [
+        "23-1011.00",
+        "Lawyers",
+        0.14936383043098977
+      ],
+      [
+        "13-1041.06",
+        "Coroners",
+        0.0681241841751267
+      ]
+    ]
+  },
+  {
+    "posting_id": "COMP-004",
+    "posting_title": "Fraud Analyst",
+    "category": "Compliance & Legal",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "13-2099.04",
+    "best_onet_title": "Fraud Examiners, Investigators and Analysts",
+    "best_score": 0.3533883498568921,
+    "top3": [
+      [
+        "13-2099.04",
+        "Fraud Examiners, Investigators and Analysts",
+        0.3533883498568921
+      ],
+      [
+        "23-2011.00",
+        "Paralegals and Legal Assistants",
+        0.06316455684002897
+      ],
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.061066015424119574
+      ]
+    ]
+  },
+  {
+    "posting_id": "COMP-005",
+    "posting_title": "Senior Compliance Officer",
+    "category": "Compliance & Legal",
+    "institution": "Citi",
+    "best_onet_code": "11-9199.02",
+    "best_onet_title": "Compliance Managers",
+    "best_score": 0.14580261514229179,
+    "top3": [
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.14580261514229179
+      ],
+      [
+        "13-1041.00",
+        "Compliance Officers",
+        0.13517899109351017
+      ],
+      [
+        "13-2061.00",
+        "Financial Examiners",
+        0.1325276149496051
+      ]
+    ]
+  },
+  {
+    "posting_id": "COMP-006",
+    "posting_title": "Senior AML Analyst",
+    "category": "Compliance & Legal",
+    "institution": "Wells Fargo",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.07373484998278229,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.07373484998278229
+      ],
+      [
+        "13-2061.00",
+        "Financial Examiners",
+        0.06941446837409328
+      ],
+      [
+        "23-2011.00",
+        "Paralegals and Legal Assistants",
+        0.062309200649677036
+      ]
+    ]
+  },
+  {
+    "posting_id": "COMP-007",
+    "posting_title": "In-house Counsel",
+    "category": "Compliance & Legal",
+    "institution": "BlackRock",
+    "best_onet_code": "23-2011.00",
+    "best_onet_title": "Paralegals and Legal Assistants",
+    "best_score": 0.1517489056403538,
+    "top3": [
+      [
+        "23-2011.00",
+        "Paralegals and Legal Assistants",
+        0.1517489056403538
+      ],
+      [
+        "23-1011.00",
+        "Lawyers",
+        0.1081982636571644
+      ],
+      [
+        "23-1012.00",
+        "Judicial Law Clerks",
+        0.0872105065050408
+      ]
+    ]
+  },
+  {
+    "posting_id": "COMP-008",
+    "posting_title": "Regulatory Affairs Manager",
+    "category": "Compliance & Legal",
+    "institution": "Fidelity Investments",
+    "best_onet_code": "11-9199.01",
+    "best_onet_title": "Regulatory Affairs Managers",
+    "best_score": 0.32384558036270444,
+    "top3": [
+      [
+        "11-9199.01",
+        "Regulatory Affairs Managers",
+        0.32384558036270444
+      ],
+      [
+        "13-1041.07",
+        "Regulatory Affairs Specialists",
+        0.2784168384614055
+      ],
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.14437920805331297
+      ]
+    ]
+  },
+  {
+    "posting_id": "TECH-001",
+    "posting_title": "Software Engineer",
+    "category": "Technology & Engineering",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "15-1252.00",
+    "best_onet_title": "Software Developers",
+    "best_score": 0.13768456235383997,
+    "top3": [
+      [
+        "15-1252.00",
+        "Software Developers",
+        0.13768456235383997
+      ],
+      [
+        "15-1253.00",
+        "Software Quality Assurance Analysts and Testers",
+        0.13629067715953383
+      ],
+      [
+        "15-1299.07",
+        "Blockchain Engineers",
+        0.08769694706594916
+      ]
+    ]
+  },
+  {
+    "posting_id": "TECH-002",
+    "posting_title": "Data Scientist",
+    "category": "Technology & Engineering",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "15-2051.00",
+    "best_onet_title": "Data Scientists",
+    "best_score": 0.285244675587814,
+    "top3": [
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.285244675587814
+      ],
+      [
+        "15-1221.00",
+        "Computer and Information Research Scientists",
+        0.1822564616932232
+      ],
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.1358587352420175
+      ]
+    ]
+  },
+  {
+    "posting_id": "TECH-003",
+    "posting_title": "ML Engineer",
+    "category": "Technology & Engineering",
+    "institution": "Bank of America",
+    "best_onet_code": "15-1252.00",
+    "best_onet_title": "Software Developers",
+    "best_score": 0.11676311504959165,
+    "top3": [
+      [
+        "15-1252.00",
+        "Software Developers",
+        0.11676311504959165
+      ],
+      [
+        "15-1253.00",
+        "Software Quality Assurance Analysts and Testers",
+        0.09968280879228025
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.0704163723643289
+      ]
+    ]
+  },
+  {
+    "posting_id": "TECH-004",
+    "posting_title": "Cloud Engineer",
+    "category": "Technology & Engineering",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "15-1299.08",
+    "best_onet_title": "Computer Systems Engineers/Architects",
+    "best_score": 0.0944192237659875,
+    "top3": [
+      [
+        "15-1299.08",
+        "Computer Systems Engineers/Architects",
+        0.0944192237659875
+      ],
+      [
+        "15-1299.05",
+        "Information Security Engineers",
+        0.08534838136233121
+      ],
+      [
+        "15-1231.00",
+        "Computer Network Support Specialists",
+        0.07511578050532165
+      ]
+    ]
+  },
+  {
+    "posting_id": "TECH-005",
+    "posting_title": "DevOps Engineer",
+    "category": "Technology & Engineering",
+    "institution": "Citi",
+    "best_onet_code": "15-1299.08",
+    "best_onet_title": "Computer Systems Engineers/Architects",
+    "best_score": 0.05383485902943895,
+    "top3": [
+      [
+        "15-1299.08",
+        "Computer Systems Engineers/Architects",
+        0.05383485902943895
+      ],
+      [
+        "15-1253.00",
+        "Software Quality Assurance Analysts and Testers",
+        0.05310178499300711
+      ],
+      [
+        "13-1081.01",
+        "Logistics Engineers",
+        0.051636356556112414
+      ]
+    ]
+  },
+  {
+    "posting_id": "TECH-006",
+    "posting_title": "Site Reliability Engineer",
+    "category": "Technology & Engineering",
+    "institution": "Wells Fargo",
+    "best_onet_code": "13-1081.01",
+    "best_onet_title": "Logistics Engineers",
+    "best_score": 0.09185392192496768,
+    "top3": [
+      [
+        "13-1081.01",
+        "Logistics Engineers",
+        0.09185392192496768
+      ],
+      [
+        "15-1253.00",
+        "Software Quality Assurance Analysts and Testers",
+        0.05168267183055942
+      ],
+      [
+        "15-1299.07",
+        "Blockchain Engineers",
+        0.04597631524479621
+      ]
+    ]
+  },
+  {
+    "posting_id": "TECH-007",
+    "posting_title": "Cybersecurity Analyst",
+    "category": "Technology & Engineering",
+    "institution": "BlackRock",
+    "best_onet_code": "15-1299.06",
+    "best_onet_title": "Digital Forensics Analysts",
+    "best_score": 0.20055814656592647,
+    "top3": [
+      [
+        "15-1299.06",
+        "Digital Forensics Analysts",
+        0.20055814656592647
+      ],
+      [
+        "15-1299.05",
+        "Information Security Engineers",
+        0.16914820254864485
+      ],
+      [
+        "15-1241.00",
+        "Computer Network Architects",
+        0.13876764818421405
+      ]
+    ]
+  },
+  {
+    "posting_id": "TECH-008",
+    "posting_title": "Blockchain/DLT Engineer",
+    "category": "Technology & Engineering",
+    "institution": "Fidelity Investments",
+    "best_onet_code": "15-1299.07",
+    "best_onet_title": "Blockchain Engineers",
+    "best_score": 0.35048310817117856,
+    "top3": [
+      [
+        "15-1299.07",
+        "Blockchain Engineers",
+        0.35048310817117856
+      ],
+      [
+        "15-1212.00",
+        "Information Security Analysts",
+        0.14394423438129103
+      ],
+      [
+        "13-1199.07",
+        "Security Management Specialists",
+        0.1141655310386069
+      ]
+    ]
+  },
+  {
+    "posting_id": "TECH-009",
+    "posting_title": "Gen AI Engineer",
+    "category": "Technology & Engineering",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "15-1221.00",
+    "best_onet_title": "Computer and Information Research Scientists",
+    "best_score": 0.09397563054655853,
+    "top3": [
+      [
+        "15-1221.00",
+        "Computer and Information Research Scientists",
+        0.09397563054655853
+      ],
+      [
+        "15-1299.08",
+        "Computer Systems Engineers/Architects",
+        0.055264924905945305
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.054017133428854926
+      ]
+    ]
+  },
+  {
+    "posting_id": "TECH-010",
+    "posting_title": "Data Engineer",
+    "category": "Technology & Engineering",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "15-1243.01",
+    "best_onet_title": "Data Warehousing Specialists",
+    "best_score": 0.271805549846115,
+    "top3": [
+      [
+        "15-1243.01",
+        "Data Warehousing Specialists",
+        0.271805549846115
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.2150853849144851
+      ],
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.21360224864224792
+      ]
+    ]
+  },
+  {
+    "posting_id": "TECH-011",
+    "posting_title": "Senior Data Engineer",
+    "category": "Technology & Engineering",
+    "institution": "Bank of America",
+    "best_onet_code": "15-1243.00",
+    "best_onet_title": "Database Architects",
+    "best_score": 0.22199004164988517,
+    "top3": [
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.22199004164988517
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.19300780913075094
+      ],
+      [
+        "15-1243.01",
+        "Data Warehousing Specialists",
+        0.13969553504361312
+      ]
+    ]
+  },
+  {
+    "posting_id": "TECH-012",
+    "posting_title": "UX Designer",
+    "category": "Technology & Engineering",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "15-1255.01",
+    "best_onet_title": "Video Game Designers",
+    "best_score": 0.08188263170546912,
+    "top3": [
+      [
+        "15-1255.01",
+        "Video Game Designers",
+        0.08188263170546912
+      ],
+      [
+        "15-1255.00",
+        "Web and Digital Interface Designers",
+        0.06574456790010677
+      ],
+      [
+        "15-1241.01",
+        "Telecommunications Engineering Specialists",
+        0.06339313020637272
+      ]
+    ]
+  },
+  {
+    "posting_id": "WEALTH-001",
+    "posting_title": "Financial Advisor",
+    "category": "Wealth Management & Advisory",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "13-2052.00",
+    "best_onet_title": "Personal Financial Advisors",
+    "best_score": 0.11241282666003173,
+    "top3": [
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.11241282666003173
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.08511730279662291
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.07933386408291011
+      ]
+    ]
+  },
+  {
+    "posting_id": "WEALTH-002",
+    "posting_title": "Private Banker",
+    "category": "Wealth Management & Advisory",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "41-3031.00",
+    "best_onet_title": "Securities, Commodities, and Financial Services Sales Agents",
+    "best_score": 0.06893721044110843,
+    "top3": [
+      [
+        "41-3031.00",
+        "Securities, Commodities, and Financial Services Sales Agents",
+        0.06893721044110843
+      ],
+      [
+        "43-4141.00",
+        "New Accounts Clerks",
+        0.05576964693185321
+      ],
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.04378348949809168
+      ]
+    ]
+  },
+  {
+    "posting_id": "WEALTH-003",
+    "posting_title": "Senior Private Banker",
+    "category": "Wealth Management & Advisory",
+    "institution": "Bank of America",
+    "best_onet_code": "13-1111.00",
+    "best_onet_title": "Management Analysts",
+    "best_score": 0.06467727628557556,
+    "top3": [
+      [
+        "13-1111.00",
+        "Management Analysts",
+        0.06467727628557556
+      ],
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.06253802949833058
+      ],
+      [
+        "41-3031.00",
+        "Securities, Commodities, and Financial Services Sales Agents",
+        0.057712162047032556
+      ]
+    ]
+  },
+  {
+    "posting_id": "WEALTH-004",
+    "posting_title": "Financial Planner",
+    "category": "Wealth Management & Advisory",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "13-2082.00",
+    "best_onet_title": "Tax Preparers",
+    "best_score": 0.14341674332804802,
+    "top3": [
+      [
+        "13-2082.00",
+        "Tax Preparers",
+        0.14341674332804802
+      ],
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.12439257052132967
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.09755547629198147
+      ]
+    ]
+  },
+  {
+    "posting_id": "WEALTH-005",
+    "posting_title": "Wealth Manager",
+    "category": "Wealth Management & Advisory",
+    "institution": "Citi",
+    "best_onet_code": "11-2022.00",
+    "best_onet_title": "Sales Managers",
+    "best_score": 0.056051475363931375,
+    "top3": [
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.056051475363931375
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.04886916712071911
+      ],
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.04065987526257054
+      ]
+    ]
+  },
+  {
+    "posting_id": "WEALTH-006",
+    "posting_title": "Investment Advisor",
+    "category": "Wealth Management & Advisory",
+    "institution": "Wells Fargo",
+    "best_onet_code": "13-2052.00",
+    "best_onet_title": "Personal Financial Advisors",
+    "best_score": 0.10852598950097839,
+    "top3": [
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.10852598950097839
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.06598725370550537
+      ],
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.05065789242941565
+      ]
+    ]
+  },
+  {
+    "posting_id": "WEALTH-007",
+    "posting_title": "Trust Advisor",
+    "category": "Wealth Management & Advisory",
+    "institution": "BlackRock",
+    "best_onet_code": "13-2052.00",
+    "best_onet_title": "Personal Financial Advisors",
+    "best_score": 0.07240245966452719,
+    "top3": [
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.07240245966452719
+      ],
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.04258773123335898
+      ],
+      [
+        "13-1041.01",
+        "Environmental Compliance Inspectors",
+        0.04233122370730366
+      ]
+    ]
+  },
+  {
+    "posting_id": "WEALTH-008",
+    "posting_title": "Family Office Advisor",
+    "category": "Wealth Management & Advisory",
+    "institution": "Fidelity Investments",
+    "best_onet_code": "43-9061.00",
+    "best_onet_title": "Office Clerks, General",
+    "best_score": 0.07061853210034173,
+    "top3": [
+      [
+        "43-9061.00",
+        "Office Clerks, General",
+        0.07061853210034173
+      ],
+      [
+        "11-9199.00",
+        "Managers, All Other",
+        0.03742491898306394
+      ],
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.03488692767768599
+      ]
+    ]
+  },
+  {
+    "posting_id": "ASSET-001",
+    "posting_title": "Portfolio Manager",
+    "category": "Asset Management & Investment",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.18303266721049552,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.18303266721049552
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.18163941400987874
+      ],
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.08089361982646943
+      ]
+    ]
+  },
+  {
+    "posting_id": "ASSET-002",
+    "posting_title": "ESG Analyst",
+    "category": "Asset Management & Investment",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "11-3031.03",
+    "best_onet_title": "Investment Fund Managers",
+    "best_score": 0.10813604649595335,
+    "top3": [
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.10813604649595335
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.07894753471182887
+      ],
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.07604027966009558
+      ]
+    ]
+  },
+  {
+    "posting_id": "ASSET-003",
+    "posting_title": "Senior Sustainability Analyst",
+    "category": "Asset Management & Investment",
+    "institution": "Bank of America",
+    "best_onet_code": "11-1011.03",
+    "best_onet_title": "Chief Sustainability Officers",
+    "best_score": 0.17136263041020153,
+    "top3": [
+      [
+        "11-1011.03",
+        "Chief Sustainability Officers",
+        0.17136263041020153
+      ],
+      [
+        "13-1199.05",
+        "Sustainability Specialists",
+        0.15708488745498808
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.08756345111978964
+      ]
+    ]
+  },
+  {
+    "posting_id": "ASSET-004",
+    "posting_title": "Product Strategist",
+    "category": "Asset Management & Investment",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "13-1082.00",
+    "best_onet_title": "Project Management Specialists",
+    "best_score": 0.1784581697548509,
+    "top3": [
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.1784581697548509
+      ],
+      [
+        "15-1299.09",
+        "Information Technology Project Managers",
+        0.07777107797853577
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.07651916170875592
+      ]
+    ]
+  },
+  {
+    "posting_id": "ASSET-005",
+    "posting_title": "Senior Portfolio Manager",
+    "category": "Asset Management & Investment",
+    "institution": "Citi",
+    "best_onet_code": "11-3031.03",
+    "best_onet_title": "Investment Fund Managers",
+    "best_score": 0.12711707525426139,
+    "top3": [
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.12711707525426139
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.08380708454163228
+      ],
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.07015522887098981
+      ]
+    ]
+  },
+  {
+    "posting_id": "ASSET-006",
+    "posting_title": "Investment Specialist",
+    "category": "Asset Management & Investment",
+    "institution": "Wells Fargo",
+    "best_onet_code": "11-3031.03",
+    "best_onet_title": "Investment Fund Managers",
+    "best_score": 0.09477140556774258,
+    "top3": [
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.09477140556774258
+      ],
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.07188220522018163
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.0676500222473692
+      ]
+    ]
+  },
+  {
+    "posting_id": "QUANT-001",
+    "posting_title": "Quantitative Analyst",
+    "category": "Quantitative & Analytics",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.35027292398630894,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.35027292398630894
+      ],
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.07511898298659285
+      ],
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.037508252231305626
+      ]
+    ]
+  },
+  {
+    "posting_id": "QUANT-002",
+    "posting_title": "Senior Quant Analyst",
+    "category": "Quantitative & Analytics",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.23283173981366534,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.23283173981366534
+      ],
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.06205889579189996
+      ],
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.03652239255806324
+      ]
+    ]
+  },
+  {
+    "posting_id": "QUANT-003",
+    "posting_title": "Quantitative Developer",
+    "category": "Quantitative & Analytics",
+    "institution": "Bank of America",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.2308679188339786,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.2308679188339786
+      ],
+      [
+        "15-1252.00",
+        "Software Developers",
+        0.12638811373736616
+      ],
+      [
+        "11-3131.00",
+        "Training and Development Managers",
+        0.08780406839362484
+      ]
+    ]
+  },
+  {
+    "posting_id": "QUANT-004",
+    "posting_title": "Quantitative Strategist",
+    "category": "Quantitative & Analytics",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.22359009424152435,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.22359009424152435
+      ],
+      [
+        "13-1161.01",
+        "Search Marketing Strategists",
+        0.06312089441132866
+      ],
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.03803066982865216
+      ]
+    ]
+  },
+  {
+    "posting_id": "QUANT-005",
+    "posting_title": "Machine Learning Researcher",
+    "category": "Quantitative & Analytics",
+    "institution": "Citi",
+    "best_onet_code": "15-1221.00",
+    "best_onet_title": "Computer and Information Research Scientists",
+    "best_score": 0.18263936250850057,
+    "top3": [
+      [
+        "15-1221.00",
+        "Computer and Information Research Scientists",
+        0.18263936250850057
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.13455535745470487
+      ],
+      [
+        "11-3131.00",
+        "Training and Development Managers",
+        0.09649623728605844
+      ]
+    ]
+  },
+  {
+    "posting_id": "QUANT-006",
+    "posting_title": "Algorithmic Trading Specialist",
+    "category": "Quantitative & Analytics",
+    "institution": "Wells Fargo",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.07637355035445159,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.07637355035445159
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.07442729107855477
+      ],
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.05826145370827634
+      ]
+    ]
+  },
+  {
+    "posting_id": "OPS-001",
+    "posting_title": "Trade Operations Analyst",
+    "category": "Operations",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "15-2031.00",
+    "best_onet_title": "Operations Research Analysts",
+    "best_score": 0.12697441129561324,
+    "top3": [
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.12697441129561324
+      ],
+      [
+        "11-9199.09",
+        "Wind Energy Operations Managers",
+        0.059362152023582755
+      ],
+      [
+        "15-1231.00",
+        "Computer Network Support Specialists",
+        0.0574953239008665
+      ]
+    ]
+  },
+  {
+    "posting_id": "OPS-002",
+    "posting_title": "Fund Operations Analyst",
+    "category": "Operations",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "15-2031.00",
+    "best_onet_title": "Operations Research Analysts",
+    "best_score": 0.12025675839638059,
+    "top3": [
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.12025675839638059
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.11902200010633285
+      ],
+      [
+        "43-3031.00",
+        "Bookkeeping, Accounting, and Auditing Clerks",
+        0.07018344007381279
+      ]
+    ]
+  },
+  {
+    "posting_id": "OPS-003",
+    "posting_title": "Senior Trade Operations Analyst",
+    "category": "Operations",
+    "institution": "Bank of America",
+    "best_onet_code": "15-2031.00",
+    "best_onet_title": "Operations Research Analysts",
+    "best_score": 0.12864016707464934,
+    "top3": [
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.12864016707464934
+      ],
+      [
+        "13-1111.00",
+        "Management Analysts",
+        0.061957814192825006
+      ],
+      [
+        "11-9199.09",
+        "Wind Energy Operations Managers",
+        0.05493437564097606
+      ]
+    ]
+  },
+  {
+    "posting_id": "OPS-004",
+    "posting_title": "Treasury Analyst",
+    "category": "Operations",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "15-2031.00",
+    "best_onet_title": "Operations Research Analysts",
+    "best_score": 0.0967568833327544,
+    "top3": [
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.0967568833327544
+      ],
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.08655197084092535
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.07346712445722836
+      ]
+    ]
+  },
+  {
+    "posting_id": "OPS-005",
+    "posting_title": "Senior Treasury Manager",
+    "category": "Operations",
+    "institution": "Citi",
+    "best_onet_code": "11-9199.01",
+    "best_onet_title": "Regulatory Affairs Managers",
+    "best_score": 0.05380410998595044,
+    "top3": [
+      [
+        "11-9199.01",
+        "Regulatory Affairs Managers",
+        0.05380410998595044
+      ],
+      [
+        "11-9199.09",
+        "Wind Energy Operations Managers",
+        0.05092326648878
+      ],
+      [
+        "13-1041.07",
+        "Regulatory Affairs Specialists",
+        0.05077245752566866
+      ]
+    ]
+  },
+  {
+    "posting_id": "OPS-006",
+    "posting_title": "Operations Manager",
+    "category": "Operations",
+    "institution": "Wells Fargo",
+    "best_onet_code": "11-9199.09",
+    "best_onet_title": "Wind Energy Operations Managers",
+    "best_score": 0.13499169521699786,
+    "top3": [
+      [
+        "11-9199.09",
+        "Wind Energy Operations Managers",
+        0.13499169521699786
+      ],
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.08542979795293879
+      ],
+      [
+        "11-3013.00",
+        "Facilities Managers",
+        0.07144908783011407
+      ]
+    ]
+  },
+  {
+    "posting_id": "OPS-007",
+    "posting_title": "Settlements Operations Specialist",
+    "category": "Operations",
+    "institution": "BlackRock",
+    "best_onet_code": "15-2031.00",
+    "best_onet_title": "Operations Research Analysts",
+    "best_score": 0.09478958175057349,
+    "top3": [
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.09478958175057349
+      ],
+      [
+        "13-1041.07",
+        "Regulatory Affairs Specialists",
+        0.07373186771936921
+      ],
+      [
+        "11-9199.09",
+        "Wind Energy Operations Managers",
+        0.06848311115821884
+      ]
+    ]
+  },
+  {
+    "posting_id": "OPS-008",
+    "posting_title": "Data Operations Manager",
+    "category": "Operations",
+    "institution": "Fidelity Investments",
+    "best_onet_code": "15-2051.00",
+    "best_onet_title": "Data Scientists",
+    "best_score": 0.21054329226601604,
+    "top3": [
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.21054329226601604
+      ],
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.19951678505263468
+      ],
+      [
+        "15-1243.01",
+        "Data Warehousing Specialists",
+        0.16545665134333887
+      ]
+    ]
+  },
+  {
+    "posting_id": "RETAIL-001",
+    "posting_title": "Branch Manager",
+    "category": "Retail Banking",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "11-3031.00",
+    "best_onet_title": "Financial Managers",
+    "best_score": 0.2143200506567518,
+    "top3": [
+      [
+        "11-3031.00",
+        "Financial Managers",
+        0.2143200506567518
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.1423134772914448
+      ],
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.11452728980990967
+      ]
+    ]
+  },
+  {
+    "posting_id": "RETAIL-002",
+    "posting_title": "Personal Banker",
+    "category": "Retail Banking",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "43-4141.00",
+    "best_onet_title": "New Accounts Clerks",
+    "best_score": 0.18367874789718533,
+    "top3": [
+      [
+        "43-4141.00",
+        "New Accounts Clerks",
+        0.18367874789718533
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.14190414109204344
+      ],
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.07694928733956471
+      ]
+    ]
+  },
+  {
+    "posting_id": "RETAIL-003",
+    "posting_title": "Universal Banker",
+    "category": "Retail Banking",
+    "institution": "Bank of America",
+    "best_onet_code": "43-4141.00",
+    "best_onet_title": "New Accounts Clerks",
+    "best_score": 0.17681521925168706,
+    "top3": [
+      [
+        "43-4141.00",
+        "New Accounts Clerks",
+        0.17681521925168706
+      ],
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.07045442265537444
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.06925659042765736
+      ]
+    ]
+  },
+  {
+    "posting_id": "RETAIL-004",
+    "posting_title": "Teller",
+    "category": "Retail Banking",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "43-3071.00",
+    "best_onet_title": "Tellers",
+    "best_score": 0.19982687469063892,
+    "top3": [
+      [
+        "43-3071.00",
+        "Tellers",
+        0.19982687469063892
+      ],
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.07351229916710862
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.07226247839280943
+      ]
+    ]
+  },
+  {
+    "posting_id": "RETAIL-005",
+    "posting_title": "Senior Branch Manager",
+    "category": "Retail Banking",
+    "institution": "Citi",
+    "best_onet_code": "11-3031.00",
+    "best_onet_title": "Financial Managers",
+    "best_score": 0.1742676466663527,
+    "top3": [
+      [
+        "11-3031.00",
+        "Financial Managers",
+        0.1742676466663527
+      ],
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.13774907913886517
+      ],
+      [
+        "41-3031.00",
+        "Securities, Commodities, and Financial Services Sales Agents",
+        0.08945418011700869
+      ]
+    ]
+  },
+  {
+    "posting_id": "RETAIL-006",
+    "posting_title": "Relationship Manager",
+    "category": "Retail Banking",
+    "institution": "Wells Fargo",
+    "best_onet_code": "11-2022.00",
+    "best_onet_title": "Sales Managers",
+    "best_score": 0.15690251614599612,
+    "top3": [
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.15690251614599612
+      ],
+      [
+        "11-3031.00",
+        "Financial Managers",
+        0.10597659277809887
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.10252355316902788
+      ]
+    ]
+  },
+  {
+    "posting_id": "CLIENT-001",
+    "posting_title": "Customer Service Representative",
+    "category": "Client Service & Customer",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "43-4051.00",
+    "best_onet_title": "Customer Service Representatives",
+    "best_score": 0.2909845879912749,
+    "top3": [
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.2909845879912749
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.22355773872687437
+      ],
+      [
+        "43-4141.00",
+        "New Accounts Clerks",
+        0.1342924262285961
+      ]
+    ]
+  },
+  {
+    "posting_id": "CLIENT-002",
+    "posting_title": "Client Relationship Manager",
+    "category": "Client Service & Customer",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "11-2022.00",
+    "best_onet_title": "Sales Managers",
+    "best_score": 0.1877629633487748,
+    "top3": [
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.1877629633487748
+      ],
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.13532762529413417
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.0853684630592326
+      ]
+    ]
+  },
+  {
+    "posting_id": "CLIENT-003",
+    "posting_title": "Senior Client Manager",
+    "category": "Client Service & Customer",
+    "institution": "Bank of America",
+    "best_onet_code": "43-4051.00",
+    "best_onet_title": "Customer Service Representatives",
+    "best_score": 0.12480678534665424,
+    "top3": [
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.12480678534665424
+      ],
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.09665660306497237
+      ],
+      [
+        "11-3131.00",
+        "Training and Development Managers",
+        0.06994460318956465
+      ]
+    ]
+  },
+  {
+    "posting_id": "CLIENT-004",
+    "posting_title": "Onboarding Specialist",
+    "category": "Client Service & Customer",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "43-4051.00",
+    "best_onet_title": "Customer Service Representatives",
+    "best_score": 0.184155204611592,
+    "top3": [
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.184155204611592
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.11390345234805234
+      ],
+      [
+        "43-4011.00",
+        "Brokerage Clerks",
+        0.06367250696859507
+      ]
+    ]
+  },
+  {
+    "posting_id": "HR-001",
+    "posting_title": "HR Coordinator",
+    "category": "HR, Marketing & Corporate",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "11-3121.00",
+    "best_onet_title": "Human Resources Managers",
+    "best_score": 0.10474221310128044,
+    "top3": [
+      [
+        "11-3121.00",
+        "Human Resources Managers",
+        0.10474221310128044
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.07113803135640816
+      ],
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.06738804849131921
+      ]
+    ]
+  },
+  {
+    "posting_id": "HR-002",
+    "posting_title": "Talent Acquisition Specialist",
+    "category": "HR, Marketing & Corporate",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "13-2051.00",
+    "best_onet_title": "Financial and Investment Analysts",
+    "best_score": 0.06051141667125091,
+    "top3": [
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.06051141667125091
+      ],
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.059203529799653855
+      ],
+      [
+        "13-1161.01",
+        "Search Marketing Strategists",
+        0.05780766346110472
+      ]
+    ]
+  },
+  {
+    "posting_id": "HR-003",
+    "posting_title": "Marketing Specialist",
+    "category": "HR, Marketing & Corporate",
+    "institution": "Bank of America",
+    "best_onet_code": "13-1161.01",
+    "best_onet_title": "Search Marketing Strategists",
+    "best_score": 0.20723538371595482,
+    "top3": [
+      [
+        "13-1161.01",
+        "Search Marketing Strategists",
+        0.20723538371595482
+      ],
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.19316071242638091
+      ],
+      [
+        "11-2021.00",
+        "Marketing Managers",
+        0.15532938996643209
+      ]
+    ]
+  },
+  {
+    "posting_id": "HR-004",
+    "posting_title": "Internal Auditor",
+    "category": "HR, Marketing & Corporate",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "13-2011.00",
+    "best_onet_title": "Accountants and Auditors",
+    "best_score": 0.10830107291968553,
+    "top3": [
+      [
+        "13-2011.00",
+        "Accountants and Auditors",
+        0.10830107291968553
+      ],
+      [
+        "13-1161.01",
+        "Search Marketing Strategists",
+        0.04660366504683404
+      ],
+      [
+        "11-2021.00",
+        "Marketing Managers",
+        0.04553392098614893
+      ]
+    ]
+  },
+  {
+    "posting_id": "HR-005",
+    "posting_title": "Senior Talent Acquisition Manager",
+    "category": "HR, Marketing & Corporate",
+    "institution": "Citi",
+    "best_onet_code": "11-2021.00",
+    "best_onet_title": "Marketing Managers",
+    "best_score": 0.07930819065240532,
+    "top3": [
+      [
+        "11-2021.00",
+        "Marketing Managers",
+        0.07930819065240532
+      ],
+      [
+        "11-3121.00",
+        "Human Resources Managers",
+        0.06674956704492985
+      ],
+      [
+        "13-1111.00",
+        "Management Analysts",
+        0.05770674921552785
+      ]
+    ]
+  },
+  {
+    "posting_id": "HR-006",
+    "posting_title": "Change Management Manager",
+    "category": "HR, Marketing & Corporate",
+    "institution": "Wells Fargo",
+    "best_onet_code": "13-1082.00",
+    "best_onet_title": "Project Management Specialists",
+    "best_score": 0.2141446952852731,
+    "top3": [
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.2141446952852731
+      ],
+      [
+        "13-1199.04",
+        "Business Continuity Planners",
+        0.1370548888895314
+      ],
+      [
+        "15-1299.09",
+        "Information Technology Project Managers",
+        0.09078408567631052
+      ]
+    ]
+  },
+  {
+    "posting_id": "HR-007",
+    "posting_title": "Senior Marketing Manager",
+    "category": "HR, Marketing & Corporate",
+    "institution": "BlackRock",
+    "best_onet_code": "11-2021.00",
+    "best_onet_title": "Marketing Managers",
+    "best_score": 0.19584909082439442,
+    "top3": [
+      [
+        "11-2021.00",
+        "Marketing Managers",
+        0.19584909082439442
+      ],
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.1474211928032897
+      ],
+      [
+        "13-1161.01",
+        "Search Marketing Strategists",
+        0.14108399415740888
+      ]
+    ]
+  },
+  {
+    "posting_id": "HR-008",
+    "posting_title": "Senior Internal Auditor",
+    "category": "HR, Marketing & Corporate",
+    "institution": "Fidelity Investments",
+    "best_onet_code": "13-2011.00",
+    "best_onet_title": "Accountants and Auditors",
+    "best_score": 0.09709849910380704,
+    "top3": [
+      [
+        "13-2011.00",
+        "Accountants and Auditors",
+        0.09709849910380704
+      ],
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.058301085940949675
+      ],
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.05291937895447024
+      ]
+    ]
+  },
+  {
+    "posting_id": "CREDIT-001",
+    "posting_title": "Credit Analyst",
+    "category": "Credit & Lending",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.49744978546340607,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.49744978546340607
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.3494911663183129
+      ],
+      [
+        "13-2071.00",
+        "Credit Counselors",
+        0.2327153578578939
+      ]
+    ]
+  },
+  {
+    "posting_id": "CREDIT-002",
+    "posting_title": "Senior Credit Analyst",
+    "category": "Credit & Lending",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.39200116572472626,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.39200116572472626
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.27540658094695475
+      ],
+      [
+        "13-2071.00",
+        "Credit Counselors",
+        0.18338472390205104
+      ]
+    ]
+  },
+  {
+    "posting_id": "CREDIT-003",
+    "posting_title": "Commercial Real Estate Underwriter",
+    "category": "Credit & Lending",
+    "institution": "Bank of America",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.17710962514500678,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.17710962514500678
+      ],
+      [
+        "13-2053.00",
+        "Insurance Underwriters",
+        0.17419128516231075
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.17056347726573468
+      ]
+    ]
+  },
+  {
+    "posting_id": "CREDIT-004",
+    "posting_title": "Mortgage Loan Officer",
+    "category": "Credit & Lending",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "13-2072.00",
+    "best_onet_title": "Loan Officers",
+    "best_score": 0.24493458018921171,
+    "top3": [
+      [
+        "13-2072.00",
+        "Loan Officers",
+        0.24493458018921171
+      ],
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.14582825615894815
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.13132132433520516
+      ]
+    ]
+  },
+  {
+    "posting_id": "CREDIT-005",
+    "posting_title": "Loan Portfolio Manager",
+    "category": "Credit & Lending",
+    "institution": "Citi",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.2566758012506101,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.2566758012506101
+      ],
+      [
+        "13-2072.00",
+        "Loan Officers",
+        0.174008560928527
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.15937833899666462
+      ]
+    ]
+  },
+  {
+    "posting_id": "CREDIT-006",
+    "posting_title": "Underwriting Specialist",
+    "category": "Credit & Lending",
+    "institution": "Wells Fargo",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.2294137899542416,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.2294137899542416
+      ],
+      [
+        "13-2071.00",
+        "Credit Counselors",
+        0.1861522847338158
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.1830562205648036
+      ]
+    ]
+  },
+  {
+    "posting_id": "PROJ-001",
+    "posting_title": "Business Analyst",
+    "category": "Project & Business Analysis",
+    "institution": "JPMorgan Chase",
+    "best_onet_code": "15-2051.01",
+    "best_onet_title": "Business Intelligence Analysts",
+    "best_score": 0.16815034877058235,
+    "top3": [
+      [
+        "15-2051.01",
+        "Business Intelligence Analysts",
+        0.16815034877058235
+      ],
+      [
+        "13-1111.00",
+        "Management Analysts",
+        0.16043636782385373
+      ],
+      [
+        "13-1199.00",
+        "Business Operations Specialists, All Other",
+        0.1348378440589857
+      ]
+    ]
+  },
+  {
+    "posting_id": "PROJ-002",
+    "posting_title": "Project Manager",
+    "category": "Project & Business Analysis",
+    "institution": "Goldman Sachs",
+    "best_onet_code": "13-1082.00",
+    "best_onet_title": "Project Management Specialists",
+    "best_score": 0.4256171920252333,
+    "top3": [
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.4256171920252333
+      ],
+      [
+        "15-1299.09",
+        "Information Technology Project Managers",
+        0.33470459220271204
+      ],
+      [
+        "11-9199.10",
+        "Wind Energy Development Managers",
+        0.16271534355057923
+      ]
+    ]
+  },
+  {
+    "posting_id": "PROJ-003",
+    "posting_title": "Senior Business Analyst",
+    "category": "Project & Business Analysis",
+    "institution": "Bank of America",
+    "best_onet_code": "15-2051.01",
+    "best_onet_title": "Business Intelligence Analysts",
+    "best_score": 0.1655652444265608,
+    "top3": [
+      [
+        "15-2051.01",
+        "Business Intelligence Analysts",
+        0.1655652444265608
+      ],
+      [
+        "13-1111.00",
+        "Management Analysts",
+        0.1579698564283505
+      ],
+      [
+        "13-1199.00",
+        "Business Operations Specialists, All Other",
+        0.1327648784126821
+      ]
+    ]
+  },
+  {
+    "posting_id": "PROJ-004",
+    "posting_title": "Program Manager",
+    "category": "Project & Business Analysis",
+    "institution": "Morgan Stanley",
+    "best_onet_code": "15-1299.09",
+    "best_onet_title": "Information Technology Project Managers",
+    "best_score": 0.16159682174514228,
+    "top3": [
+      [
+        "15-1299.09",
+        "Information Technology Project Managers",
+        0.16159682174514228
+      ],
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.14896510238683439
+      ],
+      [
+        "13-1111.00",
+        "Management Analysts",
+        0.12640361687884
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-001",
+    "posting_title": "Investment Banking Analyst - M&A",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "RBC Capital Markets",
+    "best_onet_code": "13-2051.00",
+    "best_onet_title": "Financial and Investment Analysts",
+    "best_score": 0.10813987665657293,
+    "top3": [
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.10813987665657293
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.07297179204307463
+      ],
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.06309685314831485
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-002",
+    "posting_title": "Software Developer - Capital Markets Technology",
+    "category": "Technology & Engineering",
+    "institution": "RBC",
+    "best_onet_code": "15-1252.00",
+    "best_onet_title": "Software Developers",
+    "best_score": 0.10898507492547826,
+    "top3": [
+      [
+        "15-1252.00",
+        "Software Developers",
+        0.10898507492547826
+      ],
+      [
+        "15-1253.00",
+        "Software Quality Assurance Analysts and Testers",
+        0.07133733120637872
+      ],
+      [
+        "15-1244.00",
+        "Network and Computer Systems Administrators",
+        0.06730644583470774
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-003",
+    "posting_title": "Wealth Management Operations Analyst",
+    "category": "Operations",
+    "institution": "RBC",
+    "best_onet_code": "15-2031.00",
+    "best_onet_title": "Operations Research Analysts",
+    "best_score": 0.14217082952151344,
+    "top3": [
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.14217082952151344
+      ],
+      [
+        "13-1111.00",
+        "Management Analysts",
+        0.0731897878673459
+      ],
+      [
+        "11-9199.09",
+        "Wind Energy Operations Managers",
+        0.06559119198374436
+      ]
+    ]
+  },
+  {
+    "posting_id": "TD-001",
+    "posting_title": "Machine Learning Engineer",
+    "category": "Technology & Engineering",
+    "institution": "TD Bank (Layer 6)",
+    "best_onet_code": "15-2051.00",
+    "best_onet_title": "Data Scientists",
+    "best_score": 0.19808311737918785,
+    "top3": [
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.19808311737918785
+      ],
+      [
+        "15-1221.00",
+        "Computer and Information Research Scientists",
+        0.15114334964439105
+      ],
+      [
+        "11-3131.00",
+        "Training and Development Managers",
+        0.14424201509437945
+      ]
+    ]
+  },
+  {
+    "posting_id": "TD-002",
+    "posting_title": "Retail Banker / Personal Banker",
+    "category": "Retail Banking",
+    "institution": "TD Bank",
+    "best_onet_code": "43-4141.00",
+    "best_onet_title": "New Accounts Clerks",
+    "best_score": 0.21705471097988258,
+    "top3": [
+      [
+        "43-4141.00",
+        "New Accounts Clerks",
+        0.21705471097988258
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.15586671263763444
+      ],
+      [
+        "41-3031.00",
+        "Securities, Commodities, and Financial Services Sales Agents",
+        0.11486260865642405
+      ]
+    ]
+  },
+  {
+    "posting_id": "TD-003",
+    "posting_title": "Anti-Money Laundering Investigator",
+    "category": "Compliance & Legal",
+    "institution": "TD Bank",
+    "best_onet_code": "13-2061.00",
+    "best_onet_title": "Financial Examiners",
+    "best_score": 0.2529351744858731,
+    "top3": [
+      [
+        "13-2061.00",
+        "Financial Examiners",
+        0.2529351744858731
+      ],
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.10273640979469131
+      ],
+      [
+        "13-1041.06",
+        "Coroners",
+        0.07321973648258771
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-001",
+    "posting_title": "Internal Audit Manager - Enterprise Functions",
+    "category": "HR, Marketing & Corporate",
+    "institution": "BMO",
+    "best_onet_code": "11-9199.02",
+    "best_onet_title": "Compliance Managers",
+    "best_score": 0.09560863527112114,
+    "top3": [
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.09560863527112114
+      ],
+      [
+        "13-1041.07",
+        "Regulatory Affairs Specialists",
+        0.06712246960646855
+      ],
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.06564690935437532
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-002",
+    "posting_title": "Credit Risk Analyst - Commercial Banking",
+    "category": "Risk Management",
+    "institution": "BMO",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.3078741246521879,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.3078741246521879
+      ],
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.2787381657561073
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.19356170333716882
+      ]
+    ]
+  },
+  {
+    "posting_id": "SCOT-001",
+    "posting_title": "Technical Business Analyst - Market Risk Platform",
+    "category": "Project & Business Analysis",
+    "institution": "Scotiabank",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.2210973698496057,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.2210973698496057
+      ],
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.11895622169388242
+      ],
+      [
+        "13-1111.00",
+        "Management Analysts",
+        0.11037006476500541
+      ]
+    ]
+  },
+  {
+    "posting_id": "SCOT-002",
+    "posting_title": "Private Banker - Wealth Management",
+    "category": "Wealth Management & Advisory",
+    "institution": "Scotiabank (Scotia Wealth Management)",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.0803525846115082,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.0803525846115082
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.0698589055354131
+      ],
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.06535284041548031
+      ]
+    ]
+  },
+  {
+    "posting_id": "CIBC-001",
+    "posting_title": "Mortgage Underwriting Analyst",
+    "category": "Credit & Lending",
+    "institution": "CIBC",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.2947531273544855,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.2947531273544855
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.17610047588328107
+      ],
+      [
+        "13-2071.00",
+        "Credit Counselors",
+        0.1326490466678444
+      ]
+    ]
+  },
+  {
+    "posting_id": "CIBC-002",
+    "posting_title": "AML Compliance Analyst",
+    "category": "Compliance & Legal",
+    "institution": "CIBC",
+    "best_onet_code": "11-9199.02",
+    "best_onet_title": "Compliance Managers",
+    "best_score": 0.1124561837509559,
+    "top3": [
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.1124561837509559
+      ],
+      [
+        "13-2061.00",
+        "Financial Examiners",
+        0.11015465739559967
+      ],
+      [
+        "13-1041.01",
+        "Environmental Compliance Inspectors",
+        0.10004001553759831
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-004",
+    "posting_title": "Quantitative Analyst",
+    "category": "Quantitative & Analytics",
+    "institution": "RBC",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.2907392279592831,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.2907392279592831
+      ],
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.05424099462577522
+      ],
+      [
+        "15-2041.00",
+        "Statisticians",
+        0.0521943947976655
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-005",
+    "posting_title": "Data Scientist - Risk Analytics",
+    "category": "Technology & Engineering",
+    "institution": "RBC",
+    "best_onet_code": "15-2051.00",
+    "best_onet_title": "Data Scientists",
+    "best_score": 0.3125620870691219,
+    "top3": [
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.3125620870691219
+      ],
+      [
+        "15-1221.00",
+        "Computer and Information Research Scientists",
+        0.14729227413584572
+      ],
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.1378260859220319
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-006",
+    "posting_title": "Asset Management Portfolio Analyst",
+    "category": "Asset Management & Investment",
+    "institution": "RBC",
+    "best_onet_code": "11-3031.03",
+    "best_onet_title": "Investment Fund Managers",
+    "best_score": 0.15570533928837146,
+    "top3": [
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.15570533928837146
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.10434422897204906
+      ],
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.09239173509983886
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-007",
+    "posting_title": "Client Service Manager - Direct Investing",
+    "category": "Client Service & Customer",
+    "institution": "RBC",
+    "best_onet_code": "43-4051.00",
+    "best_onet_title": "Customer Service Representatives",
+    "best_score": 0.14012795994845512,
+    "top3": [
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.14012795994845512
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.10422541062538919
+      ],
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.07895307814637155
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-008",
+    "posting_title": "HR Business Partner - Capital Markets",
+    "category": "HR, Marketing & Corporate",
+    "institution": "RBC",
+    "best_onet_code": "11-3111.00",
+    "best_onet_title": "Compensation and Benefits Managers",
+    "best_score": 0.19906029706511078,
+    "top3": [
+      [
+        "11-3111.00",
+        "Compensation and Benefits Managers",
+        0.19906029706511078
+      ],
+      [
+        "13-1141.00",
+        "Compensation, Benefits, and Job Analysis Specialists",
+        0.19320912194472947
+      ],
+      [
+        "13-1075.00",
+        "Labor Relations Specialists",
+        0.13700944939611673
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-009",
+    "posting_title": "Credit Analyst - Commercial Banking",
+    "category": "Credit & Lending",
+    "institution": "RBC",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.356669240868808,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.356669240868808
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.298035114295827
+      ],
+      [
+        "13-2071.00",
+        "Credit Counselors",
+        0.18608627528874921
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-010",
+    "posting_title": "Branch Manager",
+    "category": "Retail Banking",
+    "institution": "RBC",
+    "best_onet_code": "11-3031.00",
+    "best_onet_title": "Financial Managers",
+    "best_score": 0.15433932954361795,
+    "top3": [
+      [
+        "11-3031.00",
+        "Financial Managers",
+        0.15433932954361795
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.11580741664103351
+      ],
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.09705453184377619
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-011",
+    "posting_title": "Regulatory Change Manager",
+    "category": "Compliance & Legal",
+    "institution": "RBC",
+    "best_onet_code": "13-1082.00",
+    "best_onet_title": "Project Management Specialists",
+    "best_score": 0.18240526509210145,
+    "top3": [
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.18240526509210145
+      ],
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.1647665530451914
+      ],
+      [
+        "13-1041.07",
+        "Regulatory Affairs Specialists",
+        0.11306149878250073
+      ]
+    ]
+  },
+  {
+    "posting_id": "TD-004",
+    "posting_title": "Investment Banking Associate",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "TD",
+    "best_onet_code": "13-2052.00",
+    "best_onet_title": "Personal Financial Advisors",
+    "best_score": 0.07936348629172318,
+    "top3": [
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.07936348629172318
+      ],
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.06186058830663366
+      ],
+      [
+        "11-3031.00",
+        "Financial Managers",
+        0.051181196723663655
+      ]
+    ]
+  },
+  {
+    "posting_id": "TD-005",
+    "posting_title": "Quantitative Developer",
+    "category": "Quantitative & Analytics",
+    "institution": "TD",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.19087154049974495,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.19087154049974495
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.07930498253550718
+      ],
+      [
+        "15-1252.00",
+        "Software Developers",
+        0.07531471298588796
+      ]
+    ]
+  },
+  {
+    "posting_id": "TD-006",
+    "posting_title": "ESG Investment Analyst",
+    "category": "Asset Management & Investment",
+    "institution": "TD",
+    "best_onet_code": "11-1011.03",
+    "best_onet_title": "Chief Sustainability Officers",
+    "best_score": 0.14193793552842068,
+    "top3": [
+      [
+        "11-1011.03",
+        "Chief Sustainability Officers",
+        0.14193793552842068
+      ],
+      [
+        "13-1199.05",
+        "Sustainability Specialists",
+        0.12459029160391852
+      ],
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.0755954230012681
+      ]
+    ]
+  },
+  {
+    "posting_id": "TD-007",
+    "posting_title": "Fund Accountant",
+    "category": "Operations",
+    "institution": "TD",
+    "best_onet_code": "11-3031.03",
+    "best_onet_title": "Investment Fund Managers",
+    "best_score": 0.11216900158938575,
+    "top3": [
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.11216900158938575
+      ],
+      [
+        "13-2011.00",
+        "Accountants and Auditors",
+        0.10152259702343049
+      ],
+      [
+        "43-3031.00",
+        "Bookkeeping, Accounting, and Auditing Clerks",
+        0.09923350827234993
+      ]
+    ]
+  },
+  {
+    "posting_id": "TD-008",
+    "posting_title": "Marketing Manager - Digital Banking",
+    "category": "HR, Marketing & Corporate",
+    "institution": "TD",
+    "best_onet_code": "11-2021.00",
+    "best_onet_title": "Marketing Managers",
+    "best_score": 0.23955011326761627,
+    "top3": [
+      [
+        "11-2021.00",
+        "Marketing Managers",
+        0.23955011326761627
+      ],
+      [
+        "13-1161.01",
+        "Search Marketing Strategists",
+        0.19093207714096774
+      ],
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.17106968066979406
+      ]
+    ]
+  },
+  {
+    "posting_id": "TD-009",
+    "posting_title": "Mortgage Specialist",
+    "category": "Credit & Lending",
+    "institution": "TD",
+    "best_onet_code": "13-2071.00",
+    "best_onet_title": "Credit Counselors",
+    "best_score": 0.12581015077486685,
+    "top3": [
+      [
+        "13-2071.00",
+        "Credit Counselors",
+        0.12581015077486685
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.12363187946602555
+      ],
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.12202889217998017
+      ]
+    ]
+  },
+  {
+    "posting_id": "TD-010",
+    "posting_title": "Financial Planner",
+    "category": "Wealth Management & Advisory",
+    "institution": "TD",
+    "best_onet_code": "13-2052.00",
+    "best_onet_title": "Personal Financial Advisors",
+    "best_score": 0.16172100945210952,
+    "top3": [
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.16172100945210952
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.12755907082267073
+      ],
+      [
+        "13-2082.00",
+        "Tax Preparers",
+        0.11356016573223918
+      ]
+    ]
+  },
+  {
+    "posting_id": "TD-011",
+    "posting_title": "Cloud Infrastructure Engineer",
+    "category": "Technology & Engineering",
+    "institution": "TD",
+    "best_onet_code": "15-1241.00",
+    "best_onet_title": "Computer Network Architects",
+    "best_score": 0.1281180051744529,
+    "top3": [
+      [
+        "15-1241.00",
+        "Computer Network Architects",
+        0.1281180051744529
+      ],
+      [
+        "15-1299.08",
+        "Computer Systems Engineers/Architects",
+        0.12799063497739444
+      ],
+      [
+        "15-1299.05",
+        "Information Security Engineers",
+        0.1208473403302822
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-003",
+    "posting_title": "Capital Markets Trader",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "BMO",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.08760104377897086,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.08760104377897086
+      ],
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.05765005797676249
+      ],
+      [
+        "41-3031.00",
+        "Securities, Commodities, and Financial Services Sales Agents",
+        0.057286508703165206
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-004",
+    "posting_title": "Market Risk Analyst",
+    "category": "Risk Management",
+    "institution": "BMO",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.28045216542050505,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.28045216542050505
+      ],
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.08800070135218839
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.07929361220769707
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-005",
+    "posting_title": "Cybersecurity Analyst",
+    "category": "Technology & Engineering",
+    "institution": "BMO",
+    "best_onet_code": "15-1299.05",
+    "best_onet_title": "Information Security Engineers",
+    "best_score": 0.18835142695363277,
+    "top3": [
+      [
+        "15-1299.05",
+        "Information Security Engineers",
+        0.18835142695363277
+      ],
+      [
+        "13-1199.07",
+        "Security Management Specialists",
+        0.16855855834201278
+      ],
+      [
+        "15-1212.00",
+        "Information Security Analysts",
+        0.15084452364445755
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-006",
+    "posting_title": "Client Relationship Manager - Wealth",
+    "category": "Client Service & Customer",
+    "institution": "BMO",
+    "best_onet_code": "11-2022.00",
+    "best_onet_title": "Sales Managers",
+    "best_score": 0.13307616845465825,
+    "top3": [
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.13307616845465825
+      ],
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.11101691608544825
+      ],
+      [
+        "15-2051.01",
+        "Business Intelligence Analysts",
+        0.08557797462569303
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-007",
+    "posting_title": "Quant Researcher - Fixed Income",
+    "category": "Quantitative & Analytics",
+    "institution": "BMO",
+    "best_onet_code": "11-3031.03",
+    "best_onet_title": "Investment Fund Managers",
+    "best_score": 0.13134014053828647,
+    "top3": [
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.13134014053828647
+      ],
+      [
+        "15-1221.00",
+        "Computer and Information Research Scientists",
+        0.09446936526714986
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.07725903230710683
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-008",
+    "posting_title": "Trade Operations Analyst",
+    "category": "Operations",
+    "institution": "BMO",
+    "best_onet_code": "15-2031.00",
+    "best_onet_title": "Operations Research Analysts",
+    "best_score": 0.10993964305748766,
+    "top3": [
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.10993964305748766
+      ],
+      [
+        "13-1111.00",
+        "Management Analysts",
+        0.06841917041593366
+      ],
+      [
+        "11-9199.09",
+        "Wind Energy Operations Managers",
+        0.05072117999646905
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-009",
+    "posting_title": "Compliance Advisor - Wealth Management",
+    "category": "Compliance & Legal",
+    "institution": "BMO",
+    "best_onet_code": "11-9199.02",
+    "best_onet_title": "Compliance Managers",
+    "best_score": 0.11990254535824155,
+    "top3": [
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.11990254535824155
+      ],
+      [
+        "13-1041.01",
+        "Environmental Compliance Inspectors",
+        0.10863407845824692
+      ],
+      [
+        "13-1041.00",
+        "Compliance Officers",
+        0.08588823658704427
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-010",
+    "posting_title": "Mortgage Underwriter",
+    "category": "Credit & Lending",
+    "institution": "BMO",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.1929237412328813,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.1929237412328813
+      ],
+      [
+        "13-2053.00",
+        "Insurance Underwriters",
+        0.16339354547005447
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.14288219927638762
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-011",
+    "posting_title": "Business Analyst - Digital Transformation",
+    "category": "Project & Business Analysis",
+    "institution": "BMO",
+    "best_onet_code": "13-1111.00",
+    "best_onet_title": "Management Analysts",
+    "best_score": 0.15993089484687917,
+    "top3": [
+      [
+        "13-1111.00",
+        "Management Analysts",
+        0.15993089484687917
+      ],
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.14729273007684132
+      ],
+      [
+        "15-2051.01",
+        "Business Intelligence Analysts",
+        0.14001375670275365
+      ]
+    ]
+  },
+  {
+    "posting_id": "SCOT-003",
+    "posting_title": "Investment Banking Analyst",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "Scotiabank",
+    "best_onet_code": "13-2051.00",
+    "best_onet_title": "Financial and Investment Analysts",
+    "best_score": 0.08876720557385087,
+    "top3": [
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.08876720557385087
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.058009255073366
+      ],
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.051793394884911866
+      ]
+    ]
+  },
+  {
+    "posting_id": "SCOT-004",
+    "posting_title": "Operational Risk Manager",
+    "category": "Risk Management",
+    "institution": "Scotiabank",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.3705487805583781,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.3705487805583781
+      ],
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.15624112271804783
+      ],
+      [
+        "15-1299.09",
+        "Information Technology Project Managers",
+        0.07168226136061168
+      ]
+    ]
+  },
+  {
+    "posting_id": "SCOT-005",
+    "posting_title": "Full Stack Developer - Digital Banking",
+    "category": "Technology & Engineering",
+    "institution": "Scotiabank",
+    "best_onet_code": "15-1255.00",
+    "best_onet_title": "Web and Digital Interface Designers",
+    "best_score": 0.07343507594854727,
+    "top3": [
+      [
+        "15-1255.00",
+        "Web and Digital Interface Designers",
+        0.07343507594854727
+      ],
+      [
+        "15-1254.00",
+        "Web Developers",
+        0.06735146508984777
+      ],
+      [
+        "15-1299.06",
+        "Digital Forensics Analysts",
+        0.05453325879471794
+      ]
+    ]
+  },
+  {
+    "posting_id": "SCOT-006",
+    "posting_title": "Portfolio Manager - International Equities",
+    "category": "Asset Management & Investment",
+    "institution": "Scotiabank",
+    "best_onet_code": "11-3031.03",
+    "best_onet_title": "Investment Fund Managers",
+    "best_score": 0.11646713743091763,
+    "top3": [
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.11646713743091763
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.11200505951360051
+      ],
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.07442513516211209
+      ]
+    ]
+  },
+  {
+    "posting_id": "SCOT-007",
+    "posting_title": "Contact Centre Team Lead",
+    "category": "Client Service & Customer",
+    "institution": "Scotiabank",
+    "best_onet_code": "43-4051.00",
+    "best_onet_title": "Customer Service Representatives",
+    "best_score": 0.12705037938033406,
+    "top3": [
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.12705037938033406
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.07485033256409636
+      ],
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.056577746452139074
+      ]
+    ]
+  },
+  {
+    "posting_id": "SCOT-008",
+    "posting_title": "Talent Acquisition Partner",
+    "category": "HR, Marketing & Corporate",
+    "institution": "Scotiabank",
+    "best_onet_code": "13-1161.01",
+    "best_onet_title": "Search Marketing Strategists",
+    "best_score": 0.07109952931760519,
+    "top3": [
+      [
+        "13-1161.01",
+        "Search Marketing Strategists",
+        0.07109952931760519
+      ],
+      [
+        "11-2021.00",
+        "Marketing Managers",
+        0.06970117968206328
+      ],
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.06790377314205799
+      ]
+    ]
+  },
+  {
+    "posting_id": "SCOT-009",
+    "posting_title": "Treasury Analyst",
+    "category": "Operations",
+    "institution": "Scotiabank",
+    "best_onet_code": "15-2031.00",
+    "best_onet_title": "Operations Research Analysts",
+    "best_score": 0.08382022239259572,
+    "top3": [
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.08382022239259572
+      ],
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.0796333333714172
+      ],
+      [
+        "13-1041.07",
+        "Regulatory Affairs Specialists",
+        0.06863998207941019
+      ]
+    ]
+  },
+  {
+    "posting_id": "SCOT-010",
+    "posting_title": "Personal Banker",
+    "category": "Retail Banking",
+    "institution": "Scotiabank",
+    "best_onet_code": "43-4141.00",
+    "best_onet_title": "New Accounts Clerks",
+    "best_score": 0.16785159146728712,
+    "top3": [
+      [
+        "43-4141.00",
+        "New Accounts Clerks",
+        0.16785159146728712
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.1296766021697328
+      ],
+      [
+        "13-1041.07",
+        "Regulatory Affairs Specialists",
+        0.0814425337997156
+      ]
+    ]
+  },
+  {
+    "posting_id": "SCOT-011",
+    "posting_title": "Project Manager - Regulatory Programs",
+    "category": "Project & Business Analysis",
+    "institution": "Scotiabank",
+    "best_onet_code": "13-1082.00",
+    "best_onet_title": "Project Management Specialists",
+    "best_score": 0.32941395643413107,
+    "top3": [
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.32941395643413107
+      ],
+      [
+        "15-1299.09",
+        "Information Technology Project Managers",
+        0.23874942305168656
+      ],
+      [
+        "11-9199.10",
+        "Wind Energy Development Managers",
+        0.1252392368232948
+      ]
+    ]
+  },
+  {
+    "posting_id": "CIBC-003",
+    "posting_title": "Debt Capital Markets Associate",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "CIBC",
+    "best_onet_code": "13-2071.00",
+    "best_onet_title": "Credit Counselors",
+    "best_score": 0.1165315141321864,
+    "top3": [
+      [
+        "13-2071.00",
+        "Credit Counselors",
+        0.1165315141321864
+      ],
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.07055022918047857
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.06133669277285353
+      ]
+    ]
+  },
+  {
+    "posting_id": "CIBC-004",
+    "posting_title": "Enterprise Risk Analyst",
+    "category": "Risk Management",
+    "institution": "CIBC",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.2728558649494207,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.2728558649494207
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.0696451432386481
+      ],
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.06952161248044086
+      ]
+    ]
+  },
+  {
+    "posting_id": "CIBC-005",
+    "posting_title": "Software Engineer - Mobile Banking",
+    "category": "Technology & Engineering",
+    "institution": "CIBC",
+    "best_onet_code": "15-1299.05",
+    "best_onet_title": "Information Security Engineers",
+    "best_score": 0.09611904332079695,
+    "top3": [
+      [
+        "15-1299.05",
+        "Information Security Engineers",
+        0.09611904332079695
+      ],
+      [
+        "15-1299.07",
+        "Blockchain Engineers",
+        0.09203066775970827
+      ],
+      [
+        "13-1199.07",
+        "Security Management Specialists",
+        0.08597421653392719
+      ]
+    ]
+  },
+  {
+    "posting_id": "CIBC-006",
+    "posting_title": "Financial Advisor - Imperial Service",
+    "category": "Wealth Management & Advisory",
+    "institution": "CIBC",
+    "best_onet_code": "13-2052.00",
+    "best_onet_title": "Personal Financial Advisors",
+    "best_score": 0.14712857869833745,
+    "top3": [
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.14712857869833745
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.11184483446984014
+      ],
+      [
+        "13-2082.00",
+        "Tax Preparers",
+        0.10791624678363389
+      ]
+    ]
+  },
+  {
+    "posting_id": "CIBC-007",
+    "posting_title": "Quantitative Analyst - Derivatives",
+    "category": "Quantitative & Analytics",
+    "institution": "CIBC",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.17948822932348796,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.17948822932348796
+      ],
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.05858619382282775
+      ],
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.029253134797777868
+      ]
+    ]
+  },
+  {
+    "posting_id": "CIBC-008",
+    "posting_title": "Fund Operations Analyst",
+    "category": "Operations",
+    "institution": "CIBC",
+    "best_onet_code": "11-3031.03",
+    "best_onet_title": "Investment Fund Managers",
+    "best_score": 0.11546872022332244,
+    "top3": [
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.11546872022332244
+      ],
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.09893559337392903
+      ],
+      [
+        "43-3031.00",
+        "Bookkeeping, Accounting, and Auditing Clerks",
+        0.07021866329374456
+      ]
+    ]
+  },
+  {
+    "posting_id": "CIBC-009",
+    "posting_title": "Branch Manager",
+    "category": "Retail Banking",
+    "institution": "CIBC",
+    "best_onet_code": "11-3031.00",
+    "best_onet_title": "Financial Managers",
+    "best_score": 0.1508581467229712,
+    "top3": [
+      [
+        "11-3031.00",
+        "Financial Managers",
+        0.1508581467229712
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.11319533590628915
+      ],
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.09486542962388492
+      ]
+    ]
+  },
+  {
+    "posting_id": "CIBC-010",
+    "posting_title": "Change Management Specialist",
+    "category": "Project & Business Analysis",
+    "institution": "CIBC",
+    "best_onet_code": "13-1082.00",
+    "best_onet_title": "Project Management Specialists",
+    "best_score": 0.2982049774843368,
+    "top3": [
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.2982049774843368
+      ],
+      [
+        "13-1199.04",
+        "Business Continuity Planners",
+        0.14307417266093433
+      ],
+      [
+        "13-1151.00",
+        "Training and Development Specialists",
+        0.11408622069814567
+      ]
+    ]
+  },
+  {
+    "posting_id": "CIBC-011",
+    "posting_title": "Marketing Analyst - Brand & Communications",
+    "category": "HR, Marketing & Corporate",
+    "institution": "CIBC",
+    "best_onet_code": "13-1161.01",
+    "best_onet_title": "Search Marketing Strategists",
+    "best_score": 0.1948618141367408,
+    "top3": [
+      [
+        "13-1161.01",
+        "Search Marketing Strategists",
+        0.1948618141367408
+      ],
+      [
+        "11-2021.00",
+        "Marketing Managers",
+        0.17411614056601732
+      ],
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.16416347142595442
+      ]
+    ]
+  },
+  {
+    "posting_id": "TD-012",
+    "posting_title": "Risk Compliance Officer",
+    "category": "Compliance & Legal",
+    "institution": "TD",
+    "best_onet_code": "11-9199.02",
+    "best_onet_title": "Compliance Managers",
+    "best_score": 0.12605456680036756,
+    "top3": [
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.12605456680036756
+      ],
+      [
+        "13-1041.00",
+        "Compliance Officers",
+        0.11716029403689397
+      ],
+      [
+        "13-2061.00",
+        "Financial Examiners",
+        0.11326560436539229
+      ]
+    ]
+  },
+  {
+    "posting_id": "TD-013",
+    "posting_title": "Retail Lending Specialist",
+    "category": "Retail Banking",
+    "institution": "TD",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.1115394844320074,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.1115394844320074
+      ],
+      [
+        "43-4141.00",
+        "New Accounts Clerks",
+        0.08127786872130242
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.0776774083872542
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-012",
+    "posting_title": "Enterprise Risk Manager",
+    "category": "Risk Management",
+    "institution": "RBC",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.2523100798049878,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.2523100798049878
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.12768536086779037
+      ],
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.0927576308377263
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-013",
+    "posting_title": "Financial Planner - RBC Dominion Securities",
+    "category": "Wealth Management & Advisory",
+    "institution": "RBC",
+    "best_onet_code": "13-2052.00",
+    "best_onet_title": "Personal Financial Advisors",
+    "best_score": 0.14018735521254794,
+    "top3": [
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.14018735521254794
+      ],
+      [
+        "13-2082.00",
+        "Tax Preparers",
+        0.11989025443578875
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.09986639554740975
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-014",
+    "posting_title": "Project Manager - Core Banking Transformation",
+    "category": "Project & Business Analysis",
+    "institution": "RBC",
+    "best_onet_code": "13-1082.00",
+    "best_onet_title": "Project Management Specialists",
+    "best_score": 0.32416087081338674,
+    "top3": [
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.32416087081338674
+      ],
+      [
+        "15-1299.09",
+        "Information Technology Project Managers",
+        0.24006074118835838
+      ],
+      [
+        "11-9199.10",
+        "Wind Energy Development Managers",
+        0.12324207665063223
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-015",
+    "posting_title": "Cloud Platform Engineer - Azure/GCP",
+    "category": "Technology & Engineering",
+    "institution": "RBC",
+    "best_onet_code": "15-1299.05",
+    "best_onet_title": "Information Security Engineers",
+    "best_score": 0.09348229242183671,
+    "top3": [
+      [
+        "15-1299.05",
+        "Information Security Engineers",
+        0.09348229242183671
+      ],
+      [
+        "13-1199.07",
+        "Security Management Specialists",
+        0.08004781623279807
+      ],
+      [
+        "15-1212.00",
+        "Information Security Analysts",
+        0.07654460987415801
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-016",
+    "posting_title": "Cybersecurity Incident Response Analyst",
+    "category": "Technology & Engineering",
+    "institution": "RBC",
+    "best_onet_code": "15-1299.06",
+    "best_onet_title": "Digital Forensics Analysts",
+    "best_score": 0.18527533152121223,
+    "top3": [
+      [
+        "15-1299.06",
+        "Digital Forensics Analysts",
+        0.18527533152121223
+      ],
+      [
+        "15-1241.00",
+        "Computer Network Architects",
+        0.10433323348161844
+      ],
+      [
+        "15-1299.05",
+        "Information Security Engineers",
+        0.09188445279627215
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-017",
+    "posting_title": "DevOps Engineer - Capital Markets",
+    "category": "Technology & Engineering",
+    "institution": "RBC Capital Markets",
+    "best_onet_code": "15-1299.08",
+    "best_onet_title": "Computer Systems Engineers/Architects",
+    "best_score": 0.06862491711670897,
+    "top3": [
+      [
+        "15-1299.08",
+        "Computer Systems Engineers/Architects",
+        0.06862491711670897
+      ],
+      [
+        "15-1241.01",
+        "Telecommunications Engineering Specialists",
+        0.045207498755419843
+      ],
+      [
+        "15-1244.00",
+        "Network and Computer Systems Administrators",
+        0.04275284837540961
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-018",
+    "posting_title": "AI/ML Product Engineer - Borealis AI",
+    "category": "Technology & Engineering",
+    "institution": "RBC (Borealis AI)",
+    "best_onet_code": "11-3131.00",
+    "best_onet_title": "Training and Development Managers",
+    "best_score": 0.10495191099229342,
+    "top3": [
+      [
+        "11-3131.00",
+        "Training and Development Managers",
+        0.10495191099229342
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.1042922801875399
+      ],
+      [
+        "15-1221.00",
+        "Computer and Information Research Scientists",
+        0.09315074612322112
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-019",
+    "posting_title": "Debt Capital Markets Associate",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "RBC Capital Markets",
+    "best_onet_code": "11-3031.03",
+    "best_onet_title": "Investment Fund Managers",
+    "best_score": 0.09043297312461401,
+    "top3": [
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.09043297312461401
+      ],
+      [
+        "13-2071.00",
+        "Credit Counselors",
+        0.06693186661786284
+      ],
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.05574509574592545
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-020",
+    "posting_title": "Equity Research Analyst",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "RBC Capital Markets",
+    "best_onet_code": "13-1161.00",
+    "best_onet_title": "Market Research Analysts and Marketing Specialists",
+    "best_score": 0.1573277061986205,
+    "top3": [
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.1573277061986205
+      ],
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.15421342512705552
+      ],
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.10642778234463106
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-021",
+    "posting_title": "Operational Risk Analyst",
+    "category": "Risk Management",
+    "institution": "RBC",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.41768730620939504,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.41768730620939504
+      ],
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.07581054148560287
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.07451590387801404
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-022",
+    "posting_title": "Model Validation Analyst",
+    "category": "Risk Management",
+    "institution": "RBC",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.2318527666953334,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.2318527666953334
+      ],
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.12916905406487178
+      ],
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.04338525743989166
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-023",
+    "posting_title": "Privacy Officer - Data Governance",
+    "category": "Compliance & Legal",
+    "institution": "RBC",
+    "best_onet_code": "15-1243.00",
+    "best_onet_title": "Database Architects",
+    "best_score": 0.16990685450665027,
+    "top3": [
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.16990685450665027
+      ],
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.12188203320611816
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.0881808845111103
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-024",
+    "posting_title": "AML Transaction Monitoring Analyst",
+    "category": "Compliance & Legal",
+    "institution": "RBC",
+    "best_onet_code": "13-2061.00",
+    "best_onet_title": "Financial Examiners",
+    "best_score": 0.08938901705385731,
+    "top3": [
+      [
+        "13-2061.00",
+        "Financial Examiners",
+        0.08938901705385731
+      ],
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.08862120158786724
+      ],
+      [
+        "13-1041.01",
+        "Environmental Compliance Inspectors",
+        0.08113721365126382
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-025",
+    "posting_title": "Fund Accounting Analyst",
+    "category": "Operations",
+    "institution": "RBC",
+    "best_onet_code": "43-3031.00",
+    "best_onet_title": "Bookkeeping, Accounting, and Auditing Clerks",
+    "best_score": 0.13279201300430127,
+    "top3": [
+      [
+        "43-3031.00",
+        "Bookkeeping, Accounting, and Auditing Clerks",
+        0.13279201300430127
+      ],
+      [
+        "13-2011.00",
+        "Accountants and Auditors",
+        0.12041196159903596
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.1104615491194785
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-026",
+    "posting_title": "Payment Operations Specialist",
+    "category": "Operations",
+    "institution": "RBC",
+    "best_onet_code": "15-1243.00",
+    "best_onet_title": "Database Architects",
+    "best_score": 0.07765375720143161,
+    "top3": [
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.07765375720143161
+      ],
+      [
+        "15-1231.00",
+        "Computer Network Support Specialists",
+        0.06378698043641369
+      ],
+      [
+        "43-3011.00",
+        "Bill and Account Collectors",
+        0.06185258677138341
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-027",
+    "posting_title": "Personal Banker - Newcomer Banking",
+    "category": "Retail Banking",
+    "institution": "RBC",
+    "best_onet_code": "43-4141.00",
+    "best_onet_title": "New Accounts Clerks",
+    "best_score": 0.13066313764161047,
+    "top3": [
+      [
+        "43-4141.00",
+        "New Accounts Clerks",
+        0.13066313764161047
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.10490934771605605
+      ],
+      [
+        "13-1041.07",
+        "Regulatory Affairs Specialists",
+        0.06409579085610652
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-028",
+    "posting_title": "Commercial Real Estate Underwriter",
+    "category": "Credit & Lending",
+    "institution": "RBC",
+    "best_onet_code": "13-2072.00",
+    "best_onet_title": "Loan Officers",
+    "best_score": 0.19580291247602544,
+    "top3": [
+      [
+        "13-2072.00",
+        "Loan Officers",
+        0.19580291247602544
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.17634640985159236
+      ],
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.17538554177422727
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-029",
+    "posting_title": "Agricultural Lending Specialist",
+    "category": "Credit & Lending",
+    "institution": "RBC",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.20020696328983487,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.20020696328983487
+      ],
+      [
+        "13-2071.00",
+        "Credit Counselors",
+        0.14540393166109758
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.1409470874373612
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-030",
+    "posting_title": "Digital Marketing Manager - Personal Banking",
+    "category": "HR, Marketing & Corporate",
+    "institution": "RBC",
+    "best_onet_code": "11-2021.00",
+    "best_onet_title": "Marketing Managers",
+    "best_score": 0.20562525756508224,
+    "top3": [
+      [
+        "11-2021.00",
+        "Marketing Managers",
+        0.20562525756508224
+      ],
+      [
+        "13-1161.01",
+        "Search Marketing Strategists",
+        0.18010024978333375
+      ],
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.1786122520202592
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-031",
+    "posting_title": "Quantitative Developer - Algorithmic Trading",
+    "category": "Quantitative & Analytics",
+    "institution": "RBC Capital Markets",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.16342570079947263,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.16342570079947263
+      ],
+      [
+        "11-3131.00",
+        "Training and Development Managers",
+        0.0692167170177163
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.06598166833875653
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-032",
+    "posting_title": "Contact Centre Advisor - Bilingual",
+    "category": "Client Service & Customer",
+    "institution": "RBC",
+    "best_onet_code": "43-4051.00",
+    "best_onet_title": "Customer Service Representatives",
+    "best_score": 0.13059478791816034,
+    "top3": [
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.13059478791816034
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.07982876713194414
+      ],
+      [
+        "43-3071.00",
+        "Tellers",
+        0.06721425216270077
+      ]
+    ]
+  },
+  {
+    "posting_id": "RBC-033",
+    "posting_title": "Private Banker - High Net Worth",
+    "category": "Wealth Management & Advisory",
+    "institution": "RBC",
+    "best_onet_code": "11-3031.03",
+    "best_onet_title": "Investment Fund Managers",
+    "best_score": 0.0583313843721837,
+    "top3": [
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.0583313843721837
+      ],
+      [
+        "41-3031.00",
+        "Securities, Commodities, and Financial Services Sales Agents",
+        0.052899690260357124
+      ],
+      [
+        "11-2022.00",
+        "Sales Managers",
+        0.04883356106593211
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-012",
+    "posting_title": "Financial Planner - BMO Nesbitt Burns",
+    "category": "Wealth Management & Advisory",
+    "institution": "BMO Nesbitt Burns",
+    "best_onet_code": "13-2052.00",
+    "best_onet_title": "Personal Financial Advisors",
+    "best_score": 0.1604441246880359,
+    "top3": [
+      [
+        "13-2052.00",
+        "Personal Financial Advisors",
+        0.1604441246880359
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.12655133670635008
+      ],
+      [
+        "13-2082.00",
+        "Tax Preparers",
+        0.11069905677642236
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-013",
+    "posting_title": "Portfolio Manager - BMO Global Asset Management",
+    "category": "Asset Management & Investment",
+    "institution": "BMO Global Asset Management",
+    "best_onet_code": "11-3031.03",
+    "best_onet_title": "Investment Fund Managers",
+    "best_score": 0.1954373305481884,
+    "top3": [
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.1954373305481884
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.10889112583064427
+      ],
+      [
+        "11-9199.08",
+        "Loss Prevention Managers",
+        0.07669868423322782
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-014",
+    "posting_title": "Branch Manager - Retail Banking",
+    "category": "Retail Banking",
+    "institution": "BMO",
+    "best_onet_code": "11-3031.00",
+    "best_onet_title": "Financial Managers",
+    "best_score": 0.1766505872169128,
+    "top3": [
+      [
+        "11-3031.00",
+        "Financial Managers",
+        0.1766505872169128
+      ],
+      [
+        "43-4141.00",
+        "New Accounts Clerks",
+        0.09632524697128228
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.09166457473566944
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-015",
+    "posting_title": "Full Stack Developer - Digital Banking",
+    "category": "Technology & Engineering",
+    "institution": "BMO",
+    "best_onet_code": "15-1255.00",
+    "best_onet_title": "Web and Digital Interface Designers",
+    "best_score": 0.1263664588427025,
+    "top3": [
+      [
+        "15-1255.00",
+        "Web and Digital Interface Designers",
+        0.1263664588427025
+      ],
+      [
+        "15-1254.00",
+        "Web Developers",
+        0.11396616464111255
+      ],
+      [
+        "15-1299.01",
+        "Web Administrators",
+        0.11031275453277134
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-016",
+    "posting_title": "Data Engineer - Enterprise Data Platform",
+    "category": "Technology & Engineering",
+    "institution": "BMO",
+    "best_onet_code": "15-1243.00",
+    "best_onet_title": "Database Architects",
+    "best_score": 0.22728201264398212,
+    "top3": [
+      [
+        "15-1243.00",
+        "Database Architects",
+        0.22728201264398212
+      ],
+      [
+        "15-1243.01",
+        "Data Warehousing Specialists",
+        0.21164164422981654
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.18883192943514587
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-017",
+    "posting_title": "Machine Learning Engineer - AI Labs",
+    "category": "Technology & Engineering",
+    "institution": "BMO",
+    "best_onet_code": "15-1221.00",
+    "best_onet_title": "Computer and Information Research Scientists",
+    "best_score": 0.12122763921562071,
+    "top3": [
+      [
+        "15-1221.00",
+        "Computer and Information Research Scientists",
+        0.12122763921562071
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.10533927307712962
+      ],
+      [
+        "11-3131.00",
+        "Training and Development Managers",
+        0.10463530609912705
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-018",
+    "posting_title": "Site Reliability Engineer",
+    "category": "Technology & Engineering",
+    "institution": "BMO",
+    "best_onet_code": "15-1299.08",
+    "best_onet_title": "Computer Systems Engineers/Architects",
+    "best_score": 0.09900536880690819,
+    "top3": [
+      [
+        "15-1299.08",
+        "Computer Systems Engineers/Architects",
+        0.09900536880690819
+      ],
+      [
+        "13-1081.01",
+        "Logistics Engineers",
+        0.07137012873122427
+      ],
+      [
+        "15-1241.01",
+        "Telecommunications Engineering Specialists",
+        0.05906416818349518
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-019",
+    "posting_title": "Investment Banking Analyst - Energy & Resources",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "BMO Capital Markets",
+    "best_onet_code": "11-9199.10",
+    "best_onet_title": "Wind Energy Development Managers",
+    "best_score": 0.11184346538433307,
+    "top3": [
+      [
+        "11-9199.10",
+        "Wind Energy Development Managers",
+        0.11184346538433307
+      ],
+      [
+        "11-9199.09",
+        "Wind Energy Operations Managers",
+        0.09628528456221078
+      ],
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.09008201788356393
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-020",
+    "posting_title": "Equity Research Associate - Mining & Metals",
+    "category": "Investment Banking & Capital Markets",
+    "institution": "BMO Capital Markets",
+    "best_onet_code": "13-2051.00",
+    "best_onet_title": "Financial and Investment Analysts",
+    "best_score": 0.0744801687581755,
+    "top3": [
+      [
+        "13-2051.00",
+        "Financial and Investment Analysts",
+        0.0744801687581755
+      ],
+      [
+        "15-2051.00",
+        "Data Scientists",
+        0.06850886685003398
+      ],
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.05044678077460188
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-021",
+    "posting_title": "Liquidity Risk Analyst",
+    "category": "Risk Management",
+    "institution": "BMO",
+    "best_onet_code": "13-2054.00",
+    "best_onet_title": "Financial Risk Specialists",
+    "best_score": 0.2262772002538181,
+    "top3": [
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.2262772002538181
+      ],
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.08381285981986843
+      ],
+      [
+        "11-3031.03",
+        "Investment Fund Managers",
+        0.07574344882881587
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-022",
+    "posting_title": "Model Risk Validation Analyst",
+    "category": "Risk Management",
+    "institution": "BMO",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.17908332758301768,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.17908332758301768
+      ],
+      [
+        "13-2054.00",
+        "Financial Risk Specialists",
+        0.14505764601193166
+      ],
+      [
+        "13-1041.07",
+        "Regulatory Affairs Specialists",
+        0.0472640797737594
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-023",
+    "posting_title": "Regulatory Affairs Manager - OSFI Relations",
+    "category": "Compliance & Legal",
+    "institution": "BMO",
+    "best_onet_code": "11-9199.01",
+    "best_onet_title": "Regulatory Affairs Managers",
+    "best_score": 0.25286109866557477,
+    "top3": [
+      [
+        "11-9199.01",
+        "Regulatory Affairs Managers",
+        0.25286109866557477
+      ],
+      [
+        "13-1041.07",
+        "Regulatory Affairs Specialists",
+        0.2359346638205141
+      ],
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.1293836907877465
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-024",
+    "posting_title": "Financial Crimes Investigator",
+    "category": "Compliance & Legal",
+    "institution": "BMO",
+    "best_onet_code": "13-2061.00",
+    "best_onet_title": "Financial Examiners",
+    "best_score": 0.14874350435094869,
+    "top3": [
+      [
+        "13-2061.00",
+        "Financial Examiners",
+        0.14874350435094869
+      ],
+      [
+        "11-9199.02",
+        "Compliance Managers",
+        0.07612388028903778
+      ],
+      [
+        "13-1041.01",
+        "Environmental Compliance Inspectors",
+        0.07379528605560008
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-025",
+    "posting_title": "Treasury Operations Analyst",
+    "category": "Operations",
+    "institution": "BMO",
+    "best_onet_code": "15-2031.00",
+    "best_onet_title": "Operations Research Analysts",
+    "best_score": 0.10133477364785745,
+    "top3": [
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.10133477364785745
+      ],
+      [
+        "43-3071.00",
+        "Tellers",
+        0.06808205255769027
+      ],
+      [
+        "13-1041.07",
+        "Regulatory Affairs Specialists",
+        0.06776428261285805
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-026",
+    "posting_title": "Securities Lending Operations Specialist",
+    "category": "Operations",
+    "institution": "BMO",
+    "best_onet_code": "43-4011.00",
+    "best_onet_title": "Brokerage Clerks",
+    "best_score": 0.07342402639144613,
+    "top3": [
+      [
+        "43-4011.00",
+        "Brokerage Clerks",
+        0.07342402639144613
+      ],
+      [
+        "41-3031.00",
+        "Securities, Commodities, and Financial Services Sales Agents",
+        0.07090968447172995
+      ],
+      [
+        "15-2031.00",
+        "Operations Research Analysts",
+        0.06490154586106238
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-027",
+    "posting_title": "Commercial Banking Relationship Manager",
+    "category": "Credit & Lending",
+    "institution": "BMO",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.32483350309974146,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.32483350309974146
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.30146835345009515
+      ],
+      [
+        "13-2071.00",
+        "Credit Counselors",
+        0.16013248414806416
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-028",
+    "posting_title": "Agricultural Banking Specialist",
+    "category": "Credit & Lending",
+    "institution": "BMO",
+    "best_onet_code": "13-2041.00",
+    "best_onet_title": "Credit Analysts",
+    "best_score": 0.16655266080123163,
+    "top3": [
+      [
+        "13-2041.00",
+        "Credit Analysts",
+        0.16655266080123163
+      ],
+      [
+        "13-2071.00",
+        "Credit Counselors",
+        0.14047315796937912
+      ],
+      [
+        "43-4041.00",
+        "Credit Authorizers, Checkers, and Clerks",
+        0.1357076269574643
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-029",
+    "posting_title": "Talent Acquisition Specialist - Technology Hiring",
+    "category": "HR, Marketing & Corporate",
+    "institution": "BMO",
+    "best_onet_code": "13-1161.01",
+    "best_onet_title": "Search Marketing Strategists",
+    "best_score": 0.08053928778951336,
+    "top3": [
+      [
+        "13-1161.01",
+        "Search Marketing Strategists",
+        0.08053928778951336
+      ],
+      [
+        "13-1161.00",
+        "Market Research Analysts and Marketing Specialists",
+        0.07659039341835716
+      ],
+      [
+        "11-2021.00",
+        "Marketing Managers",
+        0.06650339288622535
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-030",
+    "posting_title": "Quantitative Developer - Derivatives Pricing",
+    "category": "Quantitative & Analytics",
+    "institution": "BMO",
+    "best_onet_code": "13-2099.01",
+    "best_onet_title": "Financial Quantitative Analysts",
+    "best_score": 0.19813515301855913,
+    "top3": [
+      [
+        "13-2099.01",
+        "Financial Quantitative Analysts",
+        0.19813515301855913
+      ],
+      [
+        "15-1255.00",
+        "Web and Digital Interface Designers",
+        0.040600162659098576
+      ],
+      [
+        "15-1254.00",
+        "Web Developers",
+        0.03594312912605261
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-031",
+    "posting_title": "Virtual Banking Advisor",
+    "category": "Client Service & Customer",
+    "institution": "BMO",
+    "best_onet_code": "43-4051.00",
+    "best_onet_title": "Customer Service Representatives",
+    "best_score": 0.15858319591816641,
+    "top3": [
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.15858319591816641
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.10795006225761512
+      ],
+      [
+        "43-4141.00",
+        "New Accounts Clerks",
+        0.07235856389157529
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-032",
+    "posting_title": "Personal Banker",
+    "category": "Retail Banking",
+    "institution": "BMO",
+    "best_onet_code": "43-4141.00",
+    "best_onet_title": "New Accounts Clerks",
+    "best_score": 0.14876519815818998,
+    "top3": [
+      [
+        "43-4141.00",
+        "New Accounts Clerks",
+        0.14876519815818998
+      ],
+      [
+        "41-3091.00",
+        "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        0.11474203924912366
+      ],
+      [
+        "43-4051.00",
+        "Customer Service Representatives",
+        0.06922114786527471
+      ]
+    ]
+  },
+  {
+    "posting_id": "BMO-033",
+    "posting_title": "Scrum Master - Capital Markets Technology",
+    "category": "Project & Business Analysis",
+    "institution": "BMO",
+    "best_onet_code": "15-1299.09",
+    "best_onet_title": "Information Technology Project Managers",
+    "best_score": 0.1182684076695029,
+    "top3": [
+      [
+        "15-1299.09",
+        "Information Technology Project Managers",
+        0.1182684076695029
+      ],
+      [
+        "13-1082.00",
+        "Project Management Specialists",
+        0.0768974500597022
+      ],
+      [
+        "15-2051.01",
+        "Business Intelligence Analysts",
+        0.04115814158041451
+      ]
+    ]
+  }
+]

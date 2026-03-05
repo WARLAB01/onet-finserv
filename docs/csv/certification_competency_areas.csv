@@ -1,0 +1,33 @@
+credential_name,competency_area,competency_description,applicable_onet_soc_codes
+Series 7,F1: Customer Prospecting & Relationship Building,Contacts and builds relationships with current and potential customers; develops and distributes promotional and advertising material,"41-3031.00,13-2051.00,13-2052.00"
+Series 7,F2: Account Opening & Customer Profiling,Opens accounts after obtaining and evaluating customers' financial profile and investment objectives,"41-3031.00,13-2051.00,13-2052.00"
+Series 7,F3: Product Suitability & Recommendations,Provides customers with information about investments and makes suitable recommendations based on financial objectives and risk tolerance,"41-3031.00,13-2051.00,13-2052.00"
+Series 7,F4: Trade Execution & Order Handling,"Processes, completes, and confirms purchase and sale transactions; handles order types and settlement procedures","41-3031.00,43-4011.00"
+Series 7,F5: Account Maintenance & Regulatory Compliance,Maintains and services customer accounts; ensures compliance with regulations and firm procedures,"41-3031.00,13-1041.00"
+CFA,Ethical & Professional Standards,Apply the Code of Ethics and Standards of Professional Conduct to investment analysis and portfolio management situations,"13-2051.00,13-2052.00"
+CFA,Quantitative Methods,"Apply statistical and quantitative tools to investment analysis including time value of money, probability, regression, and time-series analysis","13-2051.00,15-2041.00"
+CFA,Economics,"Analyze macroeconomic and microeconomic factors affecting investment markets, currencies, and interest rates",13-2051.00
+CFA,Financial Statement Analysis,"Analyze financial statements to evaluate company performance, quality of earnings, and financial position for investment decisions","13-2051.00,13-2011.00"
+CFA,Corporate Issuers,"Evaluate corporate governance, capital structure, capital budgeting, and working capital management decisions",13-2051.00
+CFA,Equity Investments,"Analyze and value equity securities using fundamental, technical, and quantitative approaches",13-2051.00
+CFA,Fixed Income,"Analyze and value fixed-income securities; assess credit risk, interest rate risk, and yield curve strategies",13-2051.00
+CFA,Derivatives,"Analyze and value derivative instruments including options, futures, forwards, and swaps for hedging and speculation","13-2051.00,13-2054.00"
+CFA,Alternative Investments,"Evaluate alternative investment strategies including real estate, private equity, hedge funds, and commodities",13-2051.00
+CFA,Portfolio Management & Wealth Planning,"Construct and manage investment portfolios aligned to client objectives, risk tolerances, and constraints; develop investment policy statements","13-2051.00,13-2052.00,11-3031.00"
+FRM,Foundations of Risk Management,"Apply risk management frameworks, governance structures, and enterprise risk management principles",13-2054.00
+FRM,Quantitative Analysis,"Apply statistical tools, Monte Carlo simulation, and linear/non-linear models to risk measurement","13-2054.00,15-2041.00"
+FRM,Financial Markets & Products,"Analyze derivatives, structured products, and fixed income instruments for risk management purposes","13-2054.00,13-2051.00"
+FRM,Valuation & Risk Models,"Apply Value-at-Risk (VaR), Expected Shortfall, stress testing, and scenario analysis to quantify market risk exposures",13-2054.00
+FRM,Market Risk Measurement & Management,Measure and manage market risk using parametric and non-parametric methods; assess model risk,13-2054.00
+FRM,Credit Risk Measurement & Management,Analyze credit risk using structural and reduced-form models; assess counterparty risk and credit derivatives,"13-2054.00,13-2041.00"
+FRM,Operational Risk & Resilience,"Identify, assess, and mitigate operational risks including cyber risk, model risk, and business continuity","13-2054.00,13-1041.00"
+FRM,Liquidity & Treasury Risk Management,"Manage liquidity risk, funding risk, and interest rate risk in the banking book","13-2054.00,11-3031.00"
+CAMS,Money Laundering & Terrorist Financing Risks,"Identify money laundering methods, typologies, and terrorist financing patterns across financial products and services","13-2061.00,13-1041.00"
+CAMS,AML/CFT Compliance Standards,"Apply regulatory frameworks including BSA, FATF recommendations, EU Anti-Money Laundering Directives, and FINTRAC (Canada)","13-2061.00,13-1041.00"
+CAMS,KYC/CDD/EDD Processes,"Conduct customer due diligence, enhanced due diligence for high-risk clients, PEP screening, and beneficial ownership verification","13-2061.00,43-4141.00"
+CAMS,Transaction Monitoring & SAR Filing,Monitor customer transactions for suspicious activity; investigate alerts and file Suspicious Activity Reports (SARs) with FinCEN/FINTRAC,13-2061.00
+CAMS,Sanctions Screening & Compliance,"Screen transactions and customers against OFAC, EU, UN, and other sanctions lists; manage sanctions compliance programs","13-2061.00,13-1041.00"
+CPA,Audit & Attestation,Plan and perform audit engagements; evaluate internal controls; issue audit opinions on financial statements,13-2011.00
+CPA,Financial Accounting & Reporting,Apply US GAAP and IFRS to prepare and analyze financial statements; account for complex transactions,13-2011.00
+CPA,Regulation (Tax & Business Law),"Apply federal tax law to individuals and entities; understand business law, ethics, and federal regulatory requirements","13-2011.00,13-2082.00"
+CPA,Business Environment & Concepts,"Analyze corporate governance, economic concepts, financial management, IT, and operations management","13-2011.00,13-1111.00"

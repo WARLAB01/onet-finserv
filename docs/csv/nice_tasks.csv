@@ -1,0 +1,26 @@
+nice_task_id,nice_work_role_id,task_statement
+T0001,SP-RSK-001,Advise senior management on risk levels and security posture of financial systems
+T0002,SP-RSK-001,Authorize system operation and accept residual risk for financial IT systems
+T0003,OV-MGT-001,"Develop and maintain cybersecurity policies aligned with FFIEC, NYDFS, PCI-DSS requirements"
+T0004,OV-MGT-001,"Manage cybersecurity incidents and coordinate response with regulators (OCC, SEC, NYDFS)"
+T0005,OV-MGT-001,Ensure compliance with GLBA Safeguards Rule and financial sector cybersecurity regulations
+T0006,PR-CDA-001,"Monitor SIEM systems for anomalous activity in trading systems, payment networks, and banking applications"
+T0007,PR-CDA-001,Analyze network traffic and system logs to identify threats to financial data and customer PII
+T0008,PR-CDA-001,Correlate threat intelligence with alerts from financial services threat sharing organizations (FS-ISAC)
+T0009,PR-CIR-001,Execute incident response procedures for data breaches affecting customer financial data
+T0010,PR-CIR-001,"Coordinate breach notification with legal, compliance, and regulators per state/federal requirements"
+T0011,PR-CIR-001,"Perform containment, eradication, and recovery for compromised financial systems"
+T0012,PR-VAM-001,"Conduct vulnerability scans and penetration tests on internet banking, mobile apps, and trading platforms"
+T0013,PR-VAM-001,Assess vulnerabilities in third-party vendor systems and APIs per OCC vendor risk guidance
+T0014,SP-ARC-001,Design zero-trust architectures for financial services cloud and hybrid environments
+T0015,SP-ARC-001,Architect encryption and key management solutions for data at rest and in transit
+T0016,SP-ARC-001,Design API security frameworks for open banking and third-party data sharing
+T0017,SP-DEV-001,Assess OWASP Top 10 vulnerabilities in financial services web applications
+T0018,SP-SYS-001,Implement secure authentication and authorization for customer-facing financial applications
+T0019,IN-FOR-001,Investigate unauthorized access to customer accounts and financial fraud schemes
+T0020,IN-FOR-002,Collect and preserve digital evidence from compromised banking systems for regulatory investigation
+T0021,AN-TGT-001,Track advanced persistent threats (APTs) targeting the financial services sector
+T0022,AN-TGT-001,Develop threat profiles for nation-state and cybercriminal groups targeting banks
+T0023,SP-RSK-002,Conduct security control assessments supporting SOC 1/SOC 2 audits for financial institutions
+T0024,OV-LGA-001,Advise on cybersecurity breach notification requirements across US states and Canadian provinces
+T0025,OV-TEA-001,Develop phishing simulation programs and security awareness training for financial services staff

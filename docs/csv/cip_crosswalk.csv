@@ -1,0 +1,1584 @@
+cip_code,cip_title,onet_soc_code,onet_soc_title
+01.0105,Agricultural/Farm Supplies Retailing and Wholesaling,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products"
+01.0106,Agricultural Business Technology/Technician,15-1232.00,Computer User Support Specialists
+01.0106,Agricultural Business Technology/Technician,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers
+01.8201,"Veterinary Administrative Services, General",43-1011.00,First-Line Supervisors of Office and Administrative Support Workers
+01.8202,Veterinary Office Management/Administration,11-1021.00,General and Operations Managers
+01.8202,Veterinary Office Management/Administration,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers
+01.8203,Veterinary Reception/Receptionist,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers
+01.8203,Veterinary Reception/Receptionist,43-4171.00,Receptionists and Information Clerks
+01.8204,Veterinary Administrative/Executive Assistant and Veterinary Secretary,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers
+03.0103,Environmental Studies,13-1041.00,Compliance Officers
+03.0103,Environmental Studies,13-1041.01,Environmental Compliance Inspectors
+03.0103,Environmental Studies,13-1041.03,Equal Opportunity Representatives and Officers
+03.0103,Environmental Studies,13-1041.04,Government Property Inspectors and Investigators
+03.0103,Environmental Studies,13-1041.07,Regulatory Affairs Specialists
+03.0103,Environmental Studies,13-1041.08,Customs Brokers
+03.0104,Environmental Science,13-1041.00,Compliance Officers
+03.0104,Environmental Science,13-1041.01,Environmental Compliance Inspectors
+03.0104,Environmental Science,13-1041.04,Government Property Inspectors and Investigators
+03.0104,Environmental Science,13-1041.06,Coroners
+03.0104,Environmental Science,13-1041.07,Regulatory Affairs Specialists
+03.0204,Environmental/Natural Resource Economics,11-9199.00,"Managers, All Other"
+03.0204,Environmental/Natural Resource Economics,11-9199.01,Regulatory Affairs Managers
+03.0204,Environmental/Natural Resource Economics,11-9199.02,Compliance Managers
+03.0204,Environmental/Natural Resource Economics,11-9199.09,Wind Energy Operations Managers
+03.0204,Environmental/Natural Resource Economics,11-9199.10,Wind Energy Development Managers
+03.0204,Environmental/Natural Resource Economics,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+03.0208,Environmental/Natural Resources Law Enforcement and Protective Services,13-1041.00,Compliance Officers
+03.0208,Environmental/Natural Resources Law Enforcement and Protective Services,13-1041.01,Environmental Compliance Inspectors
+03.0208,Environmental/Natural Resources Law Enforcement and Protective Services,13-1041.04,Government Property Inspectors and Investigators
+03.0208,Environmental/Natural Resources Law Enforcement and Protective Services,13-1041.07,Regulatory Affairs Specialists
+03.0208,Environmental/Natural Resources Law Enforcement and Protective Services,13-1041.08,Customs Brokers
+03.0209,Energy and Environmental Policy,13-1041.00,Compliance Officers
+03.0209,Energy and Environmental Policy,13-1041.01,Environmental Compliance Inspectors
+03.0209,Energy and Environmental Policy,13-1041.04,Government Property Inspectors and Investigators
+03.0209,Energy and Environmental Policy,13-1041.07,Regulatory Affairs Specialists
+03.0209,Energy and Environmental Policy,13-1041.08,Customs Brokers
+09.0100,"Communication, General",27-3031.00,Public Relations Specialists
+09.0101,Speech Communication and Rhetoric,27-3031.00,Public Relations Specialists
+09.0702,Digital Communication and Media/Multimedia,11-9199.00,"Managers, All Other"
+09.0702,Digital Communication and Media/Multimedia,11-9199.01,Regulatory Affairs Managers
+09.0702,Digital Communication and Media/Multimedia,11-9199.02,Compliance Managers
+09.0702,Digital Communication and Media/Multimedia,11-9199.08,Loss Prevention Managers
+09.0702,Digital Communication and Media/Multimedia,11-9199.10,Wind Energy Development Managers
+09.0702,Digital Communication and Media/Multimedia,15-1255.00,Web and Digital Interface Designers
+09.0702,Digital Communication and Media/Multimedia,15-1255.01,Video Game Designers
+09.0900,"Public Relations, Advertising, and Applied Communication",27-3031.00,Public Relations Specialists
+09.0901,"Organizational Communication, General",11-3121.00,Human Resources Managers
+09.0901,"Organizational Communication, General",11-3131.00,Training and Development Managers
+09.0901,"Organizational Communication, General",13-1151.00,Training and Development Specialists
+09.0902,Public Relations/Image Management,27-3031.00,Public Relations Specialists
+09.0904,Political Communication,27-3031.00,Public Relations Specialists
+09.0905,Health Communication,27-3031.00,Public Relations Specialists
+09.0906,Sports Communication,27-3031.00,Public Relations Specialists
+09.0907,International and Intercultural Communication,27-3031.00,Public Relations Specialists
+09.0908,Technical and Scientific Communication,27-3042.00,Technical Writers
+11.0101,"Computer and Information Sciences, General",11-3021.00,Computer and Information Systems Managers
+11.0101,"Computer and Information Sciences, General",15-1211.00,Computer Systems Analysts
+11.0101,"Computer and Information Sciences, General",15-1211.01,Health Informatics Specialists
+11.0101,"Computer and Information Sciences, General",15-1221.00,Computer and Information Research Scientists
+11.0101,"Computer and Information Sciences, General",15-1241.00,Computer Network Architects
+11.0101,"Computer and Information Sciences, General",15-1241.01,Telecommunications Engineering Specialists
+11.0101,"Computer and Information Sciences, General",15-1242.00,Database Administrators
+11.0101,"Computer and Information Sciences, General",15-1243.00,Database Architects
+11.0101,"Computer and Information Sciences, General",15-1243.01,Data Warehousing Specialists
+11.0101,"Computer and Information Sciences, General",15-1244.00,Network and Computer Systems Administrators
+11.0101,"Computer and Information Sciences, General",15-1253.00,Software Quality Assurance Analysts and Testers
+11.0101,"Computer and Information Sciences, General",15-1255.00,Web and Digital Interface Designers
+11.0101,"Computer and Information Sciences, General",15-1255.01,Video Game Designers
+11.0101,"Computer and Information Sciences, General",15-1299.00,"Computer Occupations, All Other"
+11.0101,"Computer and Information Sciences, General",15-1299.01,Web Administrators
+11.0101,"Computer and Information Sciences, General",15-1299.02,Geographic Information Systems Technologists and Technicians
+11.0101,"Computer and Information Sciences, General",15-1299.03,Document Management Specialists
+11.0101,"Computer and Information Sciences, General",15-1299.04,Penetration Testers
+11.0101,"Computer and Information Sciences, General",15-1299.05,Information Security Engineers
+11.0101,"Computer and Information Sciences, General",15-1299.06,Digital Forensics Analysts
+11.0101,"Computer and Information Sciences, General",15-1299.07,Blockchain Engineers
+11.0101,"Computer and Information Sciences, General",15-1299.08,Computer Systems Engineers/Architects
+11.0101,"Computer and Information Sciences, General",15-1299.09,Information Technology Project Managers
+11.0102,Artificial Intelligence,15-1221.00,Computer and Information Research Scientists
+11.0102,Artificial Intelligence,15-1252.00,Software Developers
+11.0102,Artificial Intelligence,15-2051.00,Data Scientists
+11.0102,Artificial Intelligence,15-2051.01,Business Intelligence Analysts
+11.0102,Artificial Intelligence,15-2051.02,Clinical Data Managers
+11.0103,Information Technology,11-3021.00,Computer and Information Systems Managers
+11.0103,Information Technology,15-1211.00,Computer Systems Analysts
+11.0103,Information Technology,15-1211.01,Health Informatics Specialists
+11.0103,Information Technology,15-1212.00,Information Security Analysts
+11.0103,Information Technology,15-1221.00,Computer and Information Research Scientists
+11.0103,Information Technology,15-1241.00,Computer Network Architects
+11.0103,Information Technology,15-1241.01,Telecommunications Engineering Specialists
+11.0103,Information Technology,15-1243.00,Database Architects
+11.0103,Information Technology,15-1243.01,Data Warehousing Specialists
+11.0103,Information Technology,15-1252.00,Software Developers
+11.0103,Information Technology,15-1253.00,Software Quality Assurance Analysts and Testers
+11.0103,Information Technology,15-2051.00,Data Scientists
+11.0103,Information Technology,15-2051.01,Business Intelligence Analysts
+11.0103,Information Technology,15-2051.02,Clinical Data Managers
+11.0104,Informatics,15-1221.00,Computer and Information Research Scientists
+11.0104,Informatics,15-1252.00,Software Developers
+11.0104,Informatics,15-1253.00,Software Quality Assurance Analysts and Testers
+11.0104,Informatics,15-1255.00,Web and Digital Interface Designers
+11.0104,Informatics,15-1255.01,Video Game Designers
+11.0105,Human-Centered Technology Design,15-1255.00,Web and Digital Interface Designers
+11.0105,Human-Centered Technology Design,15-1255.01,Video Game Designers
+11.0199,"Computer and Information Sciences, Other",15-1221.00,Computer and Information Research Scientists
+11.0201,"Computer Programming/Programmer, General",15-1231.00,Computer Network Support Specialists
+11.0201,"Computer Programming/Programmer, General",15-1251.00,Computer Programmers
+11.0201,"Computer Programming/Programmer, General",15-1252.00,Software Developers
+11.0201,"Computer Programming/Programmer, General",15-1253.00,Software Quality Assurance Analysts and Testers
+11.0201,"Computer Programming/Programmer, General",15-1254.00,Web Developers
+11.0201,"Computer Programming/Programmer, General",15-1255.00,Web and Digital Interface Designers
+11.0201,"Computer Programming/Programmer, General",15-1255.01,Video Game Designers
+11.0202,"Computer Programming, Specific Applications",15-1251.00,Computer Programmers
+11.0202,"Computer Programming, Specific Applications",15-1252.00,Software Developers
+11.0202,"Computer Programming, Specific Applications",15-1253.00,Software Quality Assurance Analysts and Testers
+11.0203,"Computer Programming, Vendor/Product Certification",15-1251.00,Computer Programmers
+11.0203,"Computer Programming, Vendor/Product Certification",15-1252.00,Software Developers
+11.0203,"Computer Programming, Vendor/Product Certification",15-1253.00,Software Quality Assurance Analysts and Testers
+11.0204,Computer Game Programming,15-1251.00,Computer Programmers
+11.0204,Computer Game Programming,15-1252.00,Software Developers
+11.0204,Computer Game Programming,15-1253.00,Software Quality Assurance Analysts and Testers
+11.0205,"Computer Programming, Specific Platforms",15-1251.00,Computer Programmers
+11.0205,"Computer Programming, Specific Platforms",15-1252.00,Software Developers
+11.0205,"Computer Programming, Specific Platforms",15-1253.00,Software Quality Assurance Analysts and Testers
+11.0299,"Computer Programming, Other",15-1251.00,Computer Programmers
+11.0301,Data Processing and Data Processing Technology/Technician,15-1299.00,"Computer Occupations, All Other"
+11.0301,Data Processing and Data Processing Technology/Technician,15-1299.01,Web Administrators
+11.0301,Data Processing and Data Processing Technology/Technician,15-1299.02,Geographic Information Systems Technologists and Technicians
+11.0301,Data Processing and Data Processing Technology/Technician,15-1299.03,Document Management Specialists
+11.0301,Data Processing and Data Processing Technology/Technician,15-1299.04,Penetration Testers
+11.0301,Data Processing and Data Processing Technology/Technician,15-1299.05,Information Security Engineers
+11.0301,Data Processing and Data Processing Technology/Technician,15-1299.06,Digital Forensics Analysts
+11.0301,Data Processing and Data Processing Technology/Technician,15-1299.07,Blockchain Engineers
+11.0301,Data Processing and Data Processing Technology/Technician,15-1299.08,Computer Systems Engineers/Architects
+11.0301,Data Processing and Data Processing Technology/Technician,15-1299.09,Information Technology Project Managers
+11.0401,Information Science/Studies,11-3021.00,Computer and Information Systems Managers
+11.0401,Information Science/Studies,15-1221.00,Computer and Information Research Scientists
+11.0401,Information Science/Studies,15-1243.00,Database Architects
+11.0401,Information Science/Studies,15-1243.01,Data Warehousing Specialists
+11.0401,Information Science/Studies,15-1252.00,Software Developers
+11.0401,Information Science/Studies,15-1255.00,Web and Digital Interface Designers
+11.0401,Information Science/Studies,15-1255.01,Video Game Designers
+11.0401,Information Science/Studies,15-1299.00,"Computer Occupations, All Other"
+11.0401,Information Science/Studies,15-1299.01,Web Administrators
+11.0401,Information Science/Studies,15-1299.02,Geographic Information Systems Technologists and Technicians
+11.0401,Information Science/Studies,15-1299.03,Document Management Specialists
+11.0401,Information Science/Studies,15-1299.04,Penetration Testers
+11.0401,Information Science/Studies,15-1299.05,Information Security Engineers
+11.0401,Information Science/Studies,15-1299.06,Digital Forensics Analysts
+11.0401,Information Science/Studies,15-1299.07,Blockchain Engineers
+11.0401,Information Science/Studies,15-1299.08,Computer Systems Engineers/Architects
+11.0401,Information Science/Studies,15-1299.09,Information Technology Project Managers
+11.0501,Computer Systems Analysis/Analyst,15-1211.00,Computer Systems Analysts
+11.0501,Computer Systems Analysis/Analyst,15-1211.01,Health Informatics Specialists
+11.0501,Computer Systems Analysis/Analyst,15-1231.00,Computer Network Support Specialists
+11.0501,Computer Systems Analysis/Analyst,15-1241.00,Computer Network Architects
+11.0501,Computer Systems Analysis/Analyst,15-1241.01,Telecommunications Engineering Specialists
+11.0501,Computer Systems Analysis/Analyst,15-1243.00,Database Architects
+11.0501,Computer Systems Analysis/Analyst,15-1243.01,Data Warehousing Specialists
+11.0501,Computer Systems Analysis/Analyst,15-1253.00,Software Quality Assurance Analysts and Testers
+11.0701,Computer Science,11-3021.00,Computer and Information Systems Managers
+11.0701,Computer Science,15-1212.00,Information Security Analysts
+11.0701,Computer Science,15-1221.00,Computer and Information Research Scientists
+11.0701,Computer Science,15-1231.00,Computer Network Support Specialists
+11.0701,Computer Science,15-1243.00,Database Architects
+11.0701,Computer Science,15-1243.01,Data Warehousing Specialists
+11.0701,Computer Science,15-1251.00,Computer Programmers
+11.0701,Computer Science,15-1252.00,Software Developers
+11.0701,Computer Science,15-1253.00,Software Quality Assurance Analysts and Testers
+11.0701,Computer Science,15-1254.00,Web Developers
+11.0701,Computer Science,15-1255.00,Web and Digital Interface Designers
+11.0701,Computer Science,15-1255.01,Video Game Designers
+11.0701,Computer Science,15-1299.00,"Computer Occupations, All Other"
+11.0701,Computer Science,15-1299.01,Web Administrators
+11.0701,Computer Science,15-1299.02,Geographic Information Systems Technologists and Technicians
+11.0701,Computer Science,15-1299.03,Document Management Specialists
+11.0701,Computer Science,15-1299.04,Penetration Testers
+11.0701,Computer Science,15-1299.05,Information Security Engineers
+11.0701,Computer Science,15-1299.06,Digital Forensics Analysts
+11.0701,Computer Science,15-1299.07,Blockchain Engineers
+11.0701,Computer Science,15-1299.08,Computer Systems Engineers/Architects
+11.0701,Computer Science,15-1299.09,Information Technology Project Managers
+11.0701,Computer Science,15-2051.00,Data Scientists
+11.0701,Computer Science,15-2051.01,Business Intelligence Analysts
+11.0701,Computer Science,15-2051.02,Clinical Data Managers
+11.0801,"Web Page, Digital/Multimedia and Information Resources Design",15-1254.00,Web Developers
+11.0801,"Web Page, Digital/Multimedia and Information Resources Design",15-1255.00,Web and Digital Interface Designers
+11.0801,"Web Page, Digital/Multimedia and Information Resources Design",15-1255.01,Video Game Designers
+11.0802,Data Modeling/Warehousing and Database Administration,11-3021.00,Computer and Information Systems Managers
+11.0802,Data Modeling/Warehousing and Database Administration,15-1242.00,Database Administrators
+11.0802,Data Modeling/Warehousing and Database Administration,15-1243.00,Database Architects
+11.0802,Data Modeling/Warehousing and Database Administration,15-1243.01,Data Warehousing Specialists
+11.0802,Data Modeling/Warehousing and Database Administration,15-2051.00,Data Scientists
+11.0802,Data Modeling/Warehousing and Database Administration,15-2051.01,Business Intelligence Analysts
+11.0802,Data Modeling/Warehousing and Database Administration,15-2051.02,Clinical Data Managers
+11.0803,Computer Graphics,15-1251.00,Computer Programmers
+11.0804,"Modeling, Virtual Environments and Simulation",15-1221.00,Computer and Information Research Scientists
+11.0804,"Modeling, Virtual Environments and Simulation",15-1251.00,Computer Programmers
+11.0804,"Modeling, Virtual Environments and Simulation",15-1252.00,Software Developers
+11.0804,"Modeling, Virtual Environments and Simulation",15-2051.00,Data Scientists
+11.0804,"Modeling, Virtual Environments and Simulation",15-2051.01,Business Intelligence Analysts
+11.0804,"Modeling, Virtual Environments and Simulation",15-2051.02,Clinical Data Managers
+11.0901,Computer Systems Networking and Telecommunications,11-3021.00,Computer and Information Systems Managers
+11.0901,Computer Systems Networking and Telecommunications,15-1211.00,Computer Systems Analysts
+11.0901,Computer Systems Networking and Telecommunications,15-1211.01,Health Informatics Specialists
+11.0901,Computer Systems Networking and Telecommunications,15-1212.00,Information Security Analysts
+11.0901,Computer Systems Networking and Telecommunications,15-1231.00,Computer Network Support Specialists
+11.0901,Computer Systems Networking and Telecommunications,15-1241.00,Computer Network Architects
+11.0901,Computer Systems Networking and Telecommunications,15-1241.01,Telecommunications Engineering Specialists
+11.0902,Cloud Computing,15-1221.00,Computer and Information Research Scientists
+11.0902,Cloud Computing,15-1231.00,Computer Network Support Specialists
+11.0902,Cloud Computing,15-1241.00,Computer Network Architects
+11.0902,Cloud Computing,15-1241.01,Telecommunications Engineering Specialists
+11.0902,Cloud Computing,15-1243.00,Database Architects
+11.0902,Cloud Computing,15-1243.01,Data Warehousing Specialists
+11.0902,Cloud Computing,15-1251.00,Computer Programmers
+11.0902,Cloud Computing,15-1252.00,Software Developers
+11.1001,Network and System Administration/Administrator,11-3021.00,Computer and Information Systems Managers
+11.1001,Network and System Administration/Administrator,15-1212.00,Information Security Analysts
+11.1001,Network and System Administration/Administrator,15-1231.00,Computer Network Support Specialists
+11.1001,Network and System Administration/Administrator,15-1241.00,Computer Network Architects
+11.1001,Network and System Administration/Administrator,15-1241.01,Telecommunications Engineering Specialists
+11.1001,Network and System Administration/Administrator,15-1244.00,Network and Computer Systems Administrators
+11.1002,"System, Networking, and LAN/WAN Management/Manager",11-3021.00,Computer and Information Systems Managers
+11.1002,"System, Networking, and LAN/WAN Management/Manager",15-1212.00,Information Security Analysts
+11.1002,"System, Networking, and LAN/WAN Management/Manager",15-1231.00,Computer Network Support Specialists
+11.1003,Computer and Information Systems Security/Auditing/Information Assurance,11-3021.00,Computer and Information Systems Managers
+11.1003,Computer and Information Systems Security/Auditing/Information Assurance,15-1212.00,Information Security Analysts
+11.1003,Computer and Information Systems Security/Auditing/Information Assurance,15-1231.00,Computer Network Support Specialists
+11.1003,Computer and Information Systems Security/Auditing/Information Assurance,15-1241.00,Computer Network Architects
+11.1003,Computer and Information Systems Security/Auditing/Information Assurance,15-1241.01,Telecommunications Engineering Specialists
+11.1003,Computer and Information Systems Security/Auditing/Information Assurance,15-1242.00,Database Administrators
+11.1003,Computer and Information Systems Security/Auditing/Information Assurance,15-1243.00,Database Architects
+11.1003,Computer and Information Systems Security/Auditing/Information Assurance,15-1243.01,Data Warehousing Specialists
+11.1003,Computer and Information Systems Security/Auditing/Information Assurance,15-1244.00,Network and Computer Systems Administrators
+11.1004,Web/Multimedia Management and Webmaster,15-1254.00,Web Developers
+11.1004,Web/Multimedia Management and Webmaster,15-1255.00,Web and Digital Interface Designers
+11.1004,Web/Multimedia Management and Webmaster,15-1255.01,Video Game Designers
+11.1005,Information Technology Project Management,11-3021.00,Computer and Information Systems Managers
+11.1005,Information Technology Project Management,11-9199.00,"Managers, All Other"
+11.1005,Information Technology Project Management,11-9199.01,Regulatory Affairs Managers
+11.1005,Information Technology Project Management,11-9199.02,Compliance Managers
+11.1005,Information Technology Project Management,11-9199.08,Loss Prevention Managers
+11.1005,Information Technology Project Management,11-9199.10,Wind Energy Development Managers
+11.1005,Information Technology Project Management,13-1082.00,Project Management Specialists
+11.1005,Information Technology Project Management,15-1212.00,Information Security Analysts
+11.1005,Information Technology Project Management,15-1299.00,"Computer Occupations, All Other"
+11.1005,Information Technology Project Management,15-1299.01,Web Administrators
+11.1005,Information Technology Project Management,15-1299.02,Geographic Information Systems Technologists and Technicians
+11.1005,Information Technology Project Management,15-1299.03,Document Management Specialists
+11.1005,Information Technology Project Management,15-1299.04,Penetration Testers
+11.1005,Information Technology Project Management,15-1299.05,Information Security Engineers
+11.1005,Information Technology Project Management,15-1299.06,Digital Forensics Analysts
+11.1005,Information Technology Project Management,15-1299.07,Blockchain Engineers
+11.1005,Information Technology Project Management,15-1299.08,Computer Systems Engineers/Architects
+11.1005,Information Technology Project Management,15-1299.09,Information Technology Project Managers
+11.1006,Computer Support Specialist,15-1231.00,Computer Network Support Specialists
+11.1006,Computer Support Specialist,15-1232.00,Computer User Support Specialists
+12.0601,"Casino Operations and Services, General",43-3041.00,Gambling Cage Workers
+13.0403,Adult and Continuing Education Administration,11-3131.00,Training and Development Managers
+13.0501,Educational/Instructional Technology,13-1151.00,Training and Development Specialists
+13.0601,Educational Evaluation and Research,13-1111.00,Management Analysts
+13.0603,Educational Statistics and Research Methods,13-1111.00,Management Analysts
+13.0603,Educational Statistics and Research Methods,15-2041.00,Statisticians
+13.0603,Educational Statistics and Research Methods,15-2041.01,Biostatisticians
+13.0604,"Educational Assessment, Testing, and Measurement",13-1111.00,Management Analysts
+13.0604,"Educational Assessment, Testing, and Measurement",15-2041.00,Statisticians
+13.0604,"Educational Assessment, Testing, and Measurement",15-2041.01,Biostatisticians
+13.0607,Learning Sciences,11-3131.00,Training and Development Managers
+13.0608,Institutional Research,13-1111.00,Management Analysts
+13.0608,Institutional Research,15-2041.00,Statisticians
+13.0608,Institutional Research,15-2041.01,Biostatisticians
+13.0699,"Educational Assessment, Evaluation, and Research, Other",13-1111.00,Management Analysts
+13.0699,"Educational Assessment, Evaluation, and Research, Other",15-2041.00,Statisticians
+13.0699,"Educational Assessment, Evaluation, and Research, Other",15-2041.01,Biostatisticians
+13.1201,Adult and Continuing Education and Teaching,13-1151.00,Training and Development Specialists
+14.0901,"Computer Engineering, General",15-1241.00,Computer Network Architects
+14.0901,"Computer Engineering, General",15-1241.01,Telecommunications Engineering Specialists
+14.0901,"Computer Engineering, General",15-1243.00,Database Architects
+14.0901,"Computer Engineering, General",15-1243.01,Data Warehousing Specialists
+14.0901,"Computer Engineering, General",15-1252.00,Software Developers
+14.0901,"Computer Engineering, General",15-1253.00,Software Quality Assurance Analysts and Testers
+14.0903,Computer Software Engineering,15-1243.00,Database Architects
+14.0903,Computer Software Engineering,15-1243.01,Data Warehousing Specialists
+14.0903,Computer Software Engineering,15-1252.00,Software Developers
+14.0903,Computer Software Engineering,15-1253.00,Software Quality Assurance Analysts and Testers
+14.0999,"Computer Engineering, Other",15-1241.00,Computer Network Architects
+14.0999,"Computer Engineering, Other",15-1241.01,Telecommunications Engineering Specialists
+14.1801,Materials Engineering,13-1051.00,Cost Estimators
+14.1901,Mechanical Engineering,13-1051.00,Cost Estimators
+14.2701,Systems Engineering,15-1243.00,Database Architects
+14.2701,Systems Engineering,15-1243.01,Data Warehousing Specialists
+14.3301,Construction Engineering,13-1051.00,Cost Estimators
+14.3601,Manufacturing Engineering,13-1051.00,Cost Estimators
+14.3701,Operations Research,15-2031.00,Operations Research Analysts
+15.1001,Construction Engineering Technology/Technician,13-1051.00,Cost Estimators
+15.1201,Computer Engineering Technology/Technician,15-1253.00,Software Quality Assurance Analysts and Testers
+15.1202,Computer/Computer Systems Technology/Technician,15-1253.00,Software Quality Assurance Analysts and Testers
+15.1204,Computer Software Technology/Technician,15-1251.00,Computer Programmers
+15.1204,Computer Software Technology/Technician,15-1252.00,Software Developers
+15.1204,Computer Software Technology/Technician,15-1253.00,Software Quality Assurance Analysts and Testers
+15.1501,Engineering/Industrial Management,11-3013.00,Facilities Managers
+15.1501,Engineering/Industrial Management,11-3013.01,Security Managers
+19.0202,Family and Consumer Sciences/Human Sciences Communication,27-3031.00,Public Relations Specialists
+19.0202,Family and Consumer Sciences/Human Sciences Communication,27-3042.00,Technical Writers
+19.0203,Consumer Merchandising/Retailing Management,11-2021.00,Marketing Managers
+19.0203,Consumer Merchandising/Retailing Management,11-2022.00,Sales Managers
+19.0203,Consumer Merchandising/Retailing Management,13-1161.00,Market Research Analysts and Marketing Specialists
+19.0203,Consumer Merchandising/Retailing Management,13-1161.01,Search Marketing Strategists
+19.0401,"Family Resource Management Studies, General",13-2052.00,Personal Financial Advisors
+19.0604,Facilities Planning and Management,11-3013.00,Facilities Managers
+19.0604,Facilities Planning and Management,11-3013.01,Security Managers
+19.0905,Apparel and Textile Marketing Management,11-2021.00,Marketing Managers
+19.0905,Apparel and Textile Marketing Management,13-1161.00,Market Research Analysts and Marketing Specialists
+19.0905,Apparel and Textile Marketing Management,13-1161.01,Search Marketing Strategists
+22.0000,Legal Studies,23-2011.00,Paralegals and Legal Assistants
+22.0101,Law,23-1011.00,Lawyers
+22.0101,Law,23-1012.00,Judicial Law Clerks
+22.0101,Law,23-1022.00,"Arbitrators, Mediators, and Conciliators"
+22.0201,"Advanced Legal Research/Studies, General",23-1011.00,Lawyers
+22.0202,Programs for Foreign Lawyers,23-1011.00,Lawyers
+22.0203,American/U.S. Law/Legal Studies/Jurisprudence,23-1011.00,Lawyers
+22.0204,Canadian Law/Legal Studies/Jurisprudence,23-1011.00,Lawyers
+22.0205,"Banking, Corporate, Finance, and Securities Law",23-1011.00,Lawyers
+22.0206,Comparative Law,23-1011.00,Lawyers
+22.0207,"Energy, Environment, and Natural Resources Law",23-1011.00,Lawyers
+22.0208,Health Law,23-1011.00,Lawyers
+22.0209,International Law and Legal Studies,23-1011.00,Lawyers
+22.0210,"International Business, Trade, and Tax Law",23-1011.00,Lawyers
+22.0211,Tax Law/Taxation,23-1011.00,Lawyers
+22.0212,Intellectual Property Law,23-1011.00,Lawyers
+22.0213,Patent Law,23-1011.00,Lawyers
+22.0214,Agriculture Law,23-1011.00,Lawyers
+22.0215,Arts and Entertainment Law,23-1011.00,Lawyers
+22.0216,Compliance Law,23-1011.00,Lawyers
+22.0217,Criminal Law and Procedure,23-1011.00,Lawyers
+22.0218,Entrepreneurship Law,23-1011.00,Lawyers
+22.0219,Family/Child/Elder Law,23-1011.00,Lawyers
+22.0220,Human Resources Law,23-1011.00,Lawyers
+22.0221,Insurance Law,23-1011.00,Lawyers
+22.0222,Real Estate and Land Development Law,23-1011.00,Lawyers
+22.0223,Transportation Law,23-1011.00,Lawyers
+22.0224,Tribal/Indigenous Law,23-1011.00,Lawyers
+22.0299,"Legal Research and Advanced Professional Studies, Other",23-1011.00,Lawyers
+22.0302,Legal Assistant/Paralegal,23-2011.00,Paralegals and Legal Assistants
+23.1301,"Writing, General",27-3042.00,Technical Writers
+23.1303,"Professional, Technical, Business, and Scientific Writing",27-3042.00,Technical Writers
+25.0101,Library and Information Science,11-9199.00,"Managers, All Other"
+25.0101,Library and Information Science,11-9199.01,Regulatory Affairs Managers
+25.0101,Library and Information Science,11-9199.02,Compliance Managers
+25.0103,Archives/Archival Administration,11-9199.00,"Managers, All Other"
+25.0103,Archives/Archival Administration,11-9199.01,Regulatory Affairs Managers
+25.0103,Archives/Archival Administration,11-9199.02,Compliance Managers
+25.0103,Archives/Archival Administration,11-9199.08,Loss Prevention Managers
+26.1101,Biometry/Biometrics,15-2041.00,Statisticians
+26.1101,Biometry/Biometrics,15-2041.01,Biostatisticians
+26.1102,Biostatistics,15-2041.00,Statisticians
+26.1102,Biostatistics,15-2041.01,Biostatisticians
+26.1103,Bioinformatics,15-1221.00,Computer and Information Research Scientists
+26.1103,Bioinformatics,15-1299.00,"Computer Occupations, All Other"
+26.1103,Bioinformatics,15-1299.01,Web Administrators
+26.1103,Bioinformatics,15-1299.02,Geographic Information Systems Technologists and Technicians
+26.1103,Bioinformatics,15-1299.03,Document Management Specialists
+26.1103,Bioinformatics,15-1299.04,Penetration Testers
+26.1103,Bioinformatics,15-1299.05,Information Security Engineers
+26.1103,Bioinformatics,15-1299.06,Digital Forensics Analysts
+26.1103,Bioinformatics,15-1299.07,Blockchain Engineers
+26.1103,Bioinformatics,15-1299.08,Computer Systems Engineers/Architects
+26.1103,Bioinformatics,15-1299.09,Information Technology Project Managers
+26.1103,Bioinformatics,15-2051.00,Data Scientists
+26.1103,Bioinformatics,15-2051.01,Business Intelligence Analysts
+26.1103,Bioinformatics,15-2051.02,Clinical Data Managers
+26.1104,Computational Biology,15-1299.00,"Computer Occupations, All Other"
+26.1104,Computational Biology,15-1299.01,Web Administrators
+26.1104,Computational Biology,15-1299.02,Geographic Information Systems Technologists and Technicians
+26.1104,Computational Biology,15-1299.03,Document Management Specialists
+26.1104,Computational Biology,15-1299.04,Penetration Testers
+26.1104,Computational Biology,15-1299.05,Information Security Engineers
+26.1104,Computational Biology,15-1299.06,Digital Forensics Analysts
+26.1104,Computational Biology,15-1299.07,Blockchain Engineers
+26.1104,Computational Biology,15-1299.08,Computer Systems Engineers/Architects
+26.1104,Computational Biology,15-1299.09,Information Technology Project Managers
+26.1104,Computational Biology,15-2051.00,Data Scientists
+26.1104,Computational Biology,15-2051.01,Business Intelligence Analysts
+26.1104,Computational Biology,15-2051.02,Clinical Data Managers
+26.1104,Computational Biology,15-2099.00,"Mathematical Science Occupations, All Other"
+26.1104,Computational Biology,15-2099.01,Bioinformatics Technicians
+26.1199,"Biomathematics, Bioinformatics, and Computational Biology, Other",15-2051.00,Data Scientists
+26.1199,"Biomathematics, Bioinformatics, and Computational Biology, Other",15-2051.01,Business Intelligence Analysts
+26.1199,"Biomathematics, Bioinformatics, and Computational Biology, Other",15-2051.02,Clinical Data Managers
+26.1199,"Biomathematics, Bioinformatics, and Computational Biology, Other",15-2099.00,"Mathematical Science Occupations, All Other"
+26.1199,"Biomathematics, Bioinformatics, and Computational Biology, Other",15-2099.01,Bioinformatics Technicians
+26.1311,Epidemiology and Biostatistics,15-2041.00,Statisticians
+26.1311,Epidemiology and Biostatistics,15-2041.01,Biostatisticians
+27.0101,"Mathematics, General",15-2041.00,Statisticians
+27.0101,"Mathematics, General",15-2041.01,Biostatisticians
+27.0101,"Mathematics, General",15-2051.00,Data Scientists
+27.0101,"Mathematics, General",15-2051.01,Business Intelligence Analysts
+27.0101,"Mathematics, General",15-2051.02,Clinical Data Managers
+27.0101,"Mathematics, General",15-2099.00,"Mathematical Science Occupations, All Other"
+27.0101,"Mathematics, General",15-2099.01,Bioinformatics Technicians
+27.0301,"Applied Mathematics, General",15-2011.00,Actuaries
+27.0301,"Applied Mathematics, General",15-2041.00,Statisticians
+27.0301,"Applied Mathematics, General",15-2041.01,Biostatisticians
+27.0301,"Applied Mathematics, General",15-2051.00,Data Scientists
+27.0301,"Applied Mathematics, General",15-2051.01,Business Intelligence Analysts
+27.0301,"Applied Mathematics, General",15-2051.02,Clinical Data Managers
+27.0301,"Applied Mathematics, General",15-2099.00,"Mathematical Science Occupations, All Other"
+27.0301,"Applied Mathematics, General",15-2099.01,Bioinformatics Technicians
+27.0303,Computational Mathematics,15-2051.00,Data Scientists
+27.0303,Computational Mathematics,15-2051.01,Business Intelligence Analysts
+27.0303,Computational Mathematics,15-2051.02,Clinical Data Managers
+27.0303,Computational Mathematics,15-2099.00,"Mathematical Science Occupations, All Other"
+27.0303,Computational Mathematics,15-2099.01,Bioinformatics Technicians
+27.0304,Computational and Applied Mathematics,15-2011.00,Actuaries
+27.0304,Computational and Applied Mathematics,15-2041.00,Statisticians
+27.0304,Computational and Applied Mathematics,15-2041.01,Biostatisticians
+27.0304,Computational and Applied Mathematics,15-2051.00,Data Scientists
+27.0304,Computational and Applied Mathematics,15-2051.01,Business Intelligence Analysts
+27.0304,Computational and Applied Mathematics,15-2051.02,Clinical Data Managers
+27.0304,Computational and Applied Mathematics,15-2099.00,"Mathematical Science Occupations, All Other"
+27.0304,Computational and Applied Mathematics,15-2099.01,Bioinformatics Technicians
+27.0305,Financial Mathematics,13-2051.00,Financial and Investment Analysts
+27.0305,Financial Mathematics,13-2054.00,Financial Risk Specialists
+27.0305,Financial Mathematics,13-2099.00,"Financial Specialists, All Other"
+27.0305,Financial Mathematics,13-2099.01,Financial Quantitative Analysts
+27.0305,Financial Mathematics,13-2099.04,"Fraud Examiners, Investigators and Analysts"
+27.0305,Financial Mathematics,15-2051.00,Data Scientists
+27.0305,Financial Mathematics,15-2051.01,Business Intelligence Analysts
+27.0305,Financial Mathematics,15-2051.02,Clinical Data Managers
+27.0305,Financial Mathematics,15-2099.00,"Mathematical Science Occupations, All Other"
+27.0305,Financial Mathematics,15-2099.01,Bioinformatics Technicians
+27.0306,Mathematical Biology,15-2051.00,Data Scientists
+27.0306,Mathematical Biology,15-2051.01,Business Intelligence Analysts
+27.0306,Mathematical Biology,15-2051.02,Clinical Data Managers
+27.0306,Mathematical Biology,15-2099.00,"Mathematical Science Occupations, All Other"
+27.0306,Mathematical Biology,15-2099.01,Bioinformatics Technicians
+27.0399,"Applied Mathematics, Other",15-2051.00,Data Scientists
+27.0399,"Applied Mathematics, Other",15-2051.01,Business Intelligence Analysts
+27.0399,"Applied Mathematics, Other",15-2051.02,Clinical Data Managers
+27.0399,"Applied Mathematics, Other",15-2099.00,"Mathematical Science Occupations, All Other"
+27.0399,"Applied Mathematics, Other",15-2099.01,Bioinformatics Technicians
+27.0501,"Statistics, General",15-2011.00,Actuaries
+27.0501,"Statistics, General",15-2041.00,Statisticians
+27.0501,"Statistics, General",15-2041.01,Biostatisticians
+27.0501,"Statistics, General",15-2051.00,Data Scientists
+27.0501,"Statistics, General",15-2051.01,Business Intelligence Analysts
+27.0501,"Statistics, General",15-2051.02,Clinical Data Managers
+27.0502,Mathematical Statistics and Probability,15-2011.00,Actuaries
+27.0502,Mathematical Statistics and Probability,15-2041.00,Statisticians
+27.0502,Mathematical Statistics and Probability,15-2041.01,Biostatisticians
+27.0502,Mathematical Statistics and Probability,15-2051.00,Data Scientists
+27.0502,Mathematical Statistics and Probability,15-2051.01,Business Intelligence Analysts
+27.0502,Mathematical Statistics and Probability,15-2051.02,Clinical Data Managers
+27.0503,Mathematics and Statistics,15-2011.00,Actuaries
+27.0503,Mathematics and Statistics,15-2041.00,Statisticians
+27.0503,Mathematics and Statistics,15-2041.01,Biostatisticians
+27.0503,Mathematics and Statistics,15-2051.00,Data Scientists
+27.0503,Mathematics and Statistics,15-2051.01,Business Intelligence Analysts
+27.0503,Mathematics and Statistics,15-2051.02,Clinical Data Managers
+27.0599,"Statistics, Other",15-2011.00,Actuaries
+27.0599,"Statistics, Other",15-2041.00,Statisticians
+27.0599,"Statistics, Other",15-2041.01,Biostatisticians
+27.0601,"Applied Statistics, General",13-1111.00,Management Analysts
+27.0601,"Applied Statistics, General",15-2011.00,Actuaries
+27.0601,"Applied Statistics, General",15-2041.00,Statisticians
+27.0601,"Applied Statistics, General",15-2041.01,Biostatisticians
+27.0601,"Applied Statistics, General",15-2051.00,Data Scientists
+27.0601,"Applied Statistics, General",15-2051.01,Business Intelligence Analysts
+27.0601,"Applied Statistics, General",15-2051.02,Clinical Data Managers
+27.9999,"Mathematics and Statistics, Other",15-2051.00,Data Scientists
+27.9999,"Mathematics and Statistics, Other",15-2051.01,Business Intelligence Analysts
+27.9999,"Mathematics and Statistics, Other",15-2051.02,Clinical Data Managers
+27.9999,"Mathematics and Statistics, Other",15-2099.00,"Mathematical Science Occupations, All Other"
+27.9999,"Mathematics and Statistics, Other",15-2099.01,Bioinformatics Technicians
+30.0501,Peace Studies and Conflict Resolution,23-1022.00,"Arbitrators, Mediators, and Conciliators"
+30.0601,Systems Science and Theory,11-9199.00,"Managers, All Other"
+30.0601,Systems Science and Theory,11-9199.01,Regulatory Affairs Managers
+30.0601,Systems Science and Theory,11-9199.02,Compliance Managers
+30.0601,Systems Science and Theory,11-9199.08,Loss Prevention Managers
+30.0601,Systems Science and Theory,11-9199.09,Wind Energy Operations Managers
+30.0601,Systems Science and Theory,11-9199.10,Wind Energy Development Managers
+30.0601,Systems Science and Theory,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+30.0801,Mathematics and Computer Science,11-3021.00,Computer and Information Systems Managers
+30.0801,Mathematics and Computer Science,15-1252.00,Software Developers
+30.0801,Mathematics and Computer Science,15-1299.00,"Computer Occupations, All Other"
+30.0801,Mathematics and Computer Science,15-1299.01,Web Administrators
+30.0801,Mathematics and Computer Science,15-1299.02,Geographic Information Systems Technologists and Technicians
+30.0801,Mathematics and Computer Science,15-1299.03,Document Management Specialists
+30.0801,Mathematics and Computer Science,15-1299.04,Penetration Testers
+30.0801,Mathematics and Computer Science,15-1299.05,Information Security Engineers
+30.0801,Mathematics and Computer Science,15-1299.06,Digital Forensics Analysts
+30.0801,Mathematics and Computer Science,15-1299.07,Blockchain Engineers
+30.0801,Mathematics and Computer Science,15-1299.08,Computer Systems Engineers/Architects
+30.0801,Mathematics and Computer Science,15-1299.09,Information Technology Project Managers
+30.0801,Mathematics and Computer Science,15-2051.00,Data Scientists
+30.0801,Mathematics and Computer Science,15-2051.01,Business Intelligence Analysts
+30.0801,Mathematics and Computer Science,15-2051.02,Clinical Data Managers
+30.0801,Mathematics and Computer Science,15-2099.00,"Mathematical Science Occupations, All Other"
+30.0801,Mathematics and Computer Science,15-2099.01,Bioinformatics Technicians
+30.1201,"Historic Preservation and Conservation, General",11-3013.00,Facilities Managers
+30.1201,"Historic Preservation and Conservation, General",11-3013.01,Security Managers
+30.1202,Cultural Resource Management and Policy Analysis,11-9199.00,"Managers, All Other"
+30.1202,Cultural Resource Management and Policy Analysis,11-9199.01,Regulatory Affairs Managers
+30.1202,Cultural Resource Management and Policy Analysis,11-9199.02,Compliance Managers
+30.1202,Cultural Resource Management and Policy Analysis,11-9199.08,Loss Prevention Managers
+30.1202,Cultural Resource Management and Policy Analysis,11-9199.09,Wind Energy Operations Managers
+30.1202,Cultural Resource Management and Policy Analysis,11-9199.10,Wind Energy Development Managers
+30.1202,Cultural Resource Management and Policy Analysis,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+30.1299,"Historic Preservation and Conservation, Other",11-3013.00,Facilities Managers
+30.1299,"Historic Preservation and Conservation, Other",11-3013.01,Security Managers
+30.1601,Accounting and Computer Science,11-3021.00,Computer and Information Systems Managers
+30.1601,Accounting and Computer Science,11-3031.00,Financial Managers
+30.1601,Accounting and Computer Science,11-3031.01,Treasurers and Controllers
+30.1601,Accounting and Computer Science,11-3031.03,Investment Fund Managers
+30.1601,Accounting and Computer Science,13-2011.00,Accountants and Auditors
+30.1601,Accounting and Computer Science,15-1252.00,Software Developers
+30.1601,Accounting and Computer Science,15-1299.00,"Computer Occupations, All Other"
+30.1601,Accounting and Computer Science,15-1299.01,Web Administrators
+30.1601,Accounting and Computer Science,15-1299.02,Geographic Information Systems Technologists and Technicians
+30.1601,Accounting and Computer Science,15-1299.03,Document Management Specialists
+30.1601,Accounting and Computer Science,15-1299.04,Penetration Testers
+30.1601,Accounting and Computer Science,15-1299.05,Information Security Engineers
+30.1601,Accounting and Computer Science,15-1299.06,Digital Forensics Analysts
+30.1601,Accounting and Computer Science,15-1299.07,Blockchain Engineers
+30.1601,Accounting and Computer Science,15-1299.08,Computer Systems Engineers/Architects
+30.1601,Accounting and Computer Science,15-1299.09,Information Technology Project Managers
+30.2801,Dispute Resolution,13-1075.00,Labor Relations Specialists
+30.2801,Dispute Resolution,23-1022.00,"Arbitrators, Mediators, and Conciliators"
+30.3001,Computational Science,15-1251.00,Computer Programmers
+30.3001,Computational Science,15-1299.00,"Computer Occupations, All Other"
+30.3001,Computational Science,15-1299.01,Web Administrators
+30.3001,Computational Science,15-1299.02,Geographic Information Systems Technologists and Technicians
+30.3001,Computational Science,15-1299.03,Document Management Specialists
+30.3001,Computational Science,15-1299.04,Penetration Testers
+30.3001,Computational Science,15-1299.05,Information Security Engineers
+30.3001,Computational Science,15-1299.06,Digital Forensics Analysts
+30.3001,Computational Science,15-1299.07,Blockchain Engineers
+30.3001,Computational Science,15-1299.08,Computer Systems Engineers/Architects
+30.3001,Computational Science,15-1299.09,Information Technology Project Managers
+30.3001,Computational Science,15-2051.00,Data Scientists
+30.3001,Computational Science,15-2051.01,Business Intelligence Analysts
+30.3001,Computational Science,15-2051.02,Clinical Data Managers
+30.3001,Computational Science,15-2099.00,"Mathematical Science Occupations, All Other"
+30.3001,Computational Science,15-2099.01,Bioinformatics Technicians
+30.3101,Human Computer Interaction,11-3021.00,Computer and Information Systems Managers
+30.3101,Human Computer Interaction,15-1221.00,Computer and Information Research Scientists
+30.3101,Human Computer Interaction,15-1255.00,Web and Digital Interface Designers
+30.3101,Human Computer Interaction,15-1255.01,Video Game Designers
+30.3101,Human Computer Interaction,15-1299.00,"Computer Occupations, All Other"
+30.3101,Human Computer Interaction,15-1299.01,Web Administrators
+30.3101,Human Computer Interaction,15-1299.02,Geographic Information Systems Technologists and Technicians
+30.3101,Human Computer Interaction,15-1299.03,Document Management Specialists
+30.3101,Human Computer Interaction,15-1299.04,Penetration Testers
+30.3101,Human Computer Interaction,15-1299.05,Information Security Engineers
+30.3101,Human Computer Interaction,15-1299.06,Digital Forensics Analysts
+30.3101,Human Computer Interaction,15-1299.07,Blockchain Engineers
+30.3101,Human Computer Interaction,15-1299.08,Computer Systems Engineers/Architects
+30.3101,Human Computer Interaction,15-1299.09,Information Technology Project Managers
+30.3901,Economics and Computer Science,11-3021.00,Computer and Information Systems Managers
+30.3901,Economics and Computer Science,11-9199.00,"Managers, All Other"
+30.3901,Economics and Computer Science,11-9199.02,Compliance Managers
+30.3901,Economics and Computer Science,11-9199.08,Loss Prevention Managers
+30.3901,Economics and Computer Science,11-9199.09,Wind Energy Operations Managers
+30.3901,Economics and Computer Science,11-9199.10,Wind Energy Development Managers
+30.3901,Economics and Computer Science,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+30.3901,Economics and Computer Science,15-1252.00,Software Developers
+30.3901,Economics and Computer Science,15-2051.00,Data Scientists
+30.3901,Economics and Computer Science,15-2051.01,Business Intelligence Analysts
+30.3901,Economics and Computer Science,15-2051.02,Clinical Data Managers
+30.4001,Economics and Foreign Language/Literature,11-9199.00,"Managers, All Other"
+30.4001,Economics and Foreign Language/Literature,11-9199.01,Regulatory Affairs Managers
+30.4001,Economics and Foreign Language/Literature,11-9199.02,Compliance Managers
+30.4001,Economics and Foreign Language/Literature,11-9199.10,Wind Energy Development Managers
+30.4101,Environmental Geosciences,13-1041.00,Compliance Officers
+30.4101,Environmental Geosciences,13-1041.01,Environmental Compliance Inspectors
+30.4101,Environmental Geosciences,13-1041.04,Government Property Inspectors and Investigators
+30.4101,Environmental Geosciences,13-1041.06,Coroners
+30.4101,Environmental Geosciences,13-1041.07,Regulatory Affairs Specialists
+30.4201,Geoarcheaology,11-9199.00,"Managers, All Other"
+30.4201,Geoarcheaology,11-9199.09,Wind Energy Operations Managers
+30.4201,Geoarcheaology,11-9199.10,Wind Energy Development Managers
+30.4201,Geoarcheaology,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+30.4501,History and Language/Literature,11-9199.00,"Managers, All Other"
+30.4501,History and Language/Literature,11-9199.01,Regulatory Affairs Managers
+30.4601,History and Political Science,11-9199.00,"Managers, All Other"
+30.4601,History and Political Science,11-9199.01,Regulatory Affairs Managers
+30.4601,History and Political Science,11-9199.02,Compliance Managers
+30.4601,History and Political Science,11-9199.08,Loss Prevention Managers
+30.4601,History and Political Science,11-9199.10,Wind Energy Development Managers
+30.4701,Linguistics and Anthropology,11-9199.00,"Managers, All Other"
+30.4701,Linguistics and Anthropology,11-9199.01,Regulatory Affairs Managers
+30.4801,Linguistics and Computer Science,15-1252.00,Software Developers
+30.4801,Linguistics and Computer Science,15-2051.00,Data Scientists
+30.4801,Linguistics and Computer Science,15-2051.01,Business Intelligence Analysts
+30.4801,Linguistics and Computer Science,15-2051.02,Clinical Data Managers
+30.4901,Mathematical Economics,15-2041.00,Statisticians
+30.4901,Mathematical Economics,15-2041.01,Biostatisticians
+30.4901,Mathematical Economics,15-2099.00,"Mathematical Science Occupations, All Other"
+30.4901,Mathematical Economics,15-2099.01,Bioinformatics Technicians
+30.5001,Mathematics and Atmospheric/Oceanic Science,15-2099.00,"Mathematical Science Occupations, All Other"
+30.5001,Mathematics and Atmospheric/Oceanic Science,15-2099.01,Bioinformatics Technicians
+30.5101,"Philosophy, Politics, and Economics",11-9199.00,"Managers, All Other"
+30.5101,"Philosophy, Politics, and Economics",11-9199.01,Regulatory Affairs Managers
+30.5101,"Philosophy, Politics, and Economics",11-9199.02,Compliance Managers
+30.5101,"Philosophy, Politics, and Economics",11-9199.08,Loss Prevention Managers
+30.5101,"Philosophy, Politics, and Economics",11-9199.09,Wind Energy Operations Managers
+30.5101,"Philosophy, Politics, and Economics",11-9199.10,Wind Energy Development Managers
+30.5201,"Digital Humanities and Textual Studies, General",11-9199.00,"Managers, All Other"
+30.5201,"Digital Humanities and Textual Studies, General",11-9199.01,Regulatory Affairs Managers
+30.5202,Digital Humanities,11-9199.00,"Managers, All Other"
+30.5202,Digital Humanities,11-9199.01,Regulatory Affairs Managers
+30.5203,Textual Studies,11-9199.00,"Managers, All Other"
+30.5203,Textual Studies,11-9199.01,Regulatory Affairs Managers
+30.7001,"Data Science, General",11-3021.00,Computer and Information Systems Managers
+30.7001,"Data Science, General",15-1221.00,Computer and Information Research Scientists
+30.7001,"Data Science, General",15-1243.00,Database Architects
+30.7001,"Data Science, General",15-1243.01,Data Warehousing Specialists
+30.7001,"Data Science, General",15-1252.00,Software Developers
+30.7001,"Data Science, General",15-2041.00,Statisticians
+30.7001,"Data Science, General",15-2041.01,Biostatisticians
+30.7001,"Data Science, General",15-2051.00,Data Scientists
+30.7001,"Data Science, General",15-2051.01,Business Intelligence Analysts
+30.7001,"Data Science, General",15-2051.02,Clinical Data Managers
+30.7099,"Data Science, Other",15-1221.00,Computer and Information Research Scientists
+30.7099,"Data Science, Other",15-1243.00,Database Architects
+30.7099,"Data Science, Other",15-1243.01,Data Warehousing Specialists
+30.7099,"Data Science, Other",15-2041.00,Statisticians
+30.7099,"Data Science, Other",15-2041.01,Biostatisticians
+30.7099,"Data Science, Other",15-2051.00,Data Scientists
+30.7099,"Data Science, Other",15-2051.01,Business Intelligence Analysts
+30.7099,"Data Science, Other",15-2051.02,Clinical Data Managers
+30.7101,"Data Analytics, General",13-1111.00,Management Analysts
+30.7101,"Data Analytics, General",15-1251.00,Computer Programmers
+30.7101,"Data Analytics, General",15-2041.00,Statisticians
+30.7101,"Data Analytics, General",15-2041.01,Biostatisticians
+30.7101,"Data Analytics, General",15-2051.00,Data Scientists
+30.7101,"Data Analytics, General",15-2051.01,Business Intelligence Analysts
+30.7101,"Data Analytics, General",15-2051.02,Clinical Data Managers
+30.7102,Business Analytics,13-1111.00,Management Analysts
+30.7102,Business Analytics,13-1161.00,Market Research Analysts and Marketing Specialists
+30.7102,Business Analytics,13-1161.01,Search Marketing Strategists
+30.7102,Business Analytics,15-2041.00,Statisticians
+30.7102,Business Analytics,15-2041.01,Biostatisticians
+30.7102,Business Analytics,15-2051.00,Data Scientists
+30.7102,Business Analytics,15-2051.01,Business Intelligence Analysts
+30.7102,Business Analytics,15-2051.02,Clinical Data Managers
+30.7103,Data Visualization,13-1111.00,Management Analysts
+30.7103,Data Visualization,15-1251.00,Computer Programmers
+30.7103,Data Visualization,15-2051.00,Data Scientists
+30.7103,Data Visualization,15-2051.01,Business Intelligence Analysts
+30.7103,Data Visualization,15-2051.02,Clinical Data Managers
+30.7104,Financial Analytics,11-3031.00,Financial Managers
+30.7104,Financial Analytics,11-3031.01,Treasurers and Controllers
+30.7104,Financial Analytics,11-3031.03,Investment Fund Managers
+30.7104,Financial Analytics,13-1111.00,Management Analysts
+30.7104,Financial Analytics,13-2051.00,Financial and Investment Analysts
+30.7104,Financial Analytics,15-2051.00,Data Scientists
+30.7104,Financial Analytics,15-2051.01,Business Intelligence Analysts
+30.7104,Financial Analytics,15-2051.02,Clinical Data Managers
+30.7199,"Data Analytics, Other",13-1111.00,Management Analysts
+30.7199,"Data Analytics, Other",15-1251.00,Computer Programmers
+30.7199,"Data Analytics, Other",15-2041.00,Statisticians
+30.7199,"Data Analytics, Other",15-2041.01,Biostatisticians
+30.7199,"Data Analytics, Other",15-2051.00,Data Scientists
+30.7199,"Data Analytics, Other",15-2051.01,Business Intelligence Analysts
+30.7199,"Data Analytics, Other",15-2051.02,Clinical Data Managers
+31.0301,"Parks, Recreation, and Leisure Facilities Management, General",11-1021.00,General and Operations Managers
+31.0301,"Parks, Recreation, and Leisure Facilities Management, General",11-3013.00,Facilities Managers
+31.0301,"Parks, Recreation, and Leisure Facilities Management, General",11-3013.01,Security Managers
+31.0399,"Parks, Recreation, and Leisure Facilities Management, Other",11-1021.00,General and Operations Managers
+39.0801,Religious Institution Administration and Management,11-9199.00,"Managers, All Other"
+39.0801,Religious Institution Administration and Management,11-9199.01,Regulatory Affairs Managers
+39.0801,Religious Institution Administration and Management,11-9199.02,Compliance Managers
+39.0801,Religious Institution Administration and Management,13-2099.00,"Financial Specialists, All Other"
+39.0801,Religious Institution Administration and Management,13-2099.01,Financial Quantitative Analysts
+39.0801,Religious Institution Administration and Management,13-2099.04,"Fraud Examiners, Investigators and Analysts"
+40.0512,Cheminformatics/Chemistry Informatics,15-1221.00,Computer and Information Research Scientists
+40.0512,Cheminformatics/Chemistry Informatics,15-1299.00,"Computer Occupations, All Other"
+40.0512,Cheminformatics/Chemistry Informatics,15-1299.01,Web Administrators
+40.0512,Cheminformatics/Chemistry Informatics,15-1299.02,Geographic Information Systems Technologists and Technicians
+40.0512,Cheminformatics/Chemistry Informatics,15-1299.03,Document Management Specialists
+40.0512,Cheminformatics/Chemistry Informatics,15-1299.04,Penetration Testers
+40.0512,Cheminformatics/Chemistry Informatics,15-1299.05,Information Security Engineers
+40.0512,Cheminformatics/Chemistry Informatics,15-1299.06,Digital Forensics Analysts
+40.0512,Cheminformatics/Chemistry Informatics,15-1299.07,Blockchain Engineers
+40.0512,Cheminformatics/Chemistry Informatics,15-1299.08,Computer Systems Engineers/Architects
+40.0512,Cheminformatics/Chemistry Informatics,15-1299.09,Information Technology Project Managers
+40.0512,Cheminformatics/Chemistry Informatics,15-2051.00,Data Scientists
+40.0512,Cheminformatics/Chemistry Informatics,15-2051.01,Business Intelligence Analysts
+40.0512,Cheminformatics/Chemistry Informatics,15-2051.02,Clinical Data Managers
+42.0101,"Psychology, General",11-9199.00,"Managers, All Other"
+42.0101,"Psychology, General",11-9199.08,Loss Prevention Managers
+42.2701,Cognitive Psychology and Psycholinguistics,11-9199.00,"Managers, All Other"
+42.2701,Cognitive Psychology and Psycholinguistics,11-9199.08,Loss Prevention Managers
+42.2702,Comparative Psychology,11-9199.00,"Managers, All Other"
+42.2702,Comparative Psychology,11-9199.08,Loss Prevention Managers
+42.2703,Developmental and Child Psychology,11-9199.00,"Managers, All Other"
+42.2703,Developmental and Child Psychology,11-9199.08,Loss Prevention Managers
+42.2704,Experimental Psychology,11-9199.00,"Managers, All Other"
+42.2704,Experimental Psychology,11-9199.08,Loss Prevention Managers
+42.2705,Personality Psychology,11-9199.00,"Managers, All Other"
+42.2705,Personality Psychology,11-9199.08,Loss Prevention Managers
+42.2706,Behavioral Neuroscience,11-9199.00,"Managers, All Other"
+42.2706,Behavioral Neuroscience,11-9199.08,Loss Prevention Managers
+42.2707,Social Psychology,11-9199.00,"Managers, All Other"
+42.2707,Social Psychology,11-9199.02,Compliance Managers
+42.2707,Social Psychology,11-9199.08,Loss Prevention Managers
+42.2707,Social Psychology,11-9199.10,Wind Energy Development Managers
+42.2708,Psychometrics and Quantitative Psychology,11-9199.00,"Managers, All Other"
+42.2708,Psychometrics and Quantitative Psychology,11-9199.08,Loss Prevention Managers
+42.2708,Psychometrics and Quantitative Psychology,11-9199.09,Wind Energy Operations Managers
+42.2708,Psychometrics and Quantitative Psychology,11-9199.10,Wind Energy Development Managers
+42.2708,Psychometrics and Quantitative Psychology,15-2041.00,Statisticians
+42.2708,Psychometrics and Quantitative Psychology,15-2041.01,Biostatisticians
+42.2709,Psychopharmacology,11-9199.00,"Managers, All Other"
+42.2709,Psychopharmacology,11-9199.08,Loss Prevention Managers
+42.2710,Developmental and Adolescent Psychology,11-9199.00,"Managers, All Other"
+42.2710,Developmental and Adolescent Psychology,11-9199.08,Loss Prevention Managers
+42.2799,"Research and Experimental Psychology, Other",11-9199.00,"Managers, All Other"
+42.2799,"Research and Experimental Psychology, Other",11-9199.08,Loss Prevention Managers
+42.2799,"Research and Experimental Psychology, Other",11-9199.10,Wind Energy Development Managers
+42.2801,Clinical Psychology,11-9199.00,"Managers, All Other"
+42.2802,Community Psychology,11-9199.00,"Managers, All Other"
+42.2802,Community Psychology,11-9199.01,Regulatory Affairs Managers
+42.2802,Community Psychology,11-9199.08,Loss Prevention Managers
+42.2803,Counseling Psychology,11-9199.00,"Managers, All Other"
+42.2804,Industrial and Organizational Psychology,11-3121.00,Human Resources Managers
+42.2804,Industrial and Organizational Psychology,11-3131.00,Training and Development Managers
+42.2804,Industrial and Organizational Psychology,11-9199.00,"Managers, All Other"
+42.2804,Industrial and Organizational Psychology,11-9199.01,Regulatory Affairs Managers
+42.2804,Industrial and Organizational Psychology,11-9199.02,Compliance Managers
+42.2804,Industrial and Organizational Psychology,11-9199.08,Loss Prevention Managers
+42.2804,Industrial and Organizational Psychology,11-9199.09,Wind Energy Operations Managers
+42.2804,Industrial and Organizational Psychology,11-9199.10,Wind Energy Development Managers
+42.2804,Industrial and Organizational Psychology,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+42.2804,Industrial and Organizational Psychology,13-1071.00,Human Resources Specialists
+42.2804,Industrial and Organizational Psychology,13-1111.00,Management Analysts
+42.2804,Industrial and Organizational Psychology,13-1151.00,Training and Development Specialists
+42.2805,School Psychology,11-9199.00,"Managers, All Other"
+42.2806,Educational Psychology,11-9199.00,"Managers, All Other"
+42.2807,Clinical Child Psychology,11-9199.00,"Managers, All Other"
+42.2808,Environmental Psychology,11-9199.00,"Managers, All Other"
+42.2808,Environmental Psychology,11-9199.01,Regulatory Affairs Managers
+42.2808,Environmental Psychology,11-9199.02,Compliance Managers
+42.2808,Environmental Psychology,11-9199.08,Loss Prevention Managers
+42.2808,Environmental Psychology,11-9199.09,Wind Energy Operations Managers
+42.2808,Environmental Psychology,11-9199.10,Wind Energy Development Managers
+42.2808,Environmental Psychology,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+42.2809,Geropsychology,11-9199.00,"Managers, All Other"
+42.2810,Health/Medical Psychology,11-9199.00,"Managers, All Other"
+42.2811,Family Psychology,11-9199.00,"Managers, All Other"
+42.2812,Forensic Psychology,11-9199.00,"Managers, All Other"
+42.2812,Forensic Psychology,11-9199.08,Loss Prevention Managers
+42.2813,Applied Psychology,11-9199.00,"Managers, All Other"
+42.2813,Applied Psychology,11-9199.01,Regulatory Affairs Managers
+42.2813,Applied Psychology,11-9199.02,Compliance Managers
+42.2813,Applied Psychology,11-9199.08,Loss Prevention Managers
+42.2813,Applied Psychology,11-9199.09,Wind Energy Operations Managers
+42.2813,Applied Psychology,11-9199.10,Wind Energy Development Managers
+42.2814,Applied Behavior Analysis,11-9199.00,"Managers, All Other"
+42.2814,Applied Behavior Analysis,11-9199.08,Loss Prevention Managers
+42.2899,"Clinical, Counseling and Applied Psychology, Other",11-9199.00,"Managers, All Other"
+42.2899,"Clinical, Counseling and Applied Psychology, Other",11-9199.08,Loss Prevention Managers
+42.9999,"Psychology, Other",11-9199.00,"Managers, All Other"
+42.9999,"Psychology, Other",11-9199.08,Loss Prevention Managers
+43.0100,"Criminal Justice and Corrections, General",11-9199.00,"Managers, All Other"
+43.0100,"Criminal Justice and Corrections, General",11-9199.01,Regulatory Affairs Managers
+43.0100,"Criminal Justice and Corrections, General",11-9199.02,Compliance Managers
+43.0100,"Criminal Justice and Corrections, General",11-9199.08,Loss Prevention Managers
+43.0103,Criminal Justice/Law Enforcement Administration,11-9199.00,"Managers, All Other"
+43.0103,Criminal Justice/Law Enforcement Administration,11-9199.01,Regulatory Affairs Managers
+43.0103,Criminal Justice/Law Enforcement Administration,11-9199.02,Compliance Managers
+43.0103,Criminal Justice/Law Enforcement Administration,11-9199.08,Loss Prevention Managers
+43.0115,Law Enforcement Record-Keeping and Evidence Management,11-9199.00,"Managers, All Other"
+43.0115,Law Enforcement Record-Keeping and Evidence Management,11-9199.01,Regulatory Affairs Managers
+43.0115,Law Enforcement Record-Keeping and Evidence Management,11-9199.02,Compliance Managers
+43.0115,Law Enforcement Record-Keeping and Evidence Management,11-9199.08,Loss Prevention Managers
+43.0121,Suspension and Debarment Investigation,13-1041.00,Compliance Officers
+43.0121,Suspension and Debarment Investigation,13-1041.01,Environmental Compliance Inspectors
+43.0121,Suspension and Debarment Investigation,13-1041.03,Equal Opportunity Representatives and Officers
+43.0121,Suspension and Debarment Investigation,13-1041.04,Government Property Inspectors and Investigators
+43.0121,Suspension and Debarment Investigation,13-1041.07,Regulatory Affairs Specialists
+43.0121,Suspension and Debarment Investigation,13-1041.08,Customs Brokers
+43.0121,Suspension and Debarment Investigation,13-2061.00,Financial Examiners
+43.0202,Fire Services Administration,11-9199.00,"Managers, All Other"
+43.0202,Fire Services Administration,11-9199.01,Regulatory Affairs Managers
+43.0202,Fire Services Administration,11-9199.02,Compliance Managers
+43.0202,Fire Services Administration,11-9199.08,Loss Prevention Managers
+43.0301,Homeland Security,11-9199.00,"Managers, All Other"
+43.0301,Homeland Security,11-9199.01,Regulatory Affairs Managers
+43.0301,Homeland Security,11-9199.02,Compliance Managers
+43.0301,Homeland Security,11-9199.08,Loss Prevention Managers
+43.0302,Crisis/Emergency/Disaster Management,11-9199.00,"Managers, All Other"
+43.0302,Crisis/Emergency/Disaster Management,11-9199.01,Regulatory Affairs Managers
+43.0302,Crisis/Emergency/Disaster Management,11-9199.02,Compliance Managers
+43.0302,Crisis/Emergency/Disaster Management,11-9199.08,Loss Prevention Managers
+43.0302,Crisis/Emergency/Disaster Management,11-9199.10,Wind Energy Development Managers
+43.0302,Crisis/Emergency/Disaster Management,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+43.0303,Critical Infrastructure Protection,11-9199.00,"Managers, All Other"
+43.0303,Critical Infrastructure Protection,11-9199.01,Regulatory Affairs Managers
+43.0303,Critical Infrastructure Protection,11-9199.02,Compliance Managers
+43.0303,Critical Infrastructure Protection,11-9199.08,Loss Prevention Managers
+43.0303,Critical Infrastructure Protection,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+43.0304,Terrorism and Counterterrorism Operations,11-9199.00,"Managers, All Other"
+43.0304,Terrorism and Counterterrorism Operations,11-9199.01,Regulatory Affairs Managers
+43.0304,Terrorism and Counterterrorism Operations,11-9199.02,Compliance Managers
+43.0304,Terrorism and Counterterrorism Operations,11-9199.08,Loss Prevention Managers
+43.0403,Cyber/Computer Forensics and Counterterrorism,15-1212.00,Information Security Analysts
+43.0403,Cyber/Computer Forensics and Counterterrorism,15-1299.00,"Computer Occupations, All Other"
+43.0403,Cyber/Computer Forensics and Counterterrorism,15-1299.01,Web Administrators
+43.0403,Cyber/Computer Forensics and Counterterrorism,15-1299.02,Geographic Information Systems Technologists and Technicians
+43.0403,Cyber/Computer Forensics and Counterterrorism,15-1299.03,Document Management Specialists
+43.0403,Cyber/Computer Forensics and Counterterrorism,15-1299.04,Penetration Testers
+43.0403,Cyber/Computer Forensics and Counterterrorism,15-1299.05,Information Security Engineers
+43.0403,Cyber/Computer Forensics and Counterterrorism,15-1299.06,Digital Forensics Analysts
+43.0403,Cyber/Computer Forensics and Counterterrorism,15-1299.07,Blockchain Engineers
+43.0403,Cyber/Computer Forensics and Counterterrorism,15-1299.08,Computer Systems Engineers/Architects
+43.0403,Cyber/Computer Forensics and Counterterrorism,15-1299.09,Information Technology Project Managers
+43.0404,Cybersecurity Defense Strategy/Policy,11-9199.00,"Managers, All Other"
+43.0404,Cybersecurity Defense Strategy/Policy,11-9199.01,Regulatory Affairs Managers
+43.0404,Cybersecurity Defense Strategy/Policy,11-9199.02,Compliance Managers
+43.0404,Cybersecurity Defense Strategy/Policy,11-9199.08,Loss Prevention Managers
+43.0405,Financial Forensics and Fraud Investigation,13-2011.00,Accountants and Auditors
+43.0405,Financial Forensics and Fraud Investigation,13-2061.00,Financial Examiners
+44.0401,Public Administration,11-1011.00,Chief Executives
+44.0401,Public Administration,11-1011.03,Chief Sustainability Officers
+44.0401,Public Administration,11-1021.00,General and Operations Managers
+44.0401,Public Administration,11-1031.00,Legislators
+44.0401,Public Administration,11-9199.00,"Managers, All Other"
+44.0401,Public Administration,11-9199.01,Regulatory Affairs Managers
+44.0401,Public Administration,11-9199.02,Compliance Managers
+44.0401,Public Administration,11-9199.08,Loss Prevention Managers
+44.0401,Public Administration,11-9199.09,Wind Energy Operations Managers
+44.0401,Public Administration,11-9199.10,Wind Energy Development Managers
+44.0401,Public Administration,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+44.0402,Public Works Management,11-9199.00,"Managers, All Other"
+44.0402,Public Works Management,11-9199.01,Regulatory Affairs Managers
+44.0402,Public Works Management,11-9199.02,Compliance Managers
+44.0402,Public Works Management,11-9199.08,Loss Prevention Managers
+44.0402,Public Works Management,11-9199.09,Wind Energy Operations Managers
+44.0402,Public Works Management,11-9199.10,Wind Energy Development Managers
+44.0402,Public Works Management,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+44.0499,"Public Administration, Other",11-9199.00,"Managers, All Other"
+44.0499,"Public Administration, Other",11-9199.01,Regulatory Affairs Managers
+44.0499,"Public Administration, Other",11-9199.02,Compliance Managers
+44.0499,"Public Administration, Other",11-9199.08,Loss Prevention Managers
+44.0499,"Public Administration, Other",11-9199.09,Wind Energy Operations Managers
+44.0499,"Public Administration, Other",11-9199.10,Wind Energy Development Managers
+44.0499,"Public Administration, Other",11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+44.0501,"Public Policy Analysis, General",11-1031.00,Legislators
+45.0101,"Social Sciences, General",11-9199.00,"Managers, All Other"
+45.0101,"Social Sciences, General",11-9199.01,Regulatory Affairs Managers
+45.0101,"Social Sciences, General",11-9199.02,Compliance Managers
+45.0101,"Social Sciences, General",11-9199.08,Loss Prevention Managers
+45.0101,"Social Sciences, General",11-9199.10,Wind Energy Development Managers
+45.0101,"Social Sciences, General",11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0102,Research Methodology and Quantitative Methods,11-9199.00,"Managers, All Other"
+45.0102,Research Methodology and Quantitative Methods,11-9199.02,Compliance Managers
+45.0102,Research Methodology and Quantitative Methods,11-9199.08,Loss Prevention Managers
+45.0102,Research Methodology and Quantitative Methods,11-9199.09,Wind Energy Operations Managers
+45.0102,Research Methodology and Quantitative Methods,11-9199.10,Wind Energy Development Managers
+45.0102,Research Methodology and Quantitative Methods,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0102,Research Methodology and Quantitative Methods,15-2041.00,Statisticians
+45.0102,Research Methodology and Quantitative Methods,15-2041.01,Biostatisticians
+45.0103,Survey Research/Methodology,11-9199.00,"Managers, All Other"
+45.0103,Survey Research/Methodology,11-9199.02,Compliance Managers
+45.0103,Survey Research/Methodology,11-9199.08,Loss Prevention Managers
+45.0103,Survey Research/Methodology,11-9199.10,Wind Energy Development Managers
+45.0103,Survey Research/Methodology,15-2041.00,Statisticians
+45.0103,Survey Research/Methodology,15-2041.01,Biostatisticians
+45.0199,"Social Sciences, Other",11-9199.00,"Managers, All Other"
+45.0199,"Social Sciences, Other",11-9199.01,Regulatory Affairs Managers
+45.0199,"Social Sciences, Other",11-9199.02,Compliance Managers
+45.0199,"Social Sciences, Other",11-9199.08,Loss Prevention Managers
+45.0201,"Anthropology, General",11-9199.00,"Managers, All Other"
+45.0202,Physical and Biological Anthropology,11-9199.00,"Managers, All Other"
+45.0203,Medical Anthropology,11-9199.00,"Managers, All Other"
+45.0203,Medical Anthropology,11-9199.01,Regulatory Affairs Managers
+45.0204,Cultural Anthropology,11-9199.00,"Managers, All Other"
+45.0205,Forensic Anthropology,11-9199.00,"Managers, All Other"
+45.0299,"Anthropology, Other",11-9199.00,"Managers, All Other"
+45.0301,Archeology,11-9199.00,"Managers, All Other"
+45.0401,Criminology,11-9199.00,"Managers, All Other"
+45.0401,Criminology,11-9199.01,Regulatory Affairs Managers
+45.0401,Criminology,11-9199.02,Compliance Managers
+45.0401,Criminology,11-9199.08,Loss Prevention Managers
+45.0501,Demography and Population Studies,11-9199.00,"Managers, All Other"
+45.0501,Demography and Population Studies,11-9199.01,Regulatory Affairs Managers
+45.0501,Demography and Population Studies,11-9199.02,Compliance Managers
+45.0501,Demography and Population Studies,11-9199.09,Wind Energy Operations Managers
+45.0501,Demography and Population Studies,11-9199.10,Wind Energy Development Managers
+45.0501,Demography and Population Studies,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0502,Applied Demography,11-9199.00,"Managers, All Other"
+45.0502,Applied Demography,11-9199.01,Regulatory Affairs Managers
+45.0502,Applied Demography,11-9199.02,Compliance Managers
+45.0502,Applied Demography,11-9199.09,Wind Energy Operations Managers
+45.0502,Applied Demography,11-9199.10,Wind Energy Development Managers
+45.0502,Applied Demography,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0599,"Demography, Other",11-9199.00,"Managers, All Other"
+45.0599,"Demography, Other",11-9199.01,Regulatory Affairs Managers
+45.0601,"Economics, General",11-9199.00,"Managers, All Other"
+45.0601,"Economics, General",11-9199.01,Regulatory Affairs Managers
+45.0601,"Economics, General",11-9199.02,Compliance Managers
+45.0601,"Economics, General",11-9199.08,Loss Prevention Managers
+45.0601,"Economics, General",11-9199.09,Wind Energy Operations Managers
+45.0601,"Economics, General",11-9199.10,Wind Energy Development Managers
+45.0601,"Economics, General",11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0602,Applied Economics,11-9199.00,"Managers, All Other"
+45.0602,Applied Economics,11-9199.01,Regulatory Affairs Managers
+45.0602,Applied Economics,11-9199.02,Compliance Managers
+45.0602,Applied Economics,11-9199.08,Loss Prevention Managers
+45.0602,Applied Economics,11-9199.09,Wind Energy Operations Managers
+45.0602,Applied Economics,11-9199.10,Wind Energy Development Managers
+45.0602,Applied Economics,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0602,Applied Economics,13-1161.00,Market Research Analysts and Marketing Specialists
+45.0602,Applied Economics,13-1161.01,Search Marketing Strategists
+45.0603,Econometrics and Quantitative Economics,11-9199.00,"Managers, All Other"
+45.0603,Econometrics and Quantitative Economics,11-9199.01,Regulatory Affairs Managers
+45.0603,Econometrics and Quantitative Economics,11-9199.02,Compliance Managers
+45.0603,Econometrics and Quantitative Economics,11-9199.08,Loss Prevention Managers
+45.0603,Econometrics and Quantitative Economics,11-9199.09,Wind Energy Operations Managers
+45.0603,Econometrics and Quantitative Economics,11-9199.10,Wind Energy Development Managers
+45.0603,Econometrics and Quantitative Economics,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0603,Econometrics and Quantitative Economics,15-2041.00,Statisticians
+45.0603,Econometrics and Quantitative Economics,15-2041.01,Biostatisticians
+45.0603,Econometrics and Quantitative Economics,15-2051.00,Data Scientists
+45.0603,Econometrics and Quantitative Economics,15-2051.01,Business Intelligence Analysts
+45.0603,Econometrics and Quantitative Economics,15-2051.02,Clinical Data Managers
+45.0604,Development Economics and International Development,11-9199.00,"Managers, All Other"
+45.0604,Development Economics and International Development,11-9199.01,Regulatory Affairs Managers
+45.0604,Development Economics and International Development,11-9199.02,Compliance Managers
+45.0604,Development Economics and International Development,11-9199.08,Loss Prevention Managers
+45.0604,Development Economics and International Development,11-9199.09,Wind Energy Operations Managers
+45.0604,Development Economics and International Development,11-9199.10,Wind Energy Development Managers
+45.0604,Development Economics and International Development,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0605,International Economics,11-9199.00,"Managers, All Other"
+45.0605,International Economics,11-9199.01,Regulatory Affairs Managers
+45.0605,International Economics,11-9199.02,Compliance Managers
+45.0605,International Economics,11-9199.08,Loss Prevention Managers
+45.0605,International Economics,11-9199.09,Wind Energy Operations Managers
+45.0605,International Economics,11-9199.10,Wind Energy Development Managers
+45.0605,International Economics,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0699,"Economics, Other",11-9199.00,"Managers, All Other"
+45.0699,"Economics, Other",11-9199.01,Regulatory Affairs Managers
+45.0699,"Economics, Other",11-9199.02,Compliance Managers
+45.0699,"Economics, Other",11-9199.08,Loss Prevention Managers
+45.0699,"Economics, Other",11-9199.09,Wind Energy Operations Managers
+45.0699,"Economics, Other",11-9199.10,Wind Energy Development Managers
+45.0699,"Economics, Other",11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0701,Geography,11-9199.00,"Managers, All Other"
+45.0701,Geography,11-9199.01,Regulatory Affairs Managers
+45.0701,Geography,11-9199.02,Compliance Managers
+45.0701,Geography,11-9199.09,Wind Energy Operations Managers
+45.0701,Geography,11-9199.10,Wind Energy Development Managers
+45.0701,Geography,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0702,Geographic Information Science and Cartography,11-9199.00,"Managers, All Other"
+45.0702,Geographic Information Science and Cartography,11-9199.09,Wind Energy Operations Managers
+45.0702,Geographic Information Science and Cartography,11-9199.10,Wind Energy Development Managers
+45.0702,Geographic Information Science and Cartography,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0799,"Geography, Other",11-9199.00,"Managers, All Other"
+45.0799,"Geography, Other",11-9199.09,Wind Energy Operations Managers
+45.0799,"Geography, Other",11-9199.10,Wind Energy Development Managers
+45.0799,"Geography, Other",11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0901,International Relations and Affairs,11-9199.00,"Managers, All Other"
+45.0901,International Relations and Affairs,11-9199.01,Regulatory Affairs Managers
+45.0901,International Relations and Affairs,11-9199.02,Compliance Managers
+45.0901,International Relations and Affairs,11-9199.08,Loss Prevention Managers
+45.0901,International Relations and Affairs,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.0902,National Security Policy Studies,11-9199.00,"Managers, All Other"
+45.0902,National Security Policy Studies,11-9199.01,Regulatory Affairs Managers
+45.0902,National Security Policy Studies,11-9199.02,Compliance Managers
+45.0902,National Security Policy Studies,11-9199.08,Loss Prevention Managers
+45.0999,"International Relations and National Security Studies, Other",11-9199.00,"Managers, All Other"
+45.0999,"International Relations and National Security Studies, Other",11-9199.01,Regulatory Affairs Managers
+45.0999,"International Relations and National Security Studies, Other",11-9199.02,Compliance Managers
+45.0999,"International Relations and National Security Studies, Other",11-9199.08,Loss Prevention Managers
+45.1001,"Political Science and Government, General",11-9199.00,"Managers, All Other"
+45.1001,"Political Science and Government, General",11-9199.01,Regulatory Affairs Managers
+45.1001,"Political Science and Government, General",11-9199.02,Compliance Managers
+45.1001,"Political Science and Government, General",11-9199.08,Loss Prevention Managers
+45.1001,"Political Science and Government, General",11-9199.10,Wind Energy Development Managers
+45.1001,"Political Science and Government, General",11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.1002,American Government and Politics (United States),11-9199.00,"Managers, All Other"
+45.1002,American Government and Politics (United States),11-9199.01,Regulatory Affairs Managers
+45.1002,American Government and Politics (United States),11-9199.02,Compliance Managers
+45.1002,American Government and Politics (United States),11-9199.08,Loss Prevention Managers
+45.1002,American Government and Politics (United States),11-9199.10,Wind Energy Development Managers
+45.1002,American Government and Politics (United States),11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.1003,Canadian Government and Politics,11-9199.00,"Managers, All Other"
+45.1003,Canadian Government and Politics,11-9199.01,Regulatory Affairs Managers
+45.1003,Canadian Government and Politics,11-9199.02,Compliance Managers
+45.1003,Canadian Government and Politics,11-9199.08,Loss Prevention Managers
+45.1003,Canadian Government and Politics,11-9199.10,Wind Energy Development Managers
+45.1003,Canadian Government and Politics,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.1004,Political Economy,11-9199.00,"Managers, All Other"
+45.1004,Political Economy,11-9199.01,Regulatory Affairs Managers
+45.1004,Political Economy,11-9199.02,Compliance Managers
+45.1004,Political Economy,11-9199.08,Loss Prevention Managers
+45.1004,Political Economy,11-9199.10,Wind Energy Development Managers
+45.1004,Political Economy,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.1099,"Political Science and Government, Other",11-9199.00,"Managers, All Other"
+45.1099,"Political Science and Government, Other",11-9199.01,Regulatory Affairs Managers
+45.1099,"Political Science and Government, Other",11-9199.02,Compliance Managers
+45.1099,"Political Science and Government, Other",11-9199.08,Loss Prevention Managers
+45.1099,"Political Science and Government, Other",11-9199.10,Wind Energy Development Managers
+45.1099,"Political Science and Government, Other",11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.1101,"Sociology, General",11-9199.00,"Managers, All Other"
+45.1101,"Sociology, General",11-9199.01,Regulatory Affairs Managers
+45.1101,"Sociology, General",11-9199.02,Compliance Managers
+45.1101,"Sociology, General",11-9199.08,Loss Prevention Managers
+45.1101,"Sociology, General",11-9199.09,Wind Energy Operations Managers
+45.1101,"Sociology, General",11-9199.10,Wind Energy Development Managers
+45.1101,"Sociology, General",11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.1102,Applied/Public Sociology,11-9199.00,"Managers, All Other"
+45.1102,Applied/Public Sociology,11-9199.01,Regulatory Affairs Managers
+45.1102,Applied/Public Sociology,11-9199.02,Compliance Managers
+45.1102,Applied/Public Sociology,11-9199.08,Loss Prevention Managers
+45.1102,Applied/Public Sociology,11-9199.09,Wind Energy Operations Managers
+45.1102,Applied/Public Sociology,11-9199.10,Wind Energy Development Managers
+45.1102,Applied/Public Sociology,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.1103,Rural Sociology,11-9199.00,"Managers, All Other"
+45.1103,Rural Sociology,11-9199.01,Regulatory Affairs Managers
+45.1103,Rural Sociology,11-9199.02,Compliance Managers
+45.1103,Rural Sociology,11-9199.08,Loss Prevention Managers
+45.1103,Rural Sociology,11-9199.09,Wind Energy Operations Managers
+45.1103,Rural Sociology,11-9199.10,Wind Energy Development Managers
+45.1103,Rural Sociology,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.1199,"Sociology, Other",11-9199.00,"Managers, All Other"
+45.1199,"Sociology, Other",11-9199.01,Regulatory Affairs Managers
+45.1199,"Sociology, Other",11-9199.02,Compliance Managers
+45.1199,"Sociology, Other",11-9199.08,Loss Prevention Managers
+45.1199,"Sociology, Other",11-9199.10,Wind Energy Development Managers
+45.1199,"Sociology, Other",11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.1201,Urban Studies/Affairs,11-9199.00,"Managers, All Other"
+45.1201,Urban Studies/Affairs,11-9199.01,Regulatory Affairs Managers
+45.1201,Urban Studies/Affairs,11-9199.02,Compliance Managers
+45.1201,Urban Studies/Affairs,11-9199.08,Loss Prevention Managers
+45.1201,Urban Studies/Affairs,11-9199.09,Wind Energy Operations Managers
+45.1201,Urban Studies/Affairs,11-9199.10,Wind Energy Development Managers
+45.1201,Urban Studies/Affairs,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.1301,Sociology and Anthropology,11-9199.00,"Managers, All Other"
+45.1301,Sociology and Anthropology,11-9199.01,Regulatory Affairs Managers
+45.1301,Sociology and Anthropology,11-9199.02,Compliance Managers
+45.1301,Sociology and Anthropology,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.1501,Geography and Anthropology,11-9199.00,"Managers, All Other"
+45.1501,Geography and Anthropology,11-9199.09,Wind Energy Operations Managers
+45.1501,Geography and Anthropology,11-9199.10,Wind Energy Development Managers
+45.1501,Geography and Anthropology,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+45.9999,"Social Sciences, Other",11-9199.00,"Managers, All Other"
+45.9999,"Social Sciences, Other",11-9199.01,Regulatory Affairs Managers
+45.9999,"Social Sciences, Other",11-9199.08,Loss Prevention Managers
+46.0401,Building/Property Maintenance,11-3013.00,Facilities Managers
+46.0401,Building/Property Maintenance,11-3013.01,Security Managers
+46.0412,Building/Construction Site Management/Manager,11-3013.00,Facilities Managers
+46.0412,Building/Construction Site Management/Manager,11-3013.01,Security Managers
+50.0401,"Design and Visual Communications, General",15-1255.00,Web and Digital Interface Designers
+50.0401,"Design and Visual Communications, General",15-1255.01,Video Game Designers
+50.0409,Graphic Design,15-1255.00,Web and Digital Interface Designers
+50.0409,Graphic Design,15-1255.01,Video Game Designers
+50.1001,"Arts, Entertainment, and Media Management, General",11-9199.00,"Managers, All Other"
+50.1001,"Arts, Entertainment, and Media Management, General",11-9199.01,Regulatory Affairs Managers
+50.1001,"Arts, Entertainment, and Media Management, General",11-9199.02,Compliance Managers
+50.1001,"Arts, Entertainment, and Media Management, General",11-9199.08,Loss Prevention Managers
+50.1002,Fine and Studio Arts Management,11-9199.00,"Managers, All Other"
+50.1002,Fine and Studio Arts Management,11-9199.01,Regulatory Affairs Managers
+50.1002,Fine and Studio Arts Management,11-9199.02,Compliance Managers
+50.1002,Fine and Studio Arts Management,11-9199.08,Loss Prevention Managers
+50.1004,Theatre/Theatre Arts Management,11-9199.00,"Managers, All Other"
+50.1004,Theatre/Theatre Arts Management,11-9199.01,Regulatory Affairs Managers
+50.1004,Theatre/Theatre Arts Management,11-9199.02,Compliance Managers
+50.1004,Theatre/Theatre Arts Management,11-9199.08,Loss Prevention Managers
+50.1099,"Arts, Entertainment, and Media Management, Other",11-9199.00,"Managers, All Other"
+50.1099,"Arts, Entertainment, and Media Management, Other",11-9199.01,Regulatory Affairs Managers
+50.1099,"Arts, Entertainment, and Media Management, Other",11-9199.02,Compliance Managers
+50.1099,"Arts, Entertainment, and Media Management, Other",11-9199.08,Loss Prevention Managers
+51.0702,Hospital and Health Care Facilities Administration/Management,11-3013.00,Facilities Managers
+51.0702,Hospital and Health Care Facilities Administration/Management,11-3013.01,Security Managers
+51.0705,Medical Office Management/Administration,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers
+51.0709,Medical Office Computer Specialist/Assistant,15-1232.00,Computer User Support Specialists
+51.0709,Medical Office Computer Specialist/Assistant,15-1251.00,Computer Programmers
+51.0711,Medical/Health Management and Clinical Assistant/Specialist,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers
+51.0712,Medical Reception/Receptionist,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers
+51.0717,Medical Staff Services Technology/Technician,13-1041.00,Compliance Officers
+51.0717,Medical Staff Services Technology/Technician,13-1041.01,Environmental Compliance Inspectors
+51.0717,Medical Staff Services Technology/Technician,13-1041.03,Equal Opportunity Representatives and Officers
+51.0717,Medical Staff Services Technology/Technician,13-1041.06,Coroners
+51.0717,Medical Staff Services Technology/Technician,13-1041.07,Regulatory Affairs Specialists
+51.0719,Clinical Research Coordinator,11-9199.00,"Managers, All Other"
+51.0719,Clinical Research Coordinator,11-9199.01,Regulatory Affairs Managers
+51.0719,Clinical Research Coordinator,11-9199.02,Compliance Managers
+51.0720,Regulatory Science/Affairs,13-1041.00,Compliance Officers
+51.0720,Regulatory Science/Affairs,13-1041.01,Environmental Compliance Inspectors
+51.0720,Regulatory Science/Affairs,13-1041.03,Equal Opportunity Representatives and Officers
+51.0720,Regulatory Science/Affairs,13-1041.04,Government Property Inspectors and Investigators
+51.0720,Regulatory Science/Affairs,13-1041.06,Coroners
+51.0720,Regulatory Science/Affairs,13-1041.07,Regulatory Affairs Specialists
+51.0720,Regulatory Science/Affairs,13-1041.08,Customs Brokers
+51.0723,Healthcare Information Privacy Assurance and Security,15-1212.00,Information Security Analysts
+51.2009,Industrial and Physical Pharmacy and Cosmetic Sciences,11-9199.00,"Managers, All Other"
+51.2009,Industrial and Physical Pharmacy and Cosmetic Sciences,11-9199.01,Regulatory Affairs Managers
+51.2009,Industrial and Physical Pharmacy and Cosmetic Sciences,11-9199.02,Compliance Managers
+51.2011,Pharmaceutical Marketing and Management,11-2021.00,Marketing Managers
+51.2011,Pharmaceutical Marketing and Management,11-2022.00,Sales Managers
+51.2213,Patient Safety and Healthcare Quality,13-1041.00,Compliance Officers
+51.2213,Patient Safety and Healthcare Quality,13-1041.01,Environmental Compliance Inspectors
+51.2213,Patient Safety and Healthcare Quality,13-1041.03,Equal Opportunity Representatives and Officers
+51.2213,Patient Safety and Healthcare Quality,13-1041.06,Coroners
+51.2213,Patient Safety and Healthcare Quality,13-1041.07,Regulatory Affairs Specialists
+51.2706,Medical Informatics,15-1221.00,Computer and Information Research Scientists
+51.2706,Medical Informatics,15-1299.00,"Computer Occupations, All Other"
+51.2706,Medical Informatics,15-1299.01,Web Administrators
+51.2706,Medical Informatics,15-1299.02,Geographic Information Systems Technologists and Technicians
+51.2706,Medical Informatics,15-1299.03,Document Management Specialists
+51.2706,Medical Informatics,15-1299.04,Penetration Testers
+51.2706,Medical Informatics,15-1299.05,Information Security Engineers
+51.2706,Medical Informatics,15-1299.06,Digital Forensics Analysts
+51.2706,Medical Informatics,15-1299.07,Blockchain Engineers
+51.2706,Medical Informatics,15-1299.08,Computer Systems Engineers/Architects
+51.2706,Medical Informatics,15-1299.09,Information Technology Project Managers
+52.0101,"Business/Commerce, General",11-1011.00,Chief Executives
+52.0101,"Business/Commerce, General",11-1011.03,Chief Sustainability Officers
+52.0101,"Business/Commerce, General",11-1021.00,General and Operations Managers
+52.0101,"Business/Commerce, General",11-2022.00,Sales Managers
+52.0101,"Business/Commerce, General",11-3013.00,Facilities Managers
+52.0101,"Business/Commerce, General",11-3013.01,Security Managers
+52.0101,"Business/Commerce, General",11-9199.00,"Managers, All Other"
+52.0101,"Business/Commerce, General",11-9199.01,Regulatory Affairs Managers
+52.0101,"Business/Commerce, General",11-9199.02,Compliance Managers
+52.0101,"Business/Commerce, General",11-9199.08,Loss Prevention Managers
+52.0101,"Business/Commerce, General",11-9199.09,Wind Energy Operations Managers
+52.0101,"Business/Commerce, General",11-9199.10,Wind Energy Development Managers
+52.0101,"Business/Commerce, General",11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.0101,"Business/Commerce, General",13-1051.00,Cost Estimators
+52.0101,"Business/Commerce, General",13-1082.00,Project Management Specialists
+52.0101,"Business/Commerce, General",13-1111.00,Management Analysts
+52.0201,"Business Administration and Management, General",11-1011.00,Chief Executives
+52.0201,"Business Administration and Management, General",11-1011.03,Chief Sustainability Officers
+52.0201,"Business Administration and Management, General",11-1021.00,General and Operations Managers
+52.0201,"Business Administration and Management, General",11-2022.00,Sales Managers
+52.0201,"Business Administration and Management, General",11-3013.00,Facilities Managers
+52.0201,"Business Administration and Management, General",11-3013.01,Security Managers
+52.0201,"Business Administration and Management, General",11-3111.00,Compensation and Benefits Managers
+52.0201,"Business Administration and Management, General",11-3121.00,Human Resources Managers
+52.0201,"Business Administration and Management, General",11-3131.00,Training and Development Managers
+52.0201,"Business Administration and Management, General",11-9199.00,"Managers, All Other"
+52.0201,"Business Administration and Management, General",11-9199.01,Regulatory Affairs Managers
+52.0201,"Business Administration and Management, General",11-9199.02,Compliance Managers
+52.0201,"Business Administration and Management, General",11-9199.08,Loss Prevention Managers
+52.0201,"Business Administration and Management, General",11-9199.09,Wind Energy Operations Managers
+52.0201,"Business Administration and Management, General",11-9199.10,Wind Energy Development Managers
+52.0201,"Business Administration and Management, General",11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.0201,"Business Administration and Management, General",13-1051.00,Cost Estimators
+52.0201,"Business Administration and Management, General",13-1071.00,Human Resources Specialists
+52.0201,"Business Administration and Management, General",13-1081.00,Logisticians
+52.0201,"Business Administration and Management, General",13-1081.01,Logistics Engineers
+52.0201,"Business Administration and Management, General",13-1081.02,Logistics Analysts
+52.0201,"Business Administration and Management, General",13-1082.00,Project Management Specialists
+52.0201,"Business Administration and Management, General",13-1111.00,Management Analysts
+52.0201,"Business Administration and Management, General",13-1141.00,"Compensation, Benefits, and Job Analysis Specialists"
+52.0201,"Business Administration and Management, General",13-1199.00,"Business Operations Specialists, All Other"
+52.0201,"Business Administration and Management, General",13-1199.04,Business Continuity Planners
+52.0201,"Business Administration and Management, General",13-1199.05,Sustainability Specialists
+52.0201,"Business Administration and Management, General",13-1199.06,Online Merchants
+52.0201,"Business Administration and Management, General",13-1199.07,Security Management Specialists
+52.0202,"Purchasing, Procurement/Acquisitions and Contracts Management",11-3013.00,Facilities Managers
+52.0202,"Purchasing, Procurement/Acquisitions and Contracts Management",11-3013.01,Security Managers
+52.0203,"Logistics, Materials, and Supply Chain Management",13-1081.00,Logisticians
+52.0203,"Logistics, Materials, and Supply Chain Management",13-1081.01,Logistics Engineers
+52.0203,"Logistics, Materials, and Supply Chain Management",13-1081.02,Logistics Analysts
+52.0204,Office Management and Supervision,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers
+52.0205,Operations Management and Supervision,11-3013.00,Facilities Managers
+52.0205,Operations Management and Supervision,11-3013.01,Security Managers
+52.0205,Operations Management and Supervision,11-3021.00,Computer and Information Systems Managers
+52.0205,Operations Management and Supervision,13-1081.00,Logisticians
+52.0205,Operations Management and Supervision,13-1081.01,Logistics Engineers
+52.0205,Operations Management and Supervision,13-1081.02,Logistics Analysts
+52.0206,Non-Profit/Public/Organizational Management,11-1011.00,Chief Executives
+52.0206,Non-Profit/Public/Organizational Management,11-1011.03,Chief Sustainability Officers
+52.0206,Non-Profit/Public/Organizational Management,11-1021.00,General and Operations Managers
+52.0206,Non-Profit/Public/Organizational Management,11-9199.00,"Managers, All Other"
+52.0206,Non-Profit/Public/Organizational Management,11-9199.01,Regulatory Affairs Managers
+52.0206,Non-Profit/Public/Organizational Management,11-9199.02,Compliance Managers
+52.0206,Non-Profit/Public/Organizational Management,11-9199.08,Loss Prevention Managers
+52.0206,Non-Profit/Public/Organizational Management,11-9199.09,Wind Energy Operations Managers
+52.0206,Non-Profit/Public/Organizational Management,11-9199.10,Wind Energy Development Managers
+52.0206,Non-Profit/Public/Organizational Management,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.0206,Non-Profit/Public/Organizational Management,13-2099.00,"Financial Specialists, All Other"
+52.0206,Non-Profit/Public/Organizational Management,13-2099.01,Financial Quantitative Analysts
+52.0206,Non-Profit/Public/Organizational Management,13-2099.04,"Fraud Examiners, Investigators and Analysts"
+52.0207,Customer Service Management,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers
+52.0208,E-Commerce/Electronic Commerce,13-1199.00,"Business Operations Specialists, All Other"
+52.0208,E-Commerce/Electronic Commerce,13-1199.04,Business Continuity Planners
+52.0208,E-Commerce/Electronic Commerce,13-1199.05,Sustainability Specialists
+52.0208,E-Commerce/Electronic Commerce,13-1199.06,Online Merchants
+52.0208,E-Commerce/Electronic Commerce,13-1199.07,Security Management Specialists
+52.0208,E-Commerce/Electronic Commerce,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers
+52.0210,Research and Development Management,11-9199.00,"Managers, All Other"
+52.0210,Research and Development Management,11-9199.01,Regulatory Affairs Managers
+52.0210,Research and Development Management,11-9199.02,Compliance Managers
+52.0210,Research and Development Management,11-9199.08,Loss Prevention Managers
+52.0210,Research and Development Management,11-9199.09,Wind Energy Operations Managers
+52.0210,Research and Development Management,11-9199.10,Wind Energy Development Managers
+52.0210,Research and Development Management,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.0211,Project Management,11-9199.00,"Managers, All Other"
+52.0211,Project Management,11-9199.01,Regulatory Affairs Managers
+52.0211,Project Management,11-9199.02,Compliance Managers
+52.0211,Project Management,11-9199.08,Loss Prevention Managers
+52.0211,Project Management,11-9199.09,Wind Energy Operations Managers
+52.0211,Project Management,11-9199.10,Wind Energy Development Managers
+52.0211,Project Management,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.0211,Project Management,13-1082.00,Project Management Specialists
+52.0212,Retail Management,11-1021.00,General and Operations Managers
+52.0213,Organizational Leadership,11-3121.00,Human Resources Managers
+52.0213,Organizational Leadership,11-3131.00,Training and Development Managers
+52.0213,Organizational Leadership,11-9199.00,"Managers, All Other"
+52.0213,Organizational Leadership,11-9199.01,Regulatory Affairs Managers
+52.0213,Organizational Leadership,11-9199.02,Compliance Managers
+52.0213,Organizational Leadership,11-9199.08,Loss Prevention Managers
+52.0213,Organizational Leadership,11-9199.09,Wind Energy Operations Managers
+52.0213,Organizational Leadership,11-9199.10,Wind Energy Development Managers
+52.0213,Organizational Leadership,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.0213,Organizational Leadership,13-1111.00,Management Analysts
+52.0214,Research Administration,11-9199.00,"Managers, All Other"
+52.0214,Research Administration,11-9199.01,Regulatory Affairs Managers
+52.0214,Research Administration,11-9199.02,Compliance Managers
+52.0214,Research Administration,11-9199.08,Loss Prevention Managers
+52.0214,Research Administration,11-9199.09,Wind Energy Operations Managers
+52.0214,Research Administration,11-9199.10,Wind Energy Development Managers
+52.0214,Research Administration,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.0215,Risk Management,11-1021.00,General and Operations Managers
+52.0215,Risk Management,11-3031.00,Financial Managers
+52.0215,Risk Management,11-3031.01,Treasurers and Controllers
+52.0215,Risk Management,11-3031.03,Investment Fund Managers
+52.0215,Risk Management,13-2053.00,Insurance Underwriters
+52.0215,Risk Management,13-2054.00,Financial Risk Specialists
+52.0215,Risk Management,15-2011.00,Actuaries
+52.0216,Science/Technology Management,11-9199.00,"Managers, All Other"
+52.0216,Science/Technology Management,11-9199.01,Regulatory Affairs Managers
+52.0216,Science/Technology Management,11-9199.02,Compliance Managers
+52.0216,Science/Technology Management,11-9199.08,Loss Prevention Managers
+52.0216,Science/Technology Management,11-9199.09,Wind Energy Operations Managers
+52.0216,Science/Technology Management,11-9199.10,Wind Energy Development Managers
+52.0216,Science/Technology Management,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.0216,Science/Technology Management,13-1082.00,Project Management Specialists
+52.0301,Accounting,13-2011.00,Accountants and Auditors
+52.0301,Accounting,13-2031.00,Budget Analysts
+52.0301,Accounting,13-2041.00,Credit Analysts
+52.0301,Accounting,13-2054.00,Financial Risk Specialists
+52.0301,Accounting,13-2061.00,Financial Examiners
+52.0301,Accounting,13-2081.00,"Tax Examiners and Collectors, and Revenue Agents"
+52.0301,Accounting,13-2082.00,Tax Preparers
+52.0302,Accounting Technology/Technician and Bookkeeping,13-2082.00,Tax Preparers
+52.0302,Accounting Technology/Technician and Bookkeeping,43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks"
+52.0302,Accounting Technology/Technician and Bookkeeping,43-3051.00,Payroll and Timekeeping Clerks
+52.0302,Accounting Technology/Technician and Bookkeeping,43-4011.00,Brokerage Clerks
+52.0302,Accounting Technology/Technician and Bookkeeping,43-9111.00,Statistical Assistants
+52.0303,Auditing,13-2011.00,Accountants and Auditors
+52.0303,Auditing,13-2061.00,Financial Examiners
+52.0304,Accounting and Finance,11-3031.00,Financial Managers
+52.0304,Accounting and Finance,11-3031.01,Treasurers and Controllers
+52.0304,Accounting and Finance,11-3031.03,Investment Fund Managers
+52.0304,Accounting and Finance,13-2011.00,Accountants and Auditors
+52.0304,Accounting and Finance,13-2031.00,Budget Analysts
+52.0304,Accounting and Finance,13-2051.00,Financial and Investment Analysts
+52.0304,Accounting and Finance,13-2054.00,Financial Risk Specialists
+52.0305,Accounting and Business/Management,11-3031.00,Financial Managers
+52.0305,Accounting and Business/Management,11-3031.01,Treasurers and Controllers
+52.0305,Accounting and Business/Management,11-3031.03,Investment Fund Managers
+52.0305,Accounting and Business/Management,13-2011.00,Accountants and Auditors
+52.0305,Accounting and Business/Management,13-2051.00,Financial and Investment Analysts
+52.0305,Accounting and Business/Management,13-2054.00,Financial Risk Specialists
+52.0401,"Administrative Assistant and Secretarial Science, General",43-1011.00,First-Line Supervisors of Office and Administrative Support Workers
+52.0401,"Administrative Assistant and Secretarial Science, General",43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping"
+52.0401,"Administrative Assistant and Secretarial Science, General",43-6011.00,Executive Secretaries and Executive Administrative Assistants
+52.0401,"Administrative Assistant and Secretarial Science, General",43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+52.0402,Executive Assistant/Executive Secretary,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers
+52.0402,Executive Assistant/Executive Secretary,43-6011.00,Executive Secretaries and Executive Administrative Assistants
+52.0402,Executive Assistant/Executive Secretary,43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+52.0406,Receptionist,43-4051.00,Customer Service Representatives
+52.0406,Receptionist,43-4171.00,Receptionists and Information Clerks
+52.0407,Business/Office Automation/Technology/Data Entry,43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping"
+52.0408,General Office Occupations and Clerical Services,43-3061.00,Procurement Clerks
+52.0408,General Office Occupations and Clerical Services,43-9061.00,"Office Clerks, General"
+52.0411,Customer Service Support/Call Center/Teleservice Operation,43-4051.00,Customer Service Representatives
+52.0499,"Business Operations Support and Secretarial Services, Other",13-1199.00,"Business Operations Specialists, All Other"
+52.0499,"Business Operations Support and Secretarial Services, Other",13-1199.04,Business Continuity Planners
+52.0499,"Business Operations Support and Secretarial Services, Other",13-1199.05,Sustainability Specialists
+52.0499,"Business Operations Support and Secretarial Services, Other",13-1199.06,Online Merchants
+52.0499,"Business Operations Support and Secretarial Services, Other",13-1199.07,Security Management Specialists
+52.0501,"Business/Corporate Communications, General",27-3031.00,Public Relations Specialists
+52.0501,"Business/Corporate Communications, General",27-3042.00,Technical Writers
+52.0502,Grantsmanship,27-3042.00,Technical Writers
+52.0599,"Business/Corporate Communications, Other",27-3031.00,Public Relations Specialists
+52.0599,"Business/Corporate Communications, Other",27-3042.00,Technical Writers
+52.0601,Business/Managerial Economics,13-1111.00,Management Analysts
+52.0601,Business/Managerial Economics,13-2054.00,Financial Risk Specialists
+52.0701,Entrepreneurship/Entrepreneurial Studies,11-1011.00,Chief Executives
+52.0701,Entrepreneurship/Entrepreneurial Studies,11-1011.03,Chief Sustainability Officers
+52.0701,Entrepreneurship/Entrepreneurial Studies,11-1021.00,General and Operations Managers
+52.0701,Entrepreneurship/Entrepreneurial Studies,11-9199.00,"Managers, All Other"
+52.0701,Entrepreneurship/Entrepreneurial Studies,11-9199.01,Regulatory Affairs Managers
+52.0701,Entrepreneurship/Entrepreneurial Studies,11-9199.02,Compliance Managers
+52.0701,Entrepreneurship/Entrepreneurial Studies,11-9199.08,Loss Prevention Managers
+52.0701,Entrepreneurship/Entrepreneurial Studies,11-9199.09,Wind Energy Operations Managers
+52.0701,Entrepreneurship/Entrepreneurial Studies,11-9199.10,Wind Energy Development Managers
+52.0701,Entrepreneurship/Entrepreneurial Studies,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.0702,Franchising and Franchise Operations,11-9199.00,"Managers, All Other"
+52.0702,Franchising and Franchise Operations,11-9199.01,Regulatory Affairs Managers
+52.0702,Franchising and Franchise Operations,11-9199.02,Compliance Managers
+52.0702,Franchising and Franchise Operations,11-9199.08,Loss Prevention Managers
+52.0702,Franchising and Franchise Operations,11-9199.09,Wind Energy Operations Managers
+52.0702,Franchising and Franchise Operations,11-9199.10,Wind Energy Development Managers
+52.0702,Franchising and Franchise Operations,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.0703,Small Business Administration/Management,11-9199.00,"Managers, All Other"
+52.0703,Small Business Administration/Management,11-9199.01,Regulatory Affairs Managers
+52.0703,Small Business Administration/Management,11-9199.02,Compliance Managers
+52.0703,Small Business Administration/Management,11-9199.08,Loss Prevention Managers
+52.0703,Small Business Administration/Management,11-9199.09,Wind Energy Operations Managers
+52.0703,Small Business Administration/Management,11-9199.10,Wind Energy Development Managers
+52.0703,Small Business Administration/Management,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.0704,Social Entrepreneurship,11-1011.00,Chief Executives
+52.0704,Social Entrepreneurship,11-1011.03,Chief Sustainability Officers
+52.0704,Social Entrepreneurship,11-1021.00,General and Operations Managers
+52.0704,Social Entrepreneurship,11-9199.00,"Managers, All Other"
+52.0704,Social Entrepreneurship,11-9199.01,Regulatory Affairs Managers
+52.0704,Social Entrepreneurship,11-9199.02,Compliance Managers
+52.0704,Social Entrepreneurship,11-9199.08,Loss Prevention Managers
+52.0704,Social Entrepreneurship,11-9199.09,Wind Energy Operations Managers
+52.0704,Social Entrepreneurship,11-9199.10,Wind Energy Development Managers
+52.0704,Social Entrepreneurship,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.0801,"Finance, General",11-1011.00,Chief Executives
+52.0801,"Finance, General",11-1011.03,Chief Sustainability Officers
+52.0801,"Finance, General",11-1021.00,General and Operations Managers
+52.0801,"Finance, General",11-3031.00,Financial Managers
+52.0801,"Finance, General",11-3031.01,Treasurers and Controllers
+52.0801,"Finance, General",11-3031.03,Investment Fund Managers
+52.0801,"Finance, General",13-1141.00,"Compensation, Benefits, and Job Analysis Specialists"
+52.0801,"Finance, General",13-2031.00,Budget Analysts
+52.0801,"Finance, General",13-2041.00,Credit Analysts
+52.0801,"Finance, General",13-2051.00,Financial and Investment Analysts
+52.0801,"Finance, General",13-2052.00,Personal Financial Advisors
+52.0801,"Finance, General",13-2054.00,Financial Risk Specialists
+52.0801,"Finance, General",13-2072.00,Loan Officers
+52.0801,"Finance, General",13-2099.00,"Financial Specialists, All Other"
+52.0801,"Finance, General",13-2099.01,Financial Quantitative Analysts
+52.0801,"Finance, General",13-2099.04,"Fraud Examiners, Investigators and Analysts"
+52.0803,Banking and Financial Support Services,13-2071.00,Credit Counselors
+52.0803,Banking and Financial Support Services,43-3011.00,Bill and Account Collectors
+52.0803,Banking and Financial Support Services,43-3071.00,Tellers
+52.0803,Banking and Financial Support Services,43-4041.00,"Credit Authorizers, Checkers, and Clerks"
+52.0803,Banking and Financial Support Services,43-4141.00,New Accounts Clerks
+52.0804,Financial Planning and Services,13-2052.00,Personal Financial Advisors
+52.0804,Financial Planning and Services,13-2071.00,Credit Counselors
+52.0804,Financial Planning and Services,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents"
+52.0806,International Finance,11-3031.00,Financial Managers
+52.0806,International Finance,11-3031.01,Treasurers and Controllers
+52.0806,International Finance,11-3031.03,Investment Fund Managers
+52.0806,International Finance,13-2051.00,Financial and Investment Analysts
+52.0806,International Finance,13-2054.00,Financial Risk Specialists
+52.0807,Investments and Securities,13-2051.00,Financial and Investment Analysts
+52.0807,Investments and Securities,13-2054.00,Financial Risk Specialists
+52.0807,Investments and Securities,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents"
+52.0808,Public Finance,11-3031.00,Financial Managers
+52.0808,Public Finance,11-3031.01,Treasurers and Controllers
+52.0808,Public Finance,11-3031.03,Investment Fund Managers
+52.0808,Public Finance,13-2031.00,Budget Analysts
+52.0808,Public Finance,13-2051.00,Financial and Investment Analysts
+52.0808,Public Finance,13-2054.00,Financial Risk Specialists
+52.0809,Credit Management,11-3031.00,Financial Managers
+52.0809,Credit Management,11-3031.01,Treasurers and Controllers
+52.0809,Credit Management,11-3031.03,Investment Fund Managers
+52.0809,Credit Management,13-2041.00,Credit Analysts
+52.0809,Credit Management,13-2071.00,Credit Counselors
+52.0809,Credit Management,13-2072.00,Loan Officers
+52.0810,Financial Risk Management,11-1021.00,General and Operations Managers
+52.0810,Financial Risk Management,11-3031.00,Financial Managers
+52.0810,Financial Risk Management,11-3031.01,Treasurers and Controllers
+52.0810,Financial Risk Management,11-3031.03,Investment Fund Managers
+52.0810,Financial Risk Management,13-2041.00,Credit Analysts
+52.0810,Financial Risk Management,13-2051.00,Financial and Investment Analysts
+52.0810,Financial Risk Management,13-2053.00,Insurance Underwriters
+52.0810,Financial Risk Management,13-2054.00,Financial Risk Specialists
+52.0899,"Finance and Financial Management Services, Other",11-3031.00,Financial Managers
+52.0899,"Finance and Financial Management Services, Other",11-3031.01,Treasurers and Controllers
+52.0899,"Finance and Financial Management Services, Other",11-3031.03,Investment Fund Managers
+52.0903,Tourism and Travel Services Management,11-9199.00,"Managers, All Other"
+52.0903,Tourism and Travel Services Management,11-9199.01,Regulatory Affairs Managers
+52.0903,Tourism and Travel Services Management,11-9199.02,Compliance Managers
+52.0903,Tourism and Travel Services Management,11-9199.08,Loss Prevention Managers
+52.0903,Tourism and Travel Services Management,11-9199.09,Wind Energy Operations Managers
+52.0903,Tourism and Travel Services Management,11-9199.10,Wind Energy Development Managers
+52.0903,Tourism and Travel Services Management,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.0904,Hotel/Motel Administration/Management,11-3013.00,Facilities Managers
+52.0904,Hotel/Motel Administration/Management,11-3013.01,Security Managers
+52.0904,Hotel/Motel Administration/Management,13-1199.00,"Business Operations Specialists, All Other"
+52.0904,Hotel/Motel Administration/Management,13-1199.04,Business Continuity Planners
+52.0904,Hotel/Motel Administration/Management,13-1199.05,Sustainability Specialists
+52.0904,Hotel/Motel Administration/Management,13-1199.06,Online Merchants
+52.0904,Hotel/Motel Administration/Management,13-1199.07,Security Management Specialists
+52.0999,"Hospitality Administration/Management, Other",11-9199.00,"Managers, All Other"
+52.0999,"Hospitality Administration/Management, Other",11-9199.01,Regulatory Affairs Managers
+52.0999,"Hospitality Administration/Management, Other",11-9199.02,Compliance Managers
+52.0999,"Hospitality Administration/Management, Other",11-9199.08,Loss Prevention Managers
+52.0999,"Hospitality Administration/Management, Other",11-9199.09,Wind Energy Operations Managers
+52.0999,"Hospitality Administration/Management, Other",11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+52.1001,"Human Resources Management/Personnel Administration, General",11-3111.00,Compensation and Benefits Managers
+52.1001,"Human Resources Management/Personnel Administration, General",11-3121.00,Human Resources Managers
+52.1001,"Human Resources Management/Personnel Administration, General",11-3131.00,Training and Development Managers
+52.1001,"Human Resources Management/Personnel Administration, General",13-1041.00,Compliance Officers
+52.1001,"Human Resources Management/Personnel Administration, General",13-1041.01,Environmental Compliance Inspectors
+52.1001,"Human Resources Management/Personnel Administration, General",13-1041.03,Equal Opportunity Representatives and Officers
+52.1001,"Human Resources Management/Personnel Administration, General",13-1041.04,Government Property Inspectors and Investigators
+52.1001,"Human Resources Management/Personnel Administration, General",13-1041.06,Coroners
+52.1001,"Human Resources Management/Personnel Administration, General",13-1041.07,Regulatory Affairs Specialists
+52.1001,"Human Resources Management/Personnel Administration, General",13-1041.08,Customs Brokers
+52.1001,"Human Resources Management/Personnel Administration, General",13-1071.00,Human Resources Specialists
+52.1001,"Human Resources Management/Personnel Administration, General",13-1075.00,Labor Relations Specialists
+52.1001,"Human Resources Management/Personnel Administration, General",13-1141.00,"Compensation, Benefits, and Job Analysis Specialists"
+52.1001,"Human Resources Management/Personnel Administration, General",13-1151.00,Training and Development Specialists
+52.1001,"Human Resources Management/Personnel Administration, General",43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping"
+52.1002,Labor and Industrial Relations,11-3111.00,Compensation and Benefits Managers
+52.1002,Labor and Industrial Relations,11-3121.00,Human Resources Managers
+52.1002,Labor and Industrial Relations,13-1041.00,Compliance Officers
+52.1002,Labor and Industrial Relations,13-1041.01,Environmental Compliance Inspectors
+52.1002,Labor and Industrial Relations,13-1041.03,Equal Opportunity Representatives and Officers
+52.1002,Labor and Industrial Relations,13-1041.04,Government Property Inspectors and Investigators
+52.1002,Labor and Industrial Relations,13-1041.06,Coroners
+52.1002,Labor and Industrial Relations,13-1041.07,Regulatory Affairs Specialists
+52.1002,Labor and Industrial Relations,13-1041.08,Customs Brokers
+52.1002,Labor and Industrial Relations,13-1075.00,Labor Relations Specialists
+52.1003,Organizational Behavior Studies,11-3111.00,Compensation and Benefits Managers
+52.1003,Organizational Behavior Studies,11-3121.00,Human Resources Managers
+52.1003,Organizational Behavior Studies,11-3131.00,Training and Development Managers
+52.1003,Organizational Behavior Studies,13-1071.00,Human Resources Specialists
+52.1004,Labor Studies,11-3121.00,Human Resources Managers
+52.1004,Labor Studies,13-1075.00,Labor Relations Specialists
+52.1005,Human Resources Development,13-1151.00,Training and Development Specialists
+52.1006,Executive/Career Coaching,11-3121.00,Human Resources Managers
+52.1006,Executive/Career Coaching,11-3131.00,Training and Development Managers
+52.1006,Executive/Career Coaching,13-1071.00,Human Resources Specialists
+52.1006,Executive/Career Coaching,13-1151.00,Training and Development Specialists
+52.1099,"Human Resources Management and Services, Other",13-1071.00,Human Resources Specialists
+52.1099,"Human Resources Management and Services, Other",43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping"
+52.1101,International Business/Trade/Commerce,11-1011.00,Chief Executives
+52.1101,International Business/Trade/Commerce,11-1011.03,Chief Sustainability Officers
+52.1101,International Business/Trade/Commerce,11-1021.00,General and Operations Managers
+52.1101,International Business/Trade/Commerce,13-1199.00,"Business Operations Specialists, All Other"
+52.1101,International Business/Trade/Commerce,13-1199.04,Business Continuity Planners
+52.1101,International Business/Trade/Commerce,13-1199.05,Sustainability Specialists
+52.1101,International Business/Trade/Commerce,13-1199.06,Online Merchants
+52.1101,International Business/Trade/Commerce,13-1199.07,Security Management Specialists
+52.1201,"Management Information Systems, General",11-3021.00,Computer and Information Systems Managers
+52.1201,"Management Information Systems, General",15-1243.00,Database Architects
+52.1201,"Management Information Systems, General",15-1243.01,Data Warehousing Specialists
+52.1201,"Management Information Systems, General",15-1251.00,Computer Programmers
+52.1206,Information Resources Management,11-3021.00,Computer and Information Systems Managers
+52.1207,Knowledge Management,11-3021.00,Computer and Information Systems Managers
+52.1299,"Management Information Systems and Services, Other",11-3021.00,Computer and Information Systems Managers
+52.1301,Management Science,11-1011.00,Chief Executives
+52.1301,Management Science,11-1011.03,Chief Sustainability Officers
+52.1301,Management Science,11-1021.00,General and Operations Managers
+52.1301,Management Science,13-1111.00,Management Analysts
+52.1301,Management Science,15-2031.00,Operations Research Analysts
+52.1301,Management Science,15-2051.00,Data Scientists
+52.1301,Management Science,15-2051.01,Business Intelligence Analysts
+52.1301,Management Science,15-2051.02,Clinical Data Managers
+52.1302,Business Statistics,15-2041.00,Statisticians
+52.1302,Business Statistics,15-2041.01,Biostatisticians
+52.1302,Business Statistics,15-2051.00,Data Scientists
+52.1302,Business Statistics,15-2051.01,Business Intelligence Analysts
+52.1302,Business Statistics,15-2051.02,Clinical Data Managers
+52.1304,Actuarial Science,13-2053.00,Insurance Underwriters
+52.1304,Actuarial Science,13-2054.00,Financial Risk Specialists
+52.1304,Actuarial Science,15-2011.00,Actuaries
+52.1401,"Marketing/Marketing Management, General",11-2021.00,Marketing Managers
+52.1401,"Marketing/Marketing Management, General",11-2022.00,Sales Managers
+52.1401,"Marketing/Marketing Management, General",13-1161.00,Market Research Analysts and Marketing Specialists
+52.1401,"Marketing/Marketing Management, General",13-1161.01,Search Marketing Strategists
+52.1402,Marketing Research,11-2021.00,Marketing Managers
+52.1402,Marketing Research,13-1161.00,Market Research Analysts and Marketing Specialists
+52.1402,Marketing Research,13-1161.01,Search Marketing Strategists
+52.1403,International Marketing,11-2021.00,Marketing Managers
+52.1403,International Marketing,13-1161.00,Market Research Analysts and Marketing Specialists
+52.1403,International Marketing,13-1161.01,Search Marketing Strategists
+52.1404,Digital Marketing,11-2021.00,Marketing Managers
+52.1404,Digital Marketing,13-1161.00,Market Research Analysts and Marketing Specialists
+52.1404,Digital Marketing,13-1161.01,Search Marketing Strategists
+52.1404,Digital Marketing,15-1255.00,Web and Digital Interface Designers
+52.1404,Digital Marketing,15-1255.01,Video Game Designers
+52.1499,"Marketing, Other",11-2021.00,Marketing Managers
+52.1499,"Marketing, Other",13-1161.00,Market Research Analysts and Marketing Specialists
+52.1499,"Marketing, Other",13-1161.01,Search Marketing Strategists
+52.1601,Taxation,13-2011.00,Accountants and Auditors
+52.1601,Taxation,13-2061.00,Financial Examiners
+52.1601,Taxation,13-2081.00,"Tax Examiners and Collectors, and Revenue Agents"
+52.1601,Taxation,13-2082.00,Tax Preparers
+52.1701,Insurance,11-3111.00,Compensation and Benefits Managers
+52.1701,Insurance,13-1141.00,"Compensation, Benefits, and Job Analysis Specialists"
+52.1701,Insurance,13-2053.00,Insurance Underwriters
+52.1801,"Sales, Distribution, and Marketing Operations, General",41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products"
+52.1803,Retailing and Retail Operations,41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel"
+52.1804,Selling Skills and Sales Operations,41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel"
+52.1899,"General Merchandising, Sales, and Related Marketing Operations, Other",41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products"
+52.1902,Fashion Merchandising,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products"
+52.1904,Apparel and Accessories Marketing Operations,13-1161.00,Market Research Analysts and Marketing Specialists
+52.1904,Apparel and Accessories Marketing Operations,13-1161.01,Search Marketing Strategists
+52.1904,Apparel and Accessories Marketing Operations,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products"
+52.1905,Tourism and Travel Services Marketing Operations,13-1161.00,Market Research Analysts and Marketing Specialists
+52.1905,Tourism and Travel Services Marketing Operations,13-1161.01,Search Marketing Strategists
+52.1906,Tourism Promotion Operations,13-1161.00,Market Research Analysts and Marketing Specialists
+52.1906,Tourism Promotion Operations,13-1161.01,Search Marketing Strategists
+52.1907,Vehicle and Vehicle Parts and Accessories Marketing Operations,13-1161.00,Market Research Analysts and Marketing Specialists
+52.1907,Vehicle and Vehicle Parts and Accessories Marketing Operations,13-1161.01,Search Marketing Strategists
+52.1908,Business and Personal/Financial Services Marketing Operations,13-1161.00,Market Research Analysts and Marketing Specialists
+52.1908,Business and Personal/Financial Services Marketing Operations,13-1161.01,Search Marketing Strategists
+52.1908,Business and Personal/Financial Services Marketing Operations,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents"
+52.1909,Special Products Marketing Operations,13-1161.00,Market Research Analysts and Marketing Specialists
+52.1909,Special Products Marketing Operations,13-1161.01,Search Marketing Strategists
+52.1909,Special Products Marketing Operations,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products"
+52.1910,Hospitality and Recreation Marketing Operations,11-2021.00,Marketing Managers
+52.1910,Hospitality and Recreation Marketing Operations,13-1161.00,Market Research Analysts and Marketing Specialists
+52.1910,Hospitality and Recreation Marketing Operations,13-1161.01,Search Marketing Strategists
+52.2002,Construction Project Management,13-1082.00,Project Management Specialists
+52.2101,Telecommunications Management,11-3021.00,Computer and Information Systems Managers
+52.2101,Telecommunications Management,11-9199.00,"Managers, All Other"
+52.2101,Telecommunications Management,11-9199.01,Regulatory Affairs Managers
+52.2101,Telecommunications Management,11-9199.02,Compliance Managers
+52.2101,Telecommunications Management,11-9199.08,Loss Prevention Managers
+52.2101,Telecommunications Management,11-9199.09,Wind Energy Operations Managers
+52.2101,Telecommunications Management,11-9199.10,Wind Energy Development Managers
+54.0101,"History, General",11-9199.00,"Managers, All Other"
+54.0101,"History, General",11-9199.01,Regulatory Affairs Managers
+54.0101,"History, General",11-9199.02,Compliance Managers
+54.0101,"History, General",11-9199.09,Wind Energy Operations Managers
+54.0101,"History, General",11-9199.10,Wind Energy Development Managers
+54.0101,"History, General",11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+54.0102,American History (United States),11-9199.00,"Managers, All Other"
+54.0102,American History (United States),11-9199.01,Regulatory Affairs Managers
+54.0102,American History (United States),11-9199.02,Compliance Managers
+54.0102,American History (United States),11-9199.09,Wind Energy Operations Managers
+54.0102,American History (United States),11-9199.10,Wind Energy Development Managers
+54.0102,American History (United States),11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+54.0103,European History,11-9199.00,"Managers, All Other"
+54.0103,European History,11-9199.01,Regulatory Affairs Managers
+54.0103,European History,11-9199.02,Compliance Managers
+54.0103,European History,11-9199.09,Wind Energy Operations Managers
+54.0103,European History,11-9199.10,Wind Energy Development Managers
+54.0103,European History,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+54.0104,History and Philosophy of Science and Technology,11-9199.00,"Managers, All Other"
+54.0104,History and Philosophy of Science and Technology,11-9199.01,Regulatory Affairs Managers
+54.0104,History and Philosophy of Science and Technology,11-9199.02,Compliance Managers
+54.0104,History and Philosophy of Science and Technology,11-9199.09,Wind Energy Operations Managers
+54.0104,History and Philosophy of Science and Technology,11-9199.10,Wind Energy Development Managers
+54.0104,History and Philosophy of Science and Technology,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+54.0105,Public/Applied History,11-9199.00,"Managers, All Other"
+54.0105,Public/Applied History,11-9199.01,Regulatory Affairs Managers
+54.0105,Public/Applied History,11-9199.02,Compliance Managers
+54.0105,Public/Applied History,11-9199.08,Loss Prevention Managers
+54.0105,Public/Applied History,11-9199.09,Wind Energy Operations Managers
+54.0105,Public/Applied History,11-9199.10,Wind Energy Development Managers
+54.0105,Public/Applied History,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+54.0106,Asian History,11-9199.00,"Managers, All Other"
+54.0106,Asian History,11-9199.01,Regulatory Affairs Managers
+54.0106,Asian History,11-9199.02,Compliance Managers
+54.0106,Asian History,11-9199.09,Wind Energy Operations Managers
+54.0106,Asian History,11-9199.10,Wind Energy Development Managers
+54.0106,Asian History,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+54.0107,Canadian History,11-9199.00,"Managers, All Other"
+54.0107,Canadian History,11-9199.01,Regulatory Affairs Managers
+54.0107,Canadian History,11-9199.02,Compliance Managers
+54.0107,Canadian History,11-9199.09,Wind Energy Operations Managers
+54.0107,Canadian History,11-9199.10,Wind Energy Development Managers
+54.0107,Canadian History,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+54.0108,Military History,11-9199.00,"Managers, All Other"
+54.0108,Military History,11-9199.01,Regulatory Affairs Managers
+54.0108,Military History,11-9199.02,Compliance Managers
+54.0108,Military History,11-9199.09,Wind Energy Operations Managers
+54.0108,Military History,11-9199.10,Wind Energy Development Managers
+54.0108,Military History,11-9199.11,Brownfield Redevelopment Specialists and Site Managers
+54.0199,"History, Other",11-9199.00,"Managers, All Other"
+54.0199,"History, Other",11-9199.01,Regulatory Affairs Managers
+54.0199,"History, Other",11-9199.02,Compliance Managers

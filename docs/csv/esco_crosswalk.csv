@@ -1,0 +1,571 @@
+esco_uri,esco_occupation,onet_soc_code,onet_occupation,relation_type
+http://data.europa.eu/esco/occupation/5c5b153e-4bf8-4f3d-973d-12fabf306d12,secretary general,11-1011.00,Chief Executives,closeMatch
+http://data.europa.eu/esco/occupation/6c3fd65e-2d24-47d8-bc22-9e93512bdcc2,chief executive officer,11-1011.00,Chief Executives,exactMatch
+http://data.europa.eu/esco/occupation/c64a6e4e-5b38-4f93-b26d-aded817aeaf3,chief operating officer,11-1011.00,Chief Executives,broadMatch
+http://data.europa.eu/esco/occupation/4be4ea31-1211-4f0c-82bb-f6fe10791f4d,airport chief executive,11-1011.00,Chief Executives,broadMatch
+http://data.europa.eu/esco/occupation/73b10c97-b003-45dc-a36d-c1d585c04be1,social entrepreneur,11-1011.00,Chief Executives,broadMatch
+http://data.europa.eu/esco/occupation/1313aeea-63a9-4b4d-82d1-dbe00ff9ed10,corporate social responsibility manager,11-1011.03,Chief Sustainability Officers,exactMatch
+http://data.europa.eu/esco/occupation/2cf2b905-3308-4b5d-8e8d-633fc7a3f3ce,sustainability manager,11-1011.03,Chief Sustainability Officers,closeMatch
+http://data.europa.eu/esco/occupation/59883630-45f9-40e7-9732-9e5ff9758d2b,environmental programme coordinator,11-1011.03,Chief Sustainability Officers,closeMatch
+http://data.europa.eu/esco/occupation/a7358961-46d4-4715-ac1e-6148fd042510,environmental expert,11-1011.03,Chief Sustainability Officers,closeMatch
+http://data.europa.eu/esco/occupation/c6bd511a-d966-4df9-a48e-4f800354f268,operations manager,11-1021.00,General and Operations Managers,broadMatch
+http://data.europa.eu/esco/occupation/24d39e12-e104-49d3-8224-8b7a5f9b99d1,library manager,11-1021.00,General and Operations Managers,broadMatch
+http://data.europa.eu/esco/occupation/544cd9cf-e2ee-4ac0-8a02-7147af6b97d7,business manager,11-1021.00,General and Operations Managers,broadMatch
+http://data.europa.eu/esco/occupation/0752ed49-03e7-4d75-8314-a051b3771a1d,public administration manager,11-1021.00,General and Operations Managers,closeMatch
+http://data.europa.eu/esco/occupation/c64a6e4e-5b38-4f93-b26d-aded817aeaf3,chief operating officer,11-1021.00,General and Operations Managers,exactMatch
+http://data.europa.eu/esco/occupation/fc35b7ca-ecec-40d7-91b5-5065f662d955,airport director,11-1021.00,General and Operations Managers,broadMatch
+http://data.europa.eu/esco/occupation/4f49df98-98b8-4a9e-98ad-9c5557817eba,strategic planning manager,11-1021.00,General and Operations Managers,broadMatch
+http://data.europa.eu/esco/occupation/518348e6-0095-4f37-ad46-5ef1b8b5ee2f,textile operations manager,11-1021.00,General and Operations Managers,broadMatch
+http://data.europa.eu/esco/occupation/6ce3c372-408b-4c46-86d8-ad6b9255d686,tourism product manager,11-1021.00,General and Operations Managers,broadMatch
+http://data.europa.eu/esco/occupation/b633af32-c8c0-4481-9971-7932ea4b16b5,wood factory manager,11-1021.00,General and Operations Managers,broadMatch
+http://data.europa.eu/esco/occupation/73c3f018-71ce-4dc1-abdd-14cea7873717,senator,11-1031.00,Legislators,broadMatch
+http://data.europa.eu/esco/occupation/5bca96fd-4203-400b-be58-9e9b50bc98da,member of parliament,11-1031.00,Legislators,broadMatch
+http://data.europa.eu/esco/occupation/7226c10f-701b-4711-8843-140aace12c6f,city councillor,11-1031.00,Legislators,broadMatch
+http://data.europa.eu/esco/occupation/6cee3765-2b3b-48b0-af2b-1eb512d071fd,mayor,11-1031.00,Legislators,broadMatch
+http://data.europa.eu/esco/occupation/d63789ac-74b5-40e3-b890-685513c38e12,governor,11-1031.00,Legislators,broadMatch
+http://data.europa.eu/esco/occupation/404a50e9-61ce-448d-a695-bbfc697a0727,government minister,11-1031.00,Legislators,closeMatch
+http://data.europa.eu/esco/occupation/0ee67d5e-8de9-48f0-97c5-ba23d486b1e9,secretary of state,11-1031.00,Legislators,closeMatch
+http://data.europa.eu/esco/isco/C1111,Legislators,11-1031.00,Legislators,exactISCO
+http://data.europa.eu/esco/occupation/0ddbf393-38f1-4c22-b14c-fe775008f321,chief marketing officer,11-2021.00,Marketing Managers,closeMatch
+http://data.europa.eu/esco/occupation/6fcf4638-e7c7-4978-9302-9a7b63a3d57c,marketing manager,11-2021.00,Marketing Managers,exactMatch
+http://data.europa.eu/esco/occupation/dc97adbe-f807-4ad8-8f3c-c24b3416cdef,digital marketing manager,11-2021.00,Marketing Managers,closeMatch
+http://data.europa.eu/esco/occupation/01bcac9f-7881-4664-bd63-dea700e3b117,clothing development manager,11-2021.00,Marketing Managers,broadMatch
+http://data.europa.eu/esco/occupation/4ae470fc-bcf8-4704-abd5-e086ebb1552c,membership manager,11-2021.00,Marketing Managers,broadMatch
+http://data.europa.eu/esco/occupation/a7594892-ff23-4e2a-aedf-2f967ebca15c,sales manager,11-2022.00,Sales Managers,exactMatch
+http://data.europa.eu/esco/occupation/3a4c4e33-ee34-4abe-ba5c-26f9037d292f,trade regional manager,11-2022.00,Sales Managers,broadMatch
+http://data.europa.eu/esco/occupation/d954fd71-0e2f-4cf9-85f0-c040fa6cbda9,promotion manager,11-2022.00,Sales Managers,closeMatch
+http://data.europa.eu/esco/occupation/1dd7c3cb-2d58-4dad-ae15-c9081174ab7e,online sales channel manager,11-2022.00,Sales Managers,closeMatch
+http://data.europa.eu/esco/occupation/2eac08c2-a81a-46fc-8d75-eb0e0f3e0f6d,sales account manager,11-2022.00,Sales Managers,closeMatch
+http://data.europa.eu/esco/occupation/04b52c04-0620-4558-8f89-e252de2963ff,auction house manager,11-2022.00,Sales Managers,broadMatch
+http://data.europa.eu/esco/occupation/dab60fc6-c16e-4de7-b969-b323784f5a49,category manager,11-2022.00,Sales Managers,broadMatch
+http://data.europa.eu/esco/occupation/1663e9d9-857b-4efa-9ab6-886c7fc763f6,motor vehicle aftersales manager,11-2022.00,Sales Managers,broadMatch
+http://data.europa.eu/esco/occupation/3530b443-d2bf-4741-b771-12c77e7c6232,movie distributor,11-2022.00,Sales Managers,broadMatch
+http://data.europa.eu/esco/occupation/680831bb-64fc-4fc8-ae58-c450327d9700,manufacturing facility manager,11-3013.00,Facilities Managers,broadMatch
+http://data.europa.eu/esco/occupation/0f5b4653-50b2-413a-826d-39d447480c21,real estate manager,11-3013.00,Facilities Managers,closeMatch
+http://data.europa.eu/esco/occupation/b42c5ed4-c6e4-4694-934f-96127719cc43,facilities manager,11-3013.00,Facilities Managers,exactMatch
+http://data.europa.eu/esco/occupation/ebb4061a-906f-45fe-b4c0-a871c11f6fab,hospitality establishment security officer,11-3013.01,Security Managers,broadMatch
+http://data.europa.eu/esco/occupation/37442765-f7bb-4ccd-9de1-4790296f3d37,security guard supervisor,11-3013.01,Security Managers,closeMatch
+http://data.europa.eu/esco/occupation/e9507d34-c70f-474f-a4a3-d2cbfe50f6e9,security manager,11-3013.01,Security Managers,exactMatch
+http://data.europa.eu/esco/occupation/44ec4c04-c2d4-4b92-bb27-e56f5b096d97,airside safety manager,11-3013.01,Security Managers,broadMatch
+http://data.europa.eu/esco/occupation/7b1b5da8-573a-49bb-a38e-68725a949f4f,chief technology officer,11-3021.00,Computer and Information Systems Managers,closeMatch
+http://data.europa.eu/esco/occupation/82f90e87-de92-4678-adae-61d3e5f7e1e4,chief information officer,11-3021.00,Computer and Information Systems Managers,closeMatch
+http://data.europa.eu/esco/occupation/7754d570-9519-48c2-b1c9-8e165f8bca0f,ICT security manager,11-3021.00,Computer and Information Systems Managers,broadMatch
+http://data.europa.eu/esco/occupation/f0ca39a8-1e30-487c-95f9-ef2d5e734adc,ICT operations manager,11-3021.00,Computer and Information Systems Managers,closeMatch
+http://data.europa.eu/esco/occupation/591c5063-69ce-4551-ba60-e2304111130f,aviation data communications manager,11-3021.00,Computer and Information Systems Managers,broadMatch
+http://data.europa.eu/esco/occupation/b680251e-b3c7-4029-9849-66a95081801c,bank treasurer,11-3031.00,Financial Managers,broadMatch
+http://data.europa.eu/esco/isco/C1211,Finance managers,11-3031.00,Financial Managers,exactISCO
+http://data.europa.eu/esco/occupation/3e1a2f3c-20d6-4d33-aa6f-63cd2a32698d,corporate treasurer,11-3031.00,Financial Managers,closeMatch
+http://data.europa.eu/esco/occupation/30f3ea93-882a-4525-841c-1d5b4b64076f,financial manager,11-3031.00,Financial Managers,closeMatch
+http://data.europa.eu/esco/occupation/754ce08f-b4d9-4b9c-b9d2-06f15258a3ce,bank manager,11-3031.00,Financial Managers,broadMatch
+http://data.europa.eu/esco/occupation/c530b0ee-46f8-40fb-818c-d9b44b891cb9,banking products manager,11-3031.00,Financial Managers,broadMatch
+http://data.europa.eu/esco/occupation/d0e85fe6-78e3-4218-b21a-99b75438b775,brokerage firm director,11-3031.00,Financial Managers,broadMatch
+http://data.europa.eu/esco/occupation/ceda53cd-3f1f-425b-bd1b-c4fa17254680,pension scheme manager,11-3031.00,Financial Managers,broadMatch
+http://data.europa.eu/esco/occupation/30f3ea93-882a-4525-841c-1d5b4b64076f,financial manager,11-3031.01,Treasurers and Controllers,narrowMatch
+http://data.europa.eu/esco/occupation/78db356f-a96a-4456-ab29-2de62e52f830,public finance accountant,11-3031.01,Treasurers and Controllers,broadMatch
+http://data.europa.eu/esco/occupation/b680251e-b3c7-4029-9849-66a95081801c,bank treasurer,11-3031.01,Treasurers and Controllers,broadMatch
+http://data.europa.eu/esco/occupation/5e5b1b61-1351-4d3b-a293-deb3661715dd,financial controller,11-3031.01,Treasurers and Controllers,closeMatch
+http://data.europa.eu/esco/occupation/3e1a2f3c-20d6-4d33-aa6f-63cd2a32698d,corporate treasurer,11-3031.01,Treasurers and Controllers,exactMatch
+http://data.europa.eu/esco/occupation/b95bdbed-1e7e-482a-aa73-7bdbb3e36358,investment fund manager,11-3031.03,Investment Fund Managers,exactMatch
+http://data.europa.eu/esco/occupation/b7f47c25-bdf3-42fa-a68e-ad32754b2dba,investment analyst,11-3031.03,Investment Fund Managers,closeMatch
+http://data.europa.eu/esco/occupation/c9839843-6cac-4564-8aa7-de4a5b9b62e1,mutual fund broker,11-3031.03,Investment Fund Managers,closeMatch
+http://data.europa.eu/esco/occupation/e20eee17-4876-4f21-a0cb-5d7f40c63cd8,asset manager,11-3031.03,Investment Fund Managers,closeMatch
+http://data.europa.eu/esco/occupation/0ecedad1-1144-45ff-83db-a3c4db393036,investment manager,11-3031.03,Investment Fund Managers,closeMatch
+http://data.europa.eu/esco/occupation/659b0ffd-337c-4a1f-82e3-2730812279de,venture capitalist,11-3031.03,Investment Fund Managers,broadMatch
+http://data.europa.eu/esco/occupation/f605bcd2-90b6-45a0-a558-d05016d68a77,human resources manager,11-3111.00,Compensation and Benefits Managers,narrowMatch
+http://data.europa.eu/esco/occupation/9f12704c-5e6c-47b0-a866-3b92663e6a4b,resource manager,11-3121.00,Human Resources Managers,narrowMatch
+http://data.europa.eu/esco/occupation/d3e32e5e-7f24-48e3-b939-e4f800eb62fb,human resources officer,11-3121.00,Human Resources Managers,closeMatch
+http://data.europa.eu/esco/occupation/f605bcd2-90b6-45a0-a558-d05016d68a77,human resources manager,11-3121.00,Human Resources Managers,exactMatch
+http://data.europa.eu/esco/occupation/a14e96a7-6c4d-4d69-8c6f-7ccadf77bac5,corporate training manager,11-3131.00,Training and Development Managers,exactMatch
+http://data.europa.eu/esco/occupation/0ba06640-e0ac-4911-9e43-289a8e41651e,corporate trainer,11-3131.00,Training and Development Managers,closeMatch
+http://data.europa.eu/esco/occupation/190ec9a5-938c-45a5-bd9c-c12b1af33353,ambassador,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/93dfef83-579c-4bef-b0ba-d41ee9cbda85,animal facility manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/01bcac9f-7881-4664-bd63-dea700e3b117,clothing development manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/3afd6af4-0c34-4311-ad73-65adc2571f0c,clothing operations manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/a8d05b64-f60b-4dd9-91c2-e2e63d82f2f5,consul,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/2c9939ef-ebab-4111-8f27-605ae8782791,contract manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/94e0bedd-e56e-42be-a5a4-b74a260f437c,department manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/eea2b5c6-48d1-4612-957e-585783b3c7bb,elderly home manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/a7d6a377-3d3b-41cf-9301-f4a0a7ad3d96,food production manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/aeb7c6bd-22c9-43c2-8551-a1cc2560584f,forecast manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/62001bb7-4611-4b61-903e-d98589c0821a,games development manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/76a1a76c-b014-4600-8901-56cb936de7ed,ICT auditor manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/57b459d4-655c-4053-b189-3c249ce33faf,ICT business development manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/e8bbc7fd-cfa2-406f-a664-57e5024cfbc5,ICT vendor relationship manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/107d21c6-973b-411c-89fd-69da48d29ada,mine manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/df66a6e6-2130-4932-8aaf-263dafa569fa,mine production manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/e5a63940-57d3-4065-8713-74b4e2c93063,product and services manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/9f508305-80ce-4111-8722-f2c9b4a44890,product manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/1da55a33-09b3-4ac7-818e-2a0fea68cecc,publishing rights manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/b156960c-8508-4067-908d-f167847c55b1,quarry manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/b39a74a2-37fe-4fdc-ba8e-5bbbbdce2d89,railway station manager,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/bf89925d-00a1-4f94-ab3b-2148c887af33,retail entrepreneur,11-9199.00,"Managers, All Other",broadMatch
+http://data.europa.eu/esco/occupation/779d13be-60b4-48f3-a339-fe483be96c7f,regulatory affairs manager,11-9199.01,Regulatory Affairs Managers,exactMatch
+http://data.europa.eu/esco/occupation/779d13be-60b4-48f3-a339-fe483be96c7f,regulatory affairs manager,11-9199.02,Compliance Managers,closeMatch
+http://data.europa.eu/esco/occupation/7a3996d8-b90d-4b81-bd5e-e37f005b2683,director of compliance and information security in gambling,11-9199.02,Compliance Managers,broadMatch
+http://data.europa.eu/esco/occupation/8b828b9f-e41a-48d1-9d35-2c4378279a79,pipeline compliance coordinator,11-9199.02,Compliance Managers,broadMatch
+http://data.europa.eu/esco/occupation/e9507d34-c70f-474f-a4a3-d2cbfe50f6e9,security manager,11-9199.08,Loss Prevention Managers,closeMatch
+http://data.europa.eu/esco/occupation/c66b4569-09aa-4d8d-93d9-ac9b9176655d,security consultant,11-9199.08,Loss Prevention Managers,closeMatch
+http://data.europa.eu/esco/occupation/cb446db8-e8b3-418c-a21c-2d10faea42a5,power plant manager,11-9199.09,Wind Energy Operations Managers,narrowMatch
+http://data.europa.eu/esco/occupation/cb446db8-e8b3-418c-a21c-2d10faea42a5,power plant manager,11-9199.10,Wind Energy Development Managers,narrowMatch
+http://data.europa.eu/esco/occupation/a950e88b-cb5e-4a7d-8a94-3f9460b487d7,compliance engineer,13-1041.00,Compliance Officers,closeMatch
+http://data.europa.eu/esco/occupation/39c89133-bd2a-45db-b3eb-529b94daeeaf,licensing officer,13-1041.00,Compliance Officers,exactMatch
+http://data.europa.eu/esco/occupation/a092cb70-f3e3-4224-98a3-b97c0114de77,environmental health inspector,13-1041.01,Environmental Compliance Inspectors,exactMatch
+http://data.europa.eu/esco/occupation/e8461d2e-3d75-477c-93a2-ea8d342bb55b,environmental technician,13-1041.01,Environmental Compliance Inspectors,closeMatch
+http://data.europa.eu/esco/occupation/de0856fe-21fa-46d6-88ee-f99d3b4946bc,hazardous waste inspector,13-1041.01,Environmental Compliance Inspectors,closeMatch
+http://data.europa.eu/esco/occupation/b3867d0a-e902-4d88-b0c2-3e0d2cf35c83,hazardous materials inspector,13-1041.01,Environmental Compliance Inspectors,closeMatch
+http://data.europa.eu/esco/occupation/a41acf2b-fb87-496f-aec3-7c5fdc5e9211,industrial waste inspector,13-1041.01,Environmental Compliance Inspectors,closeMatch
+http://data.europa.eu/esco/occupation/59883630-45f9-40e7-9732-9e5ff9758d2b,environmental programme coordinator,13-1041.01,Environmental Compliance Inspectors,closeMatch
+http://data.europa.eu/esco/occupation/febd4100-9a9b-46a0-b964-8623d79d0f32,air pollution analyst,13-1041.01,Environmental Compliance Inspectors,closeMatch
+http://data.europa.eu/esco/occupation/7af81505-6681-49b5-b65e-401884a71f1f,groundwater monitoring technician,13-1041.01,Environmental Compliance Inspectors,closeMatch
+http://data.europa.eu/esco/occupation/949ab84f-5d76-4139-a568-45691b7ebc53,equality and inclusion manager,13-1041.03,Equal Opportunity Representatives and Officers,closeMatch
+http://data.europa.eu/esco/occupation/f0e479d9-7afd-40b1-b60f-b68c400c15fb,building inspector,13-1041.04,Government Property Inspectors and Investigators,narrowMatch
+http://data.europa.eu/esco/occupation/afc5a0f4-42e5-4bfb-910c-2b54b44f99c5,property appraiser,13-1041.04,Government Property Inspectors and Investigators,closeMatch
+http://data.europa.eu/esco/occupation/c6c48286-2037-47e3-a132-b745dce858e2,coroner,13-1041.06,Coroners,exactMatch
+http://data.europa.eu/esco/occupation/779d13be-60b4-48f3-a339-fe483be96c7f,regulatory affairs manager,13-1041.07,Regulatory Affairs Specialists,closeMatch
+http://data.europa.eu/esco/occupation/61b859ed-24d8-48cf-9c1b-67d7a6c62bb5,import export specialist,13-1041.08,Customs Brokers,exactMatch
+http://data.europa.eu/esco/occupation/dc6c0b28-adf7-4558-a987-2ef1506ef2d1,import export specialist in china and other glassware,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/b53209fa-ba54-4a7a-b71c-bcc8014053ec,"import export specialist in machinery, industrial equipment, ships and aircraft",13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/b789dae6-6c77-4f46-9253-098c424c92f2,"import export specialist in  fish, crustaceans and molluscs",13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/916d989e-0c5b-4c35-8d43-62ba65bebd30,import export specialist in agricultural machinery and equipment,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/322635c9-3d93-4280-a359-0b693df21e93,"import export specialist in agricultural raw materials, seeds and animal feeds",13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/3d2637f9-e56a-4769-b3a9-e413f95c20db,import export specialist in beverages,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/e95ea9ec-3ac6-4a2d-a3cc-f9e8829cf15e,import export specialist in chemical products,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/aa8fdeff-ab03-4b99-bdba-2f7a1a5c8946,import export specialist in clothing and footwear,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/f3d2074e-3f44-45b0-b896-5ee5629a23c1,"import export specialist in coffee, tea, cocoa and spices",13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/83b30677-6468-4a04-b20c-15daf6bc8fb5,"import export specialist in computers, peripheral equipment and software",13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/f738f568-b4ff-4f23-acb7-5f99d9a3b393,import export specialist in dairy products and edible oils,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/e763dfa6-924d-493b-892a-6435e0cffe70,import export specialist in electrical household appliances,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/d694b54f-208a-4154-9fe1-d3d335992467,import export specialist in electronic and telecommunications equipment,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/3f2e63fb-dc50-4370-9f6a-85ddc338dcde,import export specialist in flowers and plants,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/39b4e367-94b5-49fe-bcd7-4b116865ca59,import export specialist in fruit and vegetables,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/99d97310-29ea-443e-96a1-892c8d86ce54,"import export specialist in furniture, carpets and lighting equipment",13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/3ae7c42b-7929-402f-bcbc-882b8679abf4,"import export specialist in hardware, plumbing and heating equipment",13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/f97dedb0-da68-4fc3-8bcc-3f4025ccacd3,"import export specialist in hides, skins and leather products",13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/64421dde-df97-4c42-a25a-b3bc55b39ad6,import export specialist in household goods,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/8099a96a-753b-49fc-a36a-d70b8aa9fdcf,import export specialist in live animals,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/ef937393-3382-438d-b570-399d44b5a41c,import export specialist in machine tools,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/33cd8ff4-62f2-4a3f-b053-6e009ecef6da,import export specialist in meat and meat products,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/e7117cdc-ee3d-45b0-9680-6b3a60c7c9b3,import export specialist in metals and metal ores,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/ba1e5427-46e0-4b6c-b196-5312d136dd3b,"import export specialist in mining, construction, civil engineering machinery",13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/621b7aa1-b678-49ee-8caa-91b496f8bc5b,import export specialist in office furniture,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/c143d51a-5267-41a8-a73b-9022cf74c495,import export specialist in office machinery and equipment,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/ddac39cf-5d8b-416a-b24b-9ce3a8a4a668,import export specialist in perfume and cosmetics,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/98588703-5f5c-41c6-a240-3411b6518b83,import export specialist in pharmaceutical goods,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/72d4b5a3-5458-41e5-8b4e-cb4fb3fd0fbc,"import export specialist in sugar, chocolate and sugar confectionery",13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/f34cad67-3cd9-4d31-8dde-e439ac720136,import export specialist in textile industry machinery,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/e1fdd92c-46bd-45a0-8672-7f500c950cb0,import export specialist in textiles and textile semi-finished and raw materials,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/d907b046-682b-45fa-bdd0-d2ed7a382670,import export specialist in tobacco products,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/d3ac4c05-79e2-42da-b8c6-e55765aee381,import export specialist in waste and scrap,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/891af43e-0946-4fa9-8115-a2b9be849cb0,import export specialist in watches and jewellery,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/31f49d76-b2e4-4313-aeba-90650258dda9,import export specialist in wood and construction materials,13-1041.08,Customs Brokers,broadMatch
+http://data.europa.eu/esco/occupation/84871c2a-abd1-45eb-b03a-65e51a26fd84,cost analyst,13-1051.00,Cost Estimators,closeMatch
+http://data.europa.eu/esco/occupation/0cca32c2-9308-4927-adb2-14771ab787f0,quantity surveyor,13-1051.00,Cost Estimators,closeMatch
+http://data.europa.eu/esco/occupation/219d1c30-3849-4de3-b0d6-07da187b6521,manufacturing cost estimator,13-1051.00,Cost Estimators,broadMatch
+http://data.europa.eu/esco/occupation/d8ed1703-9c03-4ea0-83cc-b6169bc54ffd,human resources assistant,13-1071.00,Human Resources Specialists,broadMatch
+http://data.europa.eu/esco/occupation/f605bcd2-90b6-45a0-a558-d05016d68a77,human resources manager,13-1071.00,Human Resources Specialists,closeMatch
+http://data.europa.eu/esco/occupation/068370e0-9c27-4814-87d0-44fbb3140815,recruitment consultant,13-1071.00,Human Resources Specialists,closeMatch
+http://data.europa.eu/esco/occupation/d3e32e5e-7f24-48e3-b939-e4f800eb62fb,human resources officer,13-1071.00,Human Resources Specialists,exactMatch
+http://data.europa.eu/esco/occupation/20b9f370-6b56-4679-8c06-c23b866a5bd0,labour relations officer,13-1075.00,Labor Relations Specialists,exactMatch
+http://data.europa.eu/esco/occupation/403be630-8d1e-43b7-9f07-098aca5bb689,mediator,13-1075.00,Labor Relations Specialists,narrowMatch
+http://data.europa.eu/esco/occupation/e9cf8b24-6b8b-47cc-9dd3-b601aa135960,special-interest groups' official,13-1075.00,Labor Relations Specialists,broadMatch
+http://data.europa.eu/esco/occupation/a2ff6cc3-15fa-4f02-a457-8fd5df7aa29e,intermodal logistics manager,13-1081.00,Logisticians,closeMatch
+http://data.europa.eu/esco/occupation/c4071145-a774-4cf4-aefa-ae18a385cca4,logistics engineer,13-1081.00,Logisticians,closeMatch
+http://data.europa.eu/esco/occupation/51cd3a7a-eae6-4dc6-9f24-179d7ec6d230,logistics analyst,13-1081.00,Logisticians,exactMatch
+http://data.europa.eu/esco/occupation/c4071145-a774-4cf4-aefa-ae18a385cca4,logistics engineer,13-1081.01,Logistics Engineers,exactMatch
+http://data.europa.eu/esco/occupation/51cd3a7a-eae6-4dc6-9f24-179d7ec6d230,logistics analyst,13-1081.01,Logistics Engineers,broadMatch
+http://data.europa.eu/esco/occupation/51cd3a7a-eae6-4dc6-9f24-179d7ec6d230,logistics analyst,13-1081.02,Logistics Analysts,narrowMatch
+http://data.europa.eu/esco/occupation/c4071145-a774-4cf4-aefa-ae18a385cca4,logistics engineer,13-1081.02,Logistics Analysts,narrowMatch
+http://data.europa.eu/esco/occupation/8b6388a4-4904-471b-9331-d3b1211f5525,ICT project manager,13-1082.00,Project Management Specialists,broadMatch
+http://data.europa.eu/esco/occupation/c94f3565-d987-431f-a46b-6f4e018e0bd7,programme manager,13-1082.00,Project Management Specialists,closeMatch
+http://data.europa.eu/esco/occupation/5ccb2c34-e860-43a5-9869-342487518115,project support officer,13-1082.00,Project Management Specialists,closeMatch
+http://data.europa.eu/esco/occupation/bea99fea-0383-4c63-b944-70d4799de2c5,project manager,13-1082.00,Project Management Specialists,exactMatch
+http://data.europa.eu/esco/occupation/60082a99-d8ef-4e84-9290-78902681b6ed,business analyst,13-1111.00,Management Analysts,closeMatch
+http://data.europa.eu/esco/occupation/276a4ff1-a67c-4677-9f20-dc85f1060e1b,middle office analyst,13-1111.00,Management Analysts,closeMatch
+http://data.europa.eu/esco/occupation/d00b4607-c4fe-4f3e-8974-29401e23223c,social security administrator,13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",closeMatch
+http://data.europa.eu/esco/occupation/d3e32e5e-7f24-48e3-b939-e4f800eb62fb,human resources officer,13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",closeMatch
+http://data.europa.eu/esco/occupation/42a96d07-1e1d-49ae-9399-c1f4be27ddea,employment agent,13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",closeMatch
+http://data.europa.eu/esco/occupation/f605bcd2-90b6-45a0-a558-d05016d68a77,human resources manager,13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",closeMatch
+http://data.europa.eu/esco/occupation/6d03eaef-1ce5-4a1e-bb41-0908e1af1b65,occupational analyst,13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",exactMatch
+http://data.europa.eu/esco/occupation/2049d7ef-9ebe-41ae-b8b5-e97b77ee58a2,relocation officer,13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",broadMatch
+http://data.europa.eu/esco/occupation/0ba06640-e0ac-4911-9e43-289a8e41651e,corporate trainer,13-1151.00,Training and Development Specialists,closeMatch
+http://data.europa.eu/esco/occupation/9e657046-67ce-4e16-ab2e-ddb918638910,ICT trainer,13-1151.00,Training and Development Specialists,broadMatch
+http://data.europa.eu/esco/occupation/a14e96a7-6c4d-4d69-8c6f-7ccadf77bac5,corporate training manager,13-1151.00,Training and Development Specialists,closeMatch
+http://data.europa.eu/esco/occupation/a9c30651-ccbc-4a80-900c-7880615cdf6e,instructional designer,13-1151.00,Training and Development Specialists,closeMatch
+http://data.europa.eu/esco/occupation/d9612966-e295-4d81-ba2b-9f36bad0b392,business coach,13-1151.00,Training and Development Specialists,closeMatch
+http://data.europa.eu/esco/occupation/092fdeeb-a76f-4ed2-b248-90fd6eaaffef,search engine optimisation expert,13-1161.00,Market Research Analysts and Marketing Specialists,broadMatch
+http://data.europa.eu/esco/occupation/4791e217-d607-40d5-9f84-df1d0a071cbc,marketing consultant,13-1161.00,Market Research Analysts and Marketing Specialists,broadMatch
+http://data.europa.eu/esco/occupation/7843a4c6-a9f6-4095-94b9-45b384d4bd57,market research interviewer,13-1161.00,Market Research Analysts and Marketing Specialists,broadMatch
+http://data.europa.eu/esco/occupation/66fb9704-0d56-4673-8e69-7823816b73e1,market research analyst,13-1161.00,Market Research Analysts and Marketing Specialists,broadMatch
+http://data.europa.eu/esco/occupation/47e81c7f-2d04-4a60-a8ff-9913c36d8344,marketing assistant,13-1161.00,Market Research Analysts and Marketing Specialists,closeMatch
+http://data.europa.eu/esco/occupation/4163b31e-440b-4991-b5c3-48d0515250ef,network marketer,13-1161.00,Market Research Analysts and Marketing Specialists,closeMatch
+http://data.europa.eu/esco/occupation/e01719f4-d7dd-42fe-b504-93128520f84a,advertising specialist,13-1161.00,Market Research Analysts and Marketing Specialists,closeMatch
+http://data.europa.eu/esco/occupation/e16c2422-1323-4d8a-bd0f-c7584de70be1,pricing specialist,13-1161.00,Market Research Analysts and Marketing Specialists,broadMatch
+http://data.europa.eu/esco/occupation/e246eca2-2cec-45b4-ae76-aa1f37d07bc5,tourism policy director,13-1161.00,Market Research Analysts and Marketing Specialists,broadMatch
+http://data.europa.eu/esco/occupation/e01719f4-d7dd-42fe-b504-93128520f84a,advertising specialist,13-1161.01,Search Marketing Strategists,closeMatch
+http://data.europa.eu/esco/occupation/137b1d11-c4bc-4016-89ba-45345d4c71f0,online community manager,13-1161.01,Search Marketing Strategists,closeMatch
+http://data.europa.eu/esco/occupation/4791e217-d607-40d5-9f84-df1d0a071cbc,marketing consultant,13-1161.01,Search Marketing Strategists,closeMatch
+http://data.europa.eu/esco/occupation/4163b31e-440b-4991-b5c3-48d0515250ef,network marketer,13-1161.01,Search Marketing Strategists,closeMatch
+http://data.europa.eu/esco/occupation/092fdeeb-a76f-4ed2-b248-90fd6eaaffef,search engine optimisation expert,13-1161.01,Search Marketing Strategists,exactMatch
+http://data.europa.eu/esco/occupation/dc97adbe-f807-4ad8-8f3c-c24b3416cdef,digital marketing manager,13-1161.01,Search Marketing Strategists,closeMatch
+http://data.europa.eu/esco/occupation/66fb9704-0d56-4673-8e69-7823816b73e1,market research analyst,13-1161.01,Search Marketing Strategists,closeMatch
+http://data.europa.eu/esco/occupation/356227b9-2263-4dbd-81e9-7dfc6d3f3af7,online marketer,13-1161.01,Search Marketing Strategists,closeMatch
+http://data.europa.eu/esco/occupation/89a0af2a-edf4-4d1a-8526-f4a8f476cea2,location manager,13-1199.00,"Business Operations Specialists, All Other",broadMatch
+http://data.europa.eu/esco/occupation/102e75c8-3b47-4964-9b47-30a980aed25c,ICT disaster recovery analyst,13-1199.04,Business Continuity Planners,exactMatch
+http://data.europa.eu/esco/occupation/b09acdda-6680-49d1-a411-129610ee3bc0,corporate risk manager,13-1199.04,Business Continuity Planners,closeMatch
+http://data.europa.eu/esco/occupation/7754d570-9519-48c2-b1c9-8e165f8bca0f,ICT security manager,13-1199.04,Business Continuity Planners,closeMatch
+http://data.europa.eu/esco/occupation/0464b062-cea6-4164-b10d-956c61956ae7,ICT security administrator,13-1199.04,Business Continuity Planners,closeMatch
+http://data.europa.eu/esco/occupation/0ce5a9f4-e00a-4bbe-b255-3c63407167a4,ICT security engineer,13-1199.04,Business Continuity Planners,closeMatch
+http://data.europa.eu/esco/occupation/a99b38bc-6e71-4bef-b127-0f2b5e357815,ICT resilience manager,13-1199.04,Business Continuity Planners,closeMatch
+http://data.europa.eu/esco/occupation/2cf2b905-3308-4b5d-8e8d-633fc7a3f3ce,sustainability manager,13-1199.05,Sustainability Specialists,closeMatch
+http://data.europa.eu/esco/occupation/59883630-45f9-40e7-9732-9e5ff9758d2b,environmental programme coordinator,13-1199.05,Sustainability Specialists,exactMatch
+http://data.europa.eu/esco/occupation/c90e5009-37f2-4dcd-aea2-362fc817bc98,ICT environmental manager,13-1199.05,Sustainability Specialists,broadMatch
+http://data.europa.eu/esco/occupation/586fe133-1987-41f4-b89a-f39d4bc58e1e,eBusiness manager,13-1199.06,Online Merchants,exactMatch
+http://data.europa.eu/esco/occupation/1dd7c3cb-2d58-4dad-ae15-c9081174ab7e,online sales channel manager,13-1199.06,Online Merchants,broadMatch
+http://data.europa.eu/esco/occupation/35d4ab0d-5a2a-4ed8-b8ba-7169314168f5,"wholesale merchant in computers, computer peripheral equipment and software",13-1199.06,Online Merchants,broadMatch
+http://data.europa.eu/esco/occupation/356227b9-2263-4dbd-81e9-7dfc6d3f3af7,online marketer,13-1199.06,Online Merchants,broadMatch
+http://data.europa.eu/esco/occupation/e9507d34-c70f-474f-a4a3-d2cbfe50f6e9,security manager,13-1199.07,Security Management Specialists,closeMatch
+http://data.europa.eu/esco/occupation/c66b4569-09aa-4d8d-93d9-ac9b9176655d,security consultant,13-1199.07,Security Management Specialists,exactMatch
+http://data.europa.eu/esco/occupation/1ad59946-d13e-441e-9b36-56e1df055e21,financial auditor,13-2011.00,Accountants and Auditors,broadMatch
+http://data.europa.eu/esco/occupation/caafca69-9faa-4850-8930-a3fa07fea4e6,accounting analyst,13-2011.00,Accountants and Auditors,broadMatch
+http://data.europa.eu/esco/occupation/cd4f41a5-87a6-4b3c-8ee3-14e6f457c365,audit supervisor,13-2011.00,Accountants and Auditors,broadMatch
+http://data.europa.eu/esco/occupation/c3aae59e-1441-4b3e-bdd1-6da50dc7cf42,bookkeeper,13-2011.00,Accountants and Auditors,broadMatch
+http://data.europa.eu/esco/occupation/eda0d957-3c3c-4139-b89a-a18bc9e18897,accountant,13-2011.00,Accountants and Auditors,exactMatch
+http://data.europa.eu/esco/occupation/1f665529-96e9-46c1-99f4-9ffbf9ffa036,auditing clerk,13-2011.00,Accountants and Auditors,closeMatch
+http://data.europa.eu/esco/occupation/78db356f-a96a-4456-ab29-2de62e52f830,public finance accountant,13-2011.00,Accountants and Auditors,closeMatch
+http://data.europa.eu/esco/occupation/cdd3d773-75a4-4f35-bd1d-1ac720afcf9d,IT auditor,13-2011.00,Accountants and Auditors,broadMatch
+http://data.europa.eu/esco/occupation/44e0c015-309d-4f67-98a3-1e036966ed7f,budget manager,13-2031.00,Budget Analysts,broadMatch
+http://data.europa.eu/esco/occupation/4e4a291d-1d38-4c5a-812a-5827d0691b11,budget analyst,13-2031.00,Budget Analysts,exactMatch
+http://data.europa.eu/esco/occupation/1a87e487-6761-4374-b6db-100ac5a9ad5a,credit adviser,13-2041.00,Credit Analysts,closeMatch
+http://data.europa.eu/esco/occupation/32fafe2c-0099-4852-889e-46614ce9a9ae,credit manager,13-2041.00,Credit Analysts,closeMatch
+http://data.europa.eu/esco/occupation/ab5a5073-453c-4a93-aff7-345a19f8b954,mortgage loan underwriter,13-2041.00,Credit Analysts,closeMatch
+http://data.europa.eu/esco/occupation/075e4d25-74b3-46fb-9b6e-6b53cdb196e7,credit analyst,13-2041.00,Credit Analysts,exactMatch
+http://data.europa.eu/esco/occupation/8e185c49-704e-49c0-8584-a7e0b618f628,loan officer,13-2041.00,Credit Analysts,broadMatch
+http://data.europa.eu/esco/occupation/b3ce981c-5b32-4de2-8e53-502a6357b2bc,credit risk analyst,13-2041.00,Credit Analysts,broadMatch
+http://data.europa.eu/esco/occupation/b7f47c25-bdf3-42fa-a68e-ad32754b2dba,investment analyst,13-2051.00,Financial and Investment Analysts,broadMatch
+http://data.europa.eu/esco/occupation/8d586ee9-0ab1-4155-a3b0-2ca786c8e48c,financial analyst,13-2051.00,Financial and Investment Analysts,broadMatch
+http://data.europa.eu/esco/occupation/076d23f3-a689-4f1a-8b55-ae870c9aaa85,securities analyst,13-2051.00,Financial and Investment Analysts,broadMatch
+http://data.europa.eu/esco/occupation/50760da6-abc3-424c-b159-8ddf0818e016,business valuer,13-2051.00,Financial and Investment Analysts,broadMatch
+http://data.europa.eu/esco/occupation/244a79eb-122b-4bee-8065-b4c39efce4ff,corporate investment banker,13-2051.00,Financial and Investment Analysts,closeMatch
+http://data.europa.eu/esco/occupation/0ecedad1-1144-45ff-83db-a3c4db393036,investment manager,13-2051.00,Financial and Investment Analysts,closeMatch
+http://data.europa.eu/esco/occupation/38d9c76b-1a7b-4d65-879b-733ae7e9364e,investment adviser,13-2051.00,Financial and Investment Analysts,closeMatch
+http://data.europa.eu/esco/occupation/38d9c76b-1a7b-4d65-879b-733ae7e9364e,investment adviser,13-2052.00,Personal Financial Advisors,closeMatch
+http://data.europa.eu/esco/occupation/e20eee17-4876-4f21-a0cb-5d7f40c63cd8,asset manager,13-2052.00,Personal Financial Advisors,closeMatch
+http://data.europa.eu/esco/occupation/1a87e487-6761-4374-b6db-100ac5a9ad5a,credit adviser,13-2052.00,Personal Financial Advisors,closeMatch
+http://data.europa.eu/esco/occupation/7284ccbf-e2fd-4e2f-8bbf-bc54eab610d5,personal trust officer,13-2052.00,Personal Financial Advisors,closeMatch
+http://data.europa.eu/esco/occupation/21de0f3b-a71a-4263-a9ba-90c5f3721b4d,financial planner,13-2052.00,Personal Financial Advisors,exactMatch
+http://data.europa.eu/esco/occupation/e937449a-d9e0-4ab7-9ea5-4d3ac673be6d,insurance underwriter,13-2053.00,Insurance Underwriters,exactMatch
+http://data.europa.eu/esco/occupation/ab5a5073-453c-4a93-aff7-345a19f8b954,mortgage loan underwriter,13-2053.00,Insurance Underwriters,closeMatch
+http://data.europa.eu/esco/occupation/4975c4cc-a89f-4ea8-82aa-501258dfb2f9,property insurance underwriter,13-2053.00,Insurance Underwriters,broadMatch
+http://data.europa.eu/esco/occupation/a198de8c-24b1-4002-982f-a57ae6d6c19c,insurance broker,13-2053.00,Insurance Underwriters,closeMatch
+http://data.europa.eu/esco/occupation/b3ce981c-5b32-4de2-8e53-502a6357b2bc,credit risk analyst,13-2054.00,Financial Risk Specialists,closeMatch
+http://data.europa.eu/esco/occupation/8d586ee9-0ab1-4155-a3b0-2ca786c8e48c,financial analyst,13-2054.00,Financial Risk Specialists,closeMatch
+http://data.europa.eu/esco/occupation/068c2787-58ff-468e-bbb6-c4e5dd6ee482,actuarial consultant,13-2054.00,Financial Risk Specialists,closeMatch
+http://data.europa.eu/esco/occupation/7bcafcd7-3f35-4a72-849c-c92b334927fd,insurance risk consultant,13-2054.00,Financial Risk Specialists,closeMatch
+http://data.europa.eu/esco/occupation/7a6ca615-a2bc-499d-8288-d186ce2594ea,financial risk manager,13-2054.00,Financial Risk Specialists,exactMatch
+http://data.europa.eu/esco/occupation/1ad59946-d13e-441e-9b36-56e1df055e21,financial auditor,13-2061.00,Financial Examiners,exactMatch
+http://data.europa.eu/esco/occupation/c227dcff-dd84-487e-a171-da3d919129bb,student financial support coordinator,13-2071.00,Credit Counselors,broadMatch
+http://data.europa.eu/esco/occupation/075e4d25-74b3-46fb-9b6e-6b53cdb196e7,credit analyst,13-2071.00,Credit Counselors,closeMatch
+http://data.europa.eu/esco/occupation/d2d451cc-e839-4192-be54-d7724814aa03,corporate banking manager,13-2071.00,Credit Counselors,closeMatch
+http://data.europa.eu/esco/occupation/1a87e487-6761-4374-b6db-100ac5a9ad5a,credit adviser,13-2071.00,Credit Counselors,exactMatch
+http://data.europa.eu/esco/occupation/8e185c49-704e-49c0-8584-a7e0b618f628,loan officer,13-2072.00,Loan Officers,exactMatch
+http://data.europa.eu/esco/occupation/ab5a5073-453c-4a93-aff7-345a19f8b954,mortgage loan underwriter,13-2072.00,Loan Officers,broadMatch
+http://data.europa.eu/esco/occupation/075e4d25-74b3-46fb-9b6e-6b53cdb196e7,credit analyst,13-2072.00,Loan Officers,broadMatch
+http://data.europa.eu/esco/occupation/1a87e487-6761-4374-b6db-100ac5a9ad5a,credit adviser,13-2072.00,Loan Officers,broadMatch
+http://data.europa.eu/esco/occupation/3f277813-3cab-4c5d-bfeb-613e449b31c5,mortgage broker,13-2072.00,Loan Officers,closeMatch
+http://data.europa.eu/esco/occupation/4a39fddb-17e7-4431-be03-613edab8d1c8,tax compliance officer,13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",exactMatch
+http://data.europa.eu/esco/occupation/84fabf82-4abf-4f41-99aa-55718a2e500b,tax clerk,13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",broadMatch
+http://data.europa.eu/esco/occupation/c766198e-5b9c-4c85-9fef-be27c783ab19,tax inspector,13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",broadMatch
+http://data.europa.eu/esco/occupation/59c22779-4d89-4bc9-ba8b-d64bea236723,tax advisor,13-2082.00,Tax Preparers,exactMatch
+http://data.europa.eu/esco/occupation/eda0d957-3c3c-4139-b89a-a18bc9e18897,accountant,13-2082.00,Tax Preparers,narrowMatch
+http://data.europa.eu/esco/occupation/659b0ffd-337c-4a1f-82e3-2730812279de,venture capitalist,13-2099.00,"Financial Specialists, All Other",broadMatch
+http://data.europa.eu/esco/occupation/076d23f3-a689-4f1a-8b55-ae870c9aaa85,securities analyst,13-2099.01,Financial Quantitative Analysts,narrowMatch
+http://data.europa.eu/esco/occupation/8d586ee9-0ab1-4155-a3b0-2ca786c8e48c,financial analyst,13-2099.01,Financial Quantitative Analysts,narrowMatch
+http://data.europa.eu/esco/occupation/50760da6-abc3-424c-b159-8ddf0818e016,business valuer,13-2099.01,Financial Quantitative Analysts,broadMatch
+http://data.europa.eu/esco/occupation/b7f47c25-bdf3-42fa-a68e-ad32754b2dba,investment analyst,13-2099.01,Financial Quantitative Analysts,closeMatch
+http://data.europa.eu/esco/occupation/2c83f279-a1d1-4c9f-a6aa-5e5ee1850e46,social security inspector,13-2099.04,"Fraud Examiners, Investigators and Analysts",closeMatch
+http://data.europa.eu/esco/occupation/a2b81132-2147-4c8e-b250-e6290ed906ea,insurance fraud investigator,13-2099.04,"Fraud Examiners, Investigators and Analysts",closeMatch
+http://data.europa.eu/esco/occupation/a04eedcf-8424-475a-8dc5-f30a9da4b151,financial fraud examiner,13-2099.04,"Fraud Examiners, Investigators and Analysts",exactMatch
+http://data.europa.eu/esco/occupation/a6a0b60f-08da-4faa-bf54-942987efb471,ICT system analyst,15-1211.00,Computer Systems Analysts,exactMatch
+http://data.europa.eu/esco/occupation/e1c72b5f-4c5c-487c-a6df-e84b64a51dae,ICT system architect,15-1211.00,Computer Systems Analysts,closeMatch
+http://data.europa.eu/esco/occupation/04ba4d6c-957d-417f-bf63-5b9e015a9f86,software analyst,15-1211.00,Computer Systems Analysts,closeMatch
+http://data.europa.eu/esco/occupation/10469d70-78a3-4650-9e29-d04de13c62c1,embedded system designer,15-1211.00,Computer Systems Analysts,closeMatch
+http://data.europa.eu/esco/occupation/bd9d395a-d587-45c6-8d72-ceef226df9e1,ICT system integration consultant,15-1211.00,Computer Systems Analysts,broadMatch
+http://data.europa.eu/esco/occupation/ef909843-97c6-4c48-8038-2e7aefdfcad5,clinical informatics manager,15-1211.01,Health Informatics Specialists,closeMatch
+http://data.europa.eu/esco/occupation/a6a0b60f-08da-4faa-bf54-942987efb471,ICT system analyst,15-1211.01,Health Informatics Specialists,closeMatch
+http://data.europa.eu/esco/occupation/04ba4d6c-957d-417f-bf63-5b9e015a9f86,software analyst,15-1211.01,Health Informatics Specialists,closeMatch
+http://data.europa.eu/esco/occupation/0ce5a9f4-e00a-4bbe-b255-3c63407167a4,ICT security engineer,15-1212.00,Information Security Analysts,exactMatch
+http://data.europa.eu/esco/occupation/a99b38bc-6e71-4bef-b127-0f2b5e357815,ICT resilience manager,15-1212.00,Information Security Analysts,narrowMatch
+http://data.europa.eu/esco/occupation/1c5a896a-e010-4217-a29a-c44db26e25da,embedded systems security engineer,15-1212.00,Information Security Analysts,broadMatch
+http://data.europa.eu/esco/occupation/0464b062-cea6-4164-b10d-956c61956ae7,ICT security administrator,15-1212.00,Information Security Analysts,closeMatch
+http://data.europa.eu/esco/occupation/7754d570-9519-48c2-b1c9-8e165f8bca0f,ICT security manager,15-1212.00,Information Security Analysts,closeMatch
+http://data.europa.eu/esco/occupation/e3229e40-f571-4b26-baca-29edc8fe313e,computer scientist,15-1221.00,Computer and Information Research Scientists,exactMatch
+http://data.europa.eu/esco/occupation/6e92d4b5-3167-4166-802f-da7753951a31,ICT research consultant,15-1221.00,Computer and Information Research Scientists,closeMatch
+http://data.europa.eu/esco/occupation/81480b40-a318-47f3-9b2c-56b69ed67d95,ICT network administrator,15-1231.00,Computer Network Support Specialists,exactMatch
+http://data.europa.eu/esco/occupation/64c7d461-152c-477f-a8e2-c2c537e9d617,ICT network technician,15-1231.00,Computer Network Support Specialists,broadMatch
+http://data.europa.eu/esco/occupation/cf2b03cd-feb7-4f47-90f6-ff1ed6016d3d,ICT network engineer,15-1231.00,Computer Network Support Specialists,closeMatch
+http://data.europa.eu/esco/occupation/9e2e6e1e-363b-4e1b-a673-7bc0f7343300,ICT system administrator,15-1231.00,Computer Network Support Specialists,closeMatch
+http://data.europa.eu/esco/occupation/02eb0ae6-ecdd-4602-9c8e-60ffe6dbe1e2,telecommunications engineer,15-1231.00,Computer Network Support Specialists,closeMatch
+http://data.europa.eu/esco/occupation/3e7bf729-4442-4b9f-ad5e-83111963795c,ICT technician,15-1232.00,Computer User Support Specialists,closeMatch
+http://data.europa.eu/esco/occupation/aaeec9a7-dc57-4485-890c-86b3eef735f9,ICT help desk agent,15-1232.00,Computer User Support Specialists,exactMatch
+http://data.europa.eu/esco/occupation/e0b544dd-b621-4126-a55e-054af25c6ea0,ICT network architect,15-1241.00,Computer Network Architects,broadMatch
+http://data.europa.eu/esco/occupation/cf2b03cd-feb7-4f47-90f6-ff1ed6016d3d,ICT network engineer,15-1241.00,Computer Network Architects,broadMatch
+http://data.europa.eu/esco/occupation/e1c72b5f-4c5c-487c-a6df-e84b64a51dae,ICT system architect,15-1241.00,Computer Network Architects,closeMatch
+http://data.europa.eu/esco/occupation/4543bf7b-8ffb-4ade-88b9-58da34366f04,ICT capacity planner,15-1241.00,Computer Network Architects,broadMatch
+http://data.europa.eu/esco/occupation/02eb0ae6-ecdd-4602-9c8e-60ffe6dbe1e2,telecommunications engineer,15-1241.01,Telecommunications Engineering Specialists,exactMatch
+http://data.europa.eu/esco/occupation/d84bf1d7-ef99-40c4-a407-3791d6531b44,telecommunications engineering technician,15-1241.01,Telecommunications Engineering Specialists,broadMatch
+http://data.europa.eu/esco/occupation/cf2b03cd-feb7-4f47-90f6-ff1ed6016d3d,ICT network engineer,15-1241.01,Telecommunications Engineering Specialists,broadMatch
+http://data.europa.eu/esco/occupation/8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,15-1242.00,Database Administrators,exactMatch
+http://data.europa.eu/esco/occupation/b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,15-1242.00,Database Administrators,broadMatch
+http://data.europa.eu/esco/occupation/3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,15-1242.00,Database Administrators,broadMatch
+http://data.europa.eu/esco/occupation/8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,15-1242.00,Database Administrators,broadMatch
+http://data.europa.eu/esco/occupation/1562c7a3-c7d9-419d-b9b6-db26610bcf84,data warehouse designer,15-1242.00,Database Administrators,broadMatch
+http://data.europa.eu/esco/occupation/8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,15-1243.00,Database Architects,broadMatch
+http://data.europa.eu/esco/occupation/3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,15-1243.00,Database Architects,broadMatch
+http://data.europa.eu/esco/occupation/1562c7a3-c7d9-419d-b9b6-db26610bcf84,data warehouse designer,15-1243.00,Database Architects,broadMatch
+http://data.europa.eu/esco/occupation/8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,15-1243.00,Database Architects,broadMatch
+http://data.europa.eu/esco/occupation/1562c7a3-c7d9-419d-b9b6-db26610bcf84,data warehouse designer,15-1243.01,Data Warehousing Specialists,exactMatch
+http://data.europa.eu/esco/occupation/3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,15-1243.01,Data Warehousing Specialists,broadMatch
+http://data.europa.eu/esco/occupation/8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,15-1243.01,Data Warehousing Specialists,broadMatch
+http://data.europa.eu/esco/occupation/b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,15-1243.01,Data Warehousing Specialists,broadMatch
+http://data.europa.eu/esco/occupation/8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,15-1243.01,Data Warehousing Specialists,broadMatch
+http://data.europa.eu/esco/occupation/cf2b03cd-feb7-4f47-90f6-ff1ed6016d3d,ICT network engineer,15-1244.00,Network and Computer Systems Administrators,closeMatch
+http://data.europa.eu/esco/occupation/81480b40-a318-47f3-9b2c-56b69ed67d95,ICT network administrator,15-1244.00,Network and Computer Systems Administrators,broadMatch
+http://data.europa.eu/esco/occupation/9e2e6e1e-363b-4e1b-a673-7bc0f7343300,ICT system administrator,15-1244.00,Network and Computer Systems Administrators,broadMatch
+http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1,software developer,15-1251.00,Computer Programmers,closeMatch
+http://data.europa.eu/esco/occupation/bd272aee-adc9-4a06-a15c-a73b4b4a46a7,ICT application developer,15-1252.00,Software Developers,broadMatch
+http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1,software developer,15-1252.00,Software Developers,broadMatch
+http://data.europa.eu/esco/occupation/a7c1d23d-aeca-4bee-9a08-5993ed98b135,ICT system developer,15-1252.00,Software Developers,broadMatch
+http://data.europa.eu/esco/occupation/d0aa0792-4345-474b-9365-686cf4869d2e,software architect,15-1252.00,Software Developers,broadMatch
+http://data.europa.eu/esco/occupation/04ba4d6c-957d-417f-bf63-5b9e015a9f86,software analyst,15-1252.00,Software Developers,broadMatch
+http://data.europa.eu/esco/occupation/bb6198c4-1d3e-40b9-9cc4-ad2dd9d7c74b,industrial mobile devices software developer,15-1252.00,Software Developers,broadMatch
+http://data.europa.eu/esco/occupation/b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,15-1252.00,Software Developers,broadMatch
+http://data.europa.eu/esco/occupation/2ed56c3f-61d6-4f7e-9ef8-8849eb102e4c,mobile application developer,15-1252.00,Software Developers,broadMatch
+http://data.europa.eu/esco/occupation/866c7813-2c03-47d7-9bdc-192cfbace57c,user interface developer,15-1252.00,Software Developers,broadMatch
+http://data.europa.eu/esco/occupation/57af9090-55b4-4911-b2d0-86db01c00b02,embedded systems software developer,15-1252.00,Software Developers,broadMatch
+http://data.europa.eu/esco/isco/C2512,Software developers,15-1252.00,Software Developers,exactISCO
+http://data.europa.eu/esco/occupation/9ebaf3f0-0be0-47b7-b2b1-b3b04130fa81,digital games developer,15-1252.00,Software Developers,broadMatch
+http://data.europa.eu/esco/occupation/18552245-3c36-4a52-b4c6-295cabb5c93b,gambling games developer,15-1252.00,Software Developers,broadMatch
+http://data.europa.eu/esco/occupation/106f79e4-6264-45f1-9e7a-297435cd684b,software tester,15-1253.00,Software Quality Assurance Analysts and Testers,exactMatch
+http://data.europa.eu/esco/occupation/731f38f1-b08f-4dd5-a25e-f8627c038273,ICT integration tester,15-1253.00,Software Quality Assurance Analysts and Testers,broadMatch
+http://data.europa.eu/esco/occupation/52d5edc9-7902-4cd3-8b06-6bd77c98d440,ICT system tester,15-1253.00,Software Quality Assurance Analysts and Testers,broadMatch
+http://data.europa.eu/esco/occupation/50af07f0-7a75-424e-a66d-5a9deea10f4c,ICT accessibility tester,15-1253.00,Software Quality Assurance Analysts and Testers,broadMatch
+http://data.europa.eu/esco/occupation/5f50290d-f520-4a69-85c7-1390d2a4a8b6,ICT usability tester,15-1253.00,Software Quality Assurance Analysts and Testers,broadMatch
+http://data.europa.eu/esco/occupation/33e4f026-a823-4ffc-99e4-60d3fe597a1e,digital games tester,15-1253.00,Software Quality Assurance Analysts and Testers,broadMatch
+http://data.europa.eu/esco/occupation/0ab5c12c-c1c1-4772-8345-aa287d0e391d,ICT test analyst,15-1253.00,Software Quality Assurance Analysts and Testers,closeMatch
+http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1,software developer,15-1253.00,Software Quality Assurance Analysts and Testers,closeMatch
+http://data.europa.eu/esco/occupation/c40a2919-48a9-40ea-b506-1f34f693496d,web developer,15-1254.00,Web Developers,exactMatch
+http://data.europa.eu/esco/occupation/dc8ef7da-d2c0-4474-96a0-6d0385eeec1e,webmaster,15-1254.00,Web Developers,closeMatch
+http://data.europa.eu/esco/occupation/96e20037-0a25-4bf6-a25e-808d1605d890,user interface designer,15-1255.00,Web and Digital Interface Designers,exactMatch
+http://data.europa.eu/esco/occupation/866c7813-2c03-47d7-9bdc-192cfbace57c,user interface developer,15-1255.00,Web and Digital Interface Designers,closeMatch
+http://data.europa.eu/esco/occupation/c40a2919-48a9-40ea-b506-1f34f693496d,web developer,15-1255.00,Web and Digital Interface Designers,closeMatch
+http://data.europa.eu/esco/occupation/c995fe34-0909-4ce3-b7b7-97945efede56,performance video designer,15-1255.01,Video Game Designers,closeMatch
+http://data.europa.eu/esco/occupation/d68ff35f-e34d-4e32-88ab-d6c06a6c25b9,digital games designer,15-1255.01,Video Game Designers,exactMatch
+http://data.europa.eu/esco/occupation/11830794-108c-48fe-a282-2cd7a2945344,gambling games designer,15-1255.01,Video Game Designers,broadMatch
+http://data.europa.eu/esco/occupation/dc8ef7da-d2c0-4474-96a0-6d0385eeec1e,webmaster,15-1299.01,Web Administrators,exactMatch
+http://data.europa.eu/esco/occupation/9af8907f-56a7-4170-83b1-3c6ba0997cfa,geographic information systems specialist,15-1299.02,Geographic Information Systems Technologists and Technicians,exactMatch
+http://data.europa.eu/esco/occupation/ad8ab454-b506-46a5-afd3-66bbffd54115,cartographer,15-1299.02,Geographic Information Systems Technologists and Technicians,closeMatch
+http://data.europa.eu/esco/occupation/ef5b17a5-3ca8-4965-bd3d-61c4aca490d1,document management officer,15-1299.03,Document Management Specialists,exactMatch
+http://data.europa.eu/esco/occupation/5fd2980e-22c4-4ace-a394-190c76f4f539,ICT documentation manager,15-1299.03,Document Management Specialists,broadMatch
+http://data.europa.eu/esco/occupation/9ab0f0db-1128-4050-becd-b09db5eabdaa,file clerk,15-1299.03,Document Management Specialists,broadMatch
+http://data.europa.eu/esco/occupation/4e4a1aa1-ca53-406e-9ca6-889d4621a0ed,big data archive librarian,15-1299.03,Document Management Specialists,closeMatch
+http://data.europa.eu/esco/occupation/0ce5a9f4-e00a-4bbe-b255-3c63407167a4,ICT security engineer,15-1299.04,Penetration Testers,closeMatch
+http://data.europa.eu/esco/occupation/76ef0a87-6afe-4560-b5d0-9a086abe45c5,ethical hacker,15-1299.04,Penetration Testers,exactMatch
+http://data.europa.eu/esco/occupation/0464b062-cea6-4164-b10d-956c61956ae7,ICT security administrator,15-1299.05,Information Security Engineers,closeMatch
+http://data.europa.eu/esco/occupation/7754d570-9519-48c2-b1c9-8e165f8bca0f,ICT security manager,15-1299.05,Information Security Engineers,closeMatch
+http://data.europa.eu/esco/occupation/a44a1dc5-be08-4840-8bd5-770c4ac1ca6d,ICT security technician,15-1299.05,Information Security Engineers,closeMatch
+http://data.europa.eu/esco/occupation/0ce5a9f4-e00a-4bbe-b255-3c63407167a4,ICT security engineer,15-1299.05,Information Security Engineers,closeMatch
+http://data.europa.eu/esco/occupation/1c5a896a-e010-4217-a29a-c44db26e25da,embedded systems security engineer,15-1299.05,Information Security Engineers,broadMatch
+http://data.europa.eu/esco/occupation/0c448a27-10ec-43ba-b880-d9938bade424,digital forensics expert,15-1299.06,Digital Forensics Analysts,exactMatch
+http://data.europa.eu/esco/occupation/78faf623-2543-43a5-acb2-3c43a22d36e4,blockchain architect,15-1299.07,Blockchain Engineers,broadMatch
+http://data.europa.eu/esco/occupation/24135b84-cbdd-4d42-9ed2-02fd982d15b2,blockchain developer,15-1299.07,Blockchain Engineers,broadMatch
+http://data.europa.eu/esco/occupation/e1c72b5f-4c5c-487c-a6df-e84b64a51dae,ICT system architect,15-1299.08,Computer Systems Engineers/Architects,exactMatch
+http://data.europa.eu/esco/occupation/d0aa0792-4345-474b-9365-686cf4869d2e,software architect,15-1299.08,Computer Systems Engineers/Architects,broadMatch
+http://data.europa.eu/esco/occupation/07e60525-1aad-4099-aaf3-2c7014c92212,integration engineer,15-1299.08,Computer Systems Engineers/Architects,broadMatch
+http://data.europa.eu/esco/occupation/349ee6f6-c295-4c38-9b98-48765b55280e,cloud engineer,15-1299.08,Computer Systems Engineers/Architects,broadMatch
+http://data.europa.eu/esco/occupation/cf2b03cd-feb7-4f47-90f6-ff1ed6016d3d,ICT network engineer,15-1299.08,Computer Systems Engineers/Architects,broadMatch
+http://data.europa.eu/esco/occupation/78faf623-2543-43a5-acb2-3c43a22d36e4,blockchain architect,15-1299.08,Computer Systems Engineers/Architects,broadMatch
+http://data.europa.eu/esco/occupation/2bef94db-0088-4507-982a-2ca717529adb,enterprise architect,15-1299.08,Computer Systems Engineers/Architects,broadMatch
+http://data.europa.eu/esco/occupation/3b1ea27c-781c-41eb-821f-214285260dd2,ICT change and configuration manager,15-1299.08,Computer Systems Engineers/Architects,broadMatch
+http://data.europa.eu/esco/occupation/8b6388a4-4904-471b-9331-d3b1211f5525,ICT project manager,15-1299.09,Information Technology Project Managers,exactMatch
+http://data.europa.eu/esco/occupation/bea99fea-0383-4c63-b944-70d4799de2c5,project manager,15-1299.09,Information Technology Project Managers,narrowMatch
+http://data.europa.eu/esco/occupation/c94f3565-d987-431f-a46b-6f4e018e0bd7,programme manager,15-1299.09,Information Technology Project Managers,narrowMatch
+http://data.europa.eu/esco/occupation/b1c80369-067e-4041-84c8-dbe65640a5d8,ICT consultant,15-1299.09,Information Technology Project Managers,broadMatch
+http://data.europa.eu/esco/occupation/160c1469-bbb6-48d3-b2a7-db8b30d724b5,actuarial assistant,15-2011.00,Actuaries,broadMatch
+http://data.europa.eu/esco/occupation/1e331638-3f66-4641-9c49-56a94235f94c,insurance rating analyst,15-2011.00,Actuaries,broadMatch
+http://data.europa.eu/esco/occupation/7bcafcd7-3f35-4a72-849c-c92b334927fd,insurance risk consultant,15-2011.00,Actuaries,broadMatch
+http://data.europa.eu/esco/occupation/068c2787-58ff-468e-bbb6-c4e5dd6ee482,actuarial consultant,15-2011.00,Actuaries,exactMatch
+http://data.europa.eu/esco/occupation/51cd3a7a-eae6-4dc6-9f24-179d7ec6d230,logistics analyst,15-2031.00,Operations Research Analysts,closeMatch
+http://data.europa.eu/esco/occupation/c4071145-a774-4cf4-aefa-ae18a385cca4,logistics engineer,15-2031.00,Operations Research Analysts,closeMatch
+http://data.europa.eu/esco/occupation/207d7b18-6540-432e-8aa6-785ed434572f,business intelligence manager,15-2031.00,Operations Research Analysts,closeMatch
+http://data.europa.eu/esco/occupation/6d03eaef-1ce5-4a1e-bb41-0908e1af1b65,occupational analyst,15-2031.00,Operations Research Analysts,closeMatch
+http://data.europa.eu/esco/occupation/b0f3f595-4965-4f13-ba5c-f6049b62469f,biometrician,15-2041.00,Statisticians,broadMatch
+http://data.europa.eu/esco/occupation/d2e63d7e-2605-4af1-bb7d-b1ed9ad08825,statistical assistant,15-2041.00,Statisticians,closeMatch
+http://data.europa.eu/esco/occupation/258e46f9-0075-4a2e-adae-1ff0477e0f30,data scientist,15-2041.00,Statisticians,closeMatch
+http://data.europa.eu/esco/occupation/ac8b3cd1-a127-4e6a-8208-5cfcf7111955,statistician,15-2041.00,Statisticians,exactMatch
+http://data.europa.eu/esco/occupation/ac8b3cd1-a127-4e6a-8208-5cfcf7111955,statistician,15-2041.01,Biostatisticians,narrowMatch
+http://data.europa.eu/esco/occupation/b0f3f595-4965-4f13-ba5c-f6049b62469f,biometrician,15-2041.01,Biostatisticians,exactMatch
+http://data.europa.eu/esco/occupation/258e46f9-0075-4a2e-adae-1ff0477e0f30,data scientist,15-2051.00,Data Scientists,exactMatch
+http://data.europa.eu/esco/occupation/ac8b3cd1-a127-4e6a-8208-5cfcf7111955,statistician,15-2051.00,Data Scientists,closeMatch
+http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2,data analyst,15-2051.00,Data Scientists,closeMatch
+http://data.europa.eu/esco/occupation/35553663-deab-4d9a-bf22-15c1625d28e8,ICT intelligent systems designer,15-2051.00,Data Scientists,broadMatch
+http://data.europa.eu/esco/occupation/1c5a45b9-440e-4726-b565-16a952abd341,computer vision engineer,15-2051.00,Data Scientists,closeMatch
+http://data.europa.eu/esco/occupation/812c217d-32b7-4f6a-9faf-993d3577ac7f,knowledge engineer,15-2051.00,Data Scientists,closeMatch
+http://data.europa.eu/esco/occupation/60082a99-d8ef-4e84-9290-78902681b6ed,business analyst,15-2051.01,Business Intelligence Analysts,exactMatch
+http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2,data analyst,15-2051.01,Business Intelligence Analysts,narrowMatch
+http://data.europa.eu/esco/occupation/66fb9704-0d56-4673-8e69-7823816b73e1,market research analyst,15-2051.01,Business Intelligence Analysts,closeMatch
+http://data.europa.eu/esco/occupation/207d7b18-6540-432e-8aa6-785ed434572f,business intelligence manager,15-2051.01,Business Intelligence Analysts,closeMatch
+http://data.europa.eu/esco/occupation/ef909843-97c6-4c48-8038-2e7aefdfcad5,clinical informatics manager,15-2051.02,Clinical Data Managers,closeMatch
+http://data.europa.eu/esco/occupation/983c2816-a339-4817-97f4-151a9ff3e64d,medical records manager,15-2051.02,Clinical Data Managers,closeMatch
+http://data.europa.eu/esco/occupation/18552245-3c36-4a52-b4c6-295cabb5c93b,gambling games developer,15-2099.00,"Mathematical Science Occupations, All Other",broadMatch
+http://data.europa.eu/esco/occupation/68d973df-bf10-4bf7-9a1b-fbd9f604b9db,bioinformatics scientist,15-2099.01,Bioinformatics Technicians,closeMatch
+http://data.europa.eu/esco/occupation/4fef1907-cf82-413b-841a-02ef57e299a6,scientific laboratory technician,15-2099.01,Bioinformatics Technicians,narrowMatch
+http://data.europa.eu/esco/occupation/fdfce14e-992d-4ff4-9f9d-7a353c75654e,corporate lawyer,23-1011.00,Lawyers,broadMatch
+http://data.europa.eu/esco/occupation/31854d78-3615-43a4-aa3a-c597ecb20ceb,legal consultant,23-1011.00,Lawyers,closeMatch
+http://data.europa.eu/esco/occupation/d2ff134e-b41a-4fa3-aceb-1b9f5f5cf015,legal service manager,23-1011.00,Lawyers,closeMatch
+http://data.europa.eu/esco/occupation/929ef41d-afd0-4d5a-b85b-69eab68fa368,legal assistant,23-1011.00,Lawyers,closeMatch
+http://data.europa.eu/esco/occupation/5a8835bf-65c7-48e3-ab2f-7ad98b3fdb59,intellectual property consultant,23-1011.00,Lawyers,closeMatch
+http://data.europa.eu/esco/occupation/974d4eab-fbee-4c52-b16e-73bdd8c25b53,lawyer,23-1011.00,Lawyers,exactMatch
+http://data.europa.eu/esco/occupation/929ef41d-afd0-4d5a-b85b-69eab68fa368,legal assistant,23-1012.00,Judicial Law Clerks,closeMatch
+http://data.europa.eu/esco/occupation/0f63619d-63ea-4345-81f5-4673353fe8d2,court clerk,23-1012.00,Judicial Law Clerks,exactMatch
+http://data.europa.eu/esco/occupation/0264b794-3771-47aa-a675-78bf13b62ee7,legal administrative assistant,23-2011.00,Paralegals and Legal Assistants,closeMatch
+http://data.europa.eu/esco/occupation/929ef41d-afd0-4d5a-b85b-69eab68fa368,legal assistant,23-2011.00,Paralegals and Legal Assistants,exactMatch
+http://data.europa.eu/esco/occupation/6cc19251-763b-4de1-b4f7-526c9ff732d2,public relations manager,27-3031.00,Public Relations Specialists,broadMatch
+http://data.europa.eu/esco/occupation/9e285322-2cfa-430f-9b66-41be57d698e2,public affairs consultant,27-3031.00,Public Relations Specialists,broadMatch
+http://data.europa.eu/esco/occupation/b89ba3a8-f03a-46b8-ac54-c87d7204aad0,spokesperson,27-3031.00,Public Relations Specialists,broadMatch
+http://data.europa.eu/esco/occupation/cd7b838c-51f6-41ec-9067-bb974c0f991b,communication manager,27-3031.00,Public Relations Specialists,broadMatch
+http://data.europa.eu/esco/isco/C2432,Public relations professionals,27-3031.00,Public Relations Specialists,exactISCO
+http://data.europa.eu/esco/occupation/c0489e22-6a1b-4e52-974a-eb71bbb42134,public relations officer,27-3031.00,Public Relations Specialists,closeMatch
+http://data.europa.eu/esco/occupation/8cb59bc4-1f39-477e-beea-effed12d186c,technical communicator,27-3042.00,Technical Writers,exactMatch
+http://data.europa.eu/esco/occupation/4bc4170d-f4df-44e4-a3be-394242ae3017,securities trader,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",broadMatch
+http://data.europa.eu/esco/occupation/2af80b12-a73a-4cc2-8af1-d26a1e60738d,commodity broker,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",closeMatch
+http://data.europa.eu/esco/occupation/fadb09c5-db84-4240-9fd6-68b4c0abeed5,foreign exchange broker,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",closeMatch
+http://data.europa.eu/esco/occupation/c0463fbe-7914-48ac-84ec-abaee1a7f292,securities broker,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",closeMatch
+http://data.europa.eu/esco/occupation/60bc7374-9fa1-4bbd-b936-2676fca0bfb6,financial trader,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",closeMatch
+http://data.europa.eu/esco/occupation/c9839843-6cac-4564-8aa7-de4a5b9b62e1,mutual fund broker,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",closeMatch
+http://data.europa.eu/esco/occupation/8ec6b513-3d44-4e94-b187-d55734a587a4,stock broker,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",closeMatch
+http://data.europa.eu/esco/occupation/c01cdf85-3ce0-4d12-ae86-e4e63493fafa,financial broker,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",closeMatch
+http://data.europa.eu/esco/isco/C3311,Securities and finance dealers and brokers,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",exactISCO
+http://data.europa.eu/esco/occupation/e4cdfa86-c3b1-41f1-a4e2-384c73d03bd3,commodity trader,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",broadMatch
+http://data.europa.eu/esco/occupation/1f305576-f57c-42c7-a139-728c72393cd4,energy trader,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",broadMatch
+http://data.europa.eu/esco/occupation/05a06850-d465-481e-9d68-792d4ad1da3e,foreign exchange trader,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",broadMatch
+http://data.europa.eu/esco/occupation/fc81b573-e0ea-4466-8560-c2bb278c314a,futures trader,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",broadMatch
+http://data.europa.eu/esco/occupation/3b6d4443-4518-4fb3-ae44-188a958e328d,stock trader,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",broadMatch
+http://data.europa.eu/esco/occupation/14031d4a-6e99-442f-b4fe-18262b6432b2,commercial sales representative,41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",narrowMatch
+http://data.europa.eu/esco/occupation/ae73f0dc-05a7-4e23-a234-9bb7e6d86975,door to door seller,41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",closeMatch
+http://data.europa.eu/esco/occupation/fd4b90ed-6bb4-447e-b13a-afb8015700b3,solar energy sales consultant,41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",closeMatch
+http://data.europa.eu/esco/occupation/4c6b3657-316e-43b5-872a-ea763411190d,electricity sales representative,41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",broadMatch
+http://data.europa.eu/esco/occupation/ff3a164d-4045-4511-a472-49093dabf9fc,renewable energy sales representative,41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",broadMatch
+http://data.europa.eu/esco/occupation/725090a7-9943-4dae-8079-a6999d21ddba,client relations manager,41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",narrowMatch
+http://data.europa.eu/esco/occupation/14031d4a-6e99-442f-b4fe-18262b6432b2,commercial sales representative,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",narrowMatch
+http://data.europa.eu/esco/occupation/d19932b3-169a-4cdf-a9cd-bdf8857b0184,technical sales representative in the textile machinery industry,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/52fcfdb9-9dcf-4591-aba5-45337f791a10,technical sales representative in mining and construction machinery,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/2d6a1cc1-cd13-42c5-a2b1-f0183bd0d253,technical sales representative in agricultural machinery and equipment,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/bf2ca3bb-5fa5-41d9-a039-949cad61616d,technical sales representative in chemical products,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/b6f4573d-659f-49ca-a885-850a48d01913,technical sales representative in machinery and industrial equipment,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/e6c298a4-62de-4b62-b48e-c5fdca8f6071,technical sales representative in office machinery and equipment,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/c956be07-53a3-4b01-b8f8-f0c5a428eaa8,technical sales representative,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/98fa571c-dc8f-438f-909f-f426ec322c72,wholesale merchant in machine tools,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/6e591f17-65c1-4a24-af2a-ca7862d4625e,technical sales representative in electronic and telecommunications equipment,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/725090a7-9943-4dae-8079-a6999d21ddba,client relations manager,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",narrowMatch
+http://data.europa.eu/esco/occupation/3ac7fbb4-91b2-4d4d-abc8-7a6c55ed648f,wholesale merchant,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/8c0524b8-f878-4c68-8293-698d07c1807c,"wholesale merchant in agricultural raw materials, seeds and animal feeds",41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/e0904e3f-d3e7-4313-8ff9-3facf9fce70d,wholesale merchant in beverages,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/933a0762-1201-4855-909c-94403f6867a9,wholesale merchant in china and other glassware,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/ceb1a21b-a6d5-49eb-a3f3-d53fec25d5f8,wholesale merchant in clothing and footwear,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/6fc25650-e69b-43c7-b4d5-3ca95acd7696,"wholesale merchant in coffee, tea, cocoa and spices",41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/5a2d0031-5dfd-46e8-8eb4-cf1d03876940,wholesale merchant in dairy products and edible oils,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/2ee57107-08c6-4963-bdde-f2ee514e06d5,"wholesale merchant in fish, crustaceans and molluscs",41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/f3da16bd-157d-4a48-8a49-33809a8b5d96,wholesale merchant in flowers and plants,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/fd882949-aad7-42ff-825e-00d49a5ec469,wholesale merchant in fruit and vegetables,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/6648103b-6984-4880-b8c3-eacb9b0d2bc9,"wholesale merchant in furniture, carpets and lighting equipment",41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/3f0093ab-651b-401a-b542-bba84ff46deb,"wholesale merchant in hides, skins and leather products",41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/1739b07b-7e8f-4dcb-bc59-b5ae18f30077,wholesale merchant in household goods,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/de50b422-8700-4153-955c-131c3d277738,wholesale merchant in live animals,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/58db35e3-fe1f-44d2-8a9e-ab652fc1cec2,wholesale merchant in meat and meat products,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/a486b6eb-207c-4aae-ad0b-397d0744b16f,wholesale merchant in office furniture,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/7fddf2b5-1ba7-4327-86f9-e5da8ddb28a6,wholesale merchant in office machinery and equipment,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/0a7b874b-e5c0-4dea-8b88-dadba9efee1d,wholesale merchant in perfume and cosmetics,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/6c2b32b4-2f62-4288-a359-3406022c3610,"wholesale merchant in sugar, chocolate and sugar confectionery",41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/a1ccbfc4-3afd-4408-8e5a-41832cdef511,wholesale merchant in textiles and textile semi-finished and raw materials,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/c871b431-2bef-4824-a504-50b60cf633f7,wholesale merchant in tobacco products,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/789a1a35-8e03-42da-857f-4216c4d2ac68,wholesale merchant in waste and scrap,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/8022c821-1ed0-414e-b440-63cc88943a89,wholesale merchant in watches and jewellery,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/d372e2e4-714a-4127-bb82-6b53eb817410,wholesale merchant in wood and construction materials,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",broadMatch
+http://data.europa.eu/esco/occupation/6e6839b6-099c-4802-906e-7f2c8203ee69,office manager,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,exactMatch
+http://data.europa.eu/esco/occupation/6aa78e46-ce22-421f-8a75-e915ac63c9d0,call centre supervisor,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,broadMatch
+http://data.europa.eu/esco/occupation/9d2aae3e-cbfe-409f-86cc-7cef9cd0435a,contact centre supervisor,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,broadMatch
+http://data.europa.eu/esco/occupation/af355ac4-dd89-44df-99a6-bba70202d6fe,data entry supervisor,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,closeMatch
+http://data.europa.eu/esco/occupation/8c8b5cba-14b2-4728-b22c-eb90f1786e00,medical practice manager,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,closeMatch
+http://data.europa.eu/esco/occupation/dd25a2b0-add0-4ae2-bd85-bb644e0d0c39,call centre manager,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,closeMatch
+http://data.europa.eu/esco/occupation/f5166c6b-3467-4fc4-9343-d12e870d9def,contact centre manager,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,closeMatch
+http://data.europa.eu/esco/occupation/3c136897-4e0e-41ef-bb57-d8152323b93a,business service manager,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,closeMatch
+http://data.europa.eu/esco/occupation/30ca97f4-a4fd-4189-a781-ac08f6b09b78,call centre analyst,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,broadMatch
+http://data.europa.eu/esco/occupation/50a66df6-c141-4b4a-937a-d3bc55737ae3,debt collector,43-3011.00,Bill and Account Collectors,exactMatch
+http://data.europa.eu/esco/occupation/2d32bea0-dccd-4dc5-9ea9-c51c653a46ef,insurance collector,43-3011.00,Bill and Account Collectors,closeMatch
+http://data.europa.eu/esco/occupation/bafbc672-0ad9-41af-9de8-db0c91a24f9b,billing clerk,43-3011.00,Bill and Account Collectors,closeMatch
+http://data.europa.eu/esco/occupation/075e4d25-74b3-46fb-9b6e-6b53cdb196e7,credit analyst,43-3011.00,Bill and Account Collectors,closeMatch
+http://data.europa.eu/esco/occupation/96be6ac3-5932-4bfc-933d-84b267d0d486,collection manager,43-3011.00,Bill and Account Collectors,closeMatch
+http://data.europa.eu/esco/occupation/bafbc672-0ad9-41af-9de8-db0c91a24f9b,billing clerk,43-3021.00,Billing and Posting Clerks,exactMatch
+http://data.europa.eu/esco/occupation/bfe142b9-a049-4d41-89c4-fd2f34ac56b6,accounting assistant,43-3021.00,Billing and Posting Clerks,closeMatch
+http://data.europa.eu/esco/occupation/c3aae59e-1441-4b3e-bdd1-6da50dc7cf42,bookkeeper,43-3021.00,Billing and Posting Clerks,closeMatch
+http://data.europa.eu/esco/occupation/bfe142b9-a049-4d41-89c4-fd2f34ac56b6,accounting assistant,43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",broadMatch
+http://data.europa.eu/esco/occupation/c3aae59e-1441-4b3e-bdd1-6da50dc7cf42,bookkeeper,43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",broadMatch
+http://data.europa.eu/esco/occupation/1f665529-96e9-46c1-99f4-9ffbf9ffa036,auditing clerk,43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",broadMatch
+http://data.europa.eu/esco/occupation/caafca69-9faa-4850-8930-a3fa07fea4e6,accounting analyst,43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",broadMatch
+http://data.europa.eu/esco/occupation/eda0d957-3c3c-4139-b89a-a18bc9e18897,accountant,43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",broadMatch
+http://data.europa.eu/esco/occupation/bafbc672-0ad9-41af-9de8-db0c91a24f9b,billing clerk,43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",broadMatch
+http://data.europa.eu/esco/occupation/ade351da-7bda-424e-8682-bbdcab2a25be,payroll clerk,43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",broadMatch
+http://data.europa.eu/esco/occupation/84fabf82-4abf-4f41-99aa-55718a2e500b,tax clerk,43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",closeMatch
+http://data.europa.eu/esco/occupation/961cbd1f-2a9b-4756-b227-67a1c23c94b6,casino cashier,43-3041.00,Gambling Cage Workers,exactMatch
+http://data.europa.eu/esco/occupation/87e40e79-16fb-4391-9dcb-c15f40e026c1,betting manager,43-3041.00,Gambling Cage Workers,closeMatch
+http://data.europa.eu/esco/occupation/d8ed1703-9c03-4ea0-83cc-b6169bc54ffd,human resources assistant,43-3051.00,Payroll and Timekeeping Clerks,closeMatch
+http://data.europa.eu/esco/occupation/6724e558-2d75-4116-a473-91a4c14d4c69,pensions administrator,43-3051.00,Payroll and Timekeeping Clerks,closeMatch
+http://data.europa.eu/esco/occupation/ade351da-7bda-424e-8682-bbdcab2a25be,payroll clerk,43-3051.00,Payroll and Timekeeping Clerks,exactMatch
+http://data.europa.eu/esco/occupation/bb95ef58-9139-4967-bfc1-da8386a4e672,ICT buyer,43-3061.00,Procurement Clerks,broadMatch
+http://data.europa.eu/esco/occupation/dbdc9f7b-31c6-4f21-a9c5-48253bb69c08,purchase planner,43-3061.00,Procurement Clerks,broadMatch
+http://data.europa.eu/esco/occupation/29fa406d-de89-4515-be8d-0fe7bda993f1,purchaser,43-3061.00,Procurement Clerks,closeMatch
+http://data.europa.eu/esco/occupation/cb4f98c8-6b8d-41d8-87eb-a2a2033a3a25,public procurement specialist,43-3061.00,Procurement Clerks,closeMatch
+http://data.europa.eu/esco/occupation/cc844eb8-c81d-40ff-af3d-119700e60f23,costume buyer,43-3061.00,Procurement Clerks,closeMatch
+http://data.europa.eu/esco/occupation/0561328b-875b-4ae2-9ba1-9af9049aef01,procurement category specialist,43-3061.00,Procurement Clerks,closeMatch
+http://data.europa.eu/esco/occupation/c9b2b0a7-0adc-4ca7-bf7c-dc95e18aeac7,procurement support officer,43-3061.00,Procurement Clerks,exactMatch
+http://data.europa.eu/esco/occupation/2ff9e53c-6e7f-42af-8d71-b5dd7f283089,bank teller,43-3071.00,Tellers,exactMatch
+http://data.europa.eu/esco/occupation/8a3498c7-470a-4067-b48e-f330d9b702e8,securities underwriter,43-4011.00,Brokerage Clerks,closeMatch
+http://data.europa.eu/esco/occupation/35fbb8cd-c044-49a1-850c-010481c99b4a,financial markets back office administrator,43-4011.00,Brokerage Clerks,exactMatch
+http://data.europa.eu/esco/occupation/b2e81332-0972-4e0f-9a4d-1d15c9c9513b,back office specialist,43-4011.00,Brokerage Clerks,narrowMatch
+http://data.europa.eu/esco/occupation/fd0801c9-809a-4cfd-98ed-6c5860c163f2,investment clerk,43-4011.00,Brokerage Clerks,closeMatch
+http://data.europa.eu/esco/occupation/8e185c49-704e-49c0-8584-a7e0b618f628,loan officer,43-4041.00,"Credit Authorizers, Checkers, and Clerks",closeMatch
+http://data.europa.eu/esco/occupation/b3ce981c-5b32-4de2-8e53-502a6357b2bc,credit risk analyst,43-4041.00,"Credit Authorizers, Checkers, and Clerks",closeMatch
+http://data.europa.eu/esco/occupation/1a87e487-6761-4374-b6db-100ac5a9ad5a,credit adviser,43-4041.00,"Credit Authorizers, Checkers, and Clerks",closeMatch
+http://data.europa.eu/esco/occupation/075e4d25-74b3-46fb-9b6e-6b53cdb196e7,credit analyst,43-4041.00,"Credit Authorizers, Checkers, and Clerks",closeMatch
+http://data.europa.eu/esco/occupation/fde97584-d8e3-413e-a662-511c9055357e,live chat operator,43-4051.00,Customer Service Representatives,closeMatch
+http://data.europa.eu/esco/occupation/b7b75eb6-34bc-462d-b412-eed393cc1397,customer contact centre information clerk,43-4051.00,Customer Service Representatives,closeMatch
+http://data.europa.eu/esco/occupation/13d1b2b4-99dd-44da-9734-c9f74bae18f7,customer service representative,43-4051.00,Customer Service Representatives,exactMatch
+http://data.europa.eu/esco/occupation/9653fb92-ad48-4865-a471-f270302fa93b,railway passenger service agent,43-4051.00,Customer Service Representatives,closeMatch
+http://data.europa.eu/esco/occupation/2ff9e53c-6e7f-42af-8d71-b5dd7f283089,bank teller,43-4141.00,New Accounts Clerks,closeMatch
+http://data.europa.eu/esco/occupation/5e4d156a-1f05-4b2c-b0f0-5abb82d52ed6,bank account manager,43-4141.00,New Accounts Clerks,exactMatch
+http://data.europa.eu/esco/occupation/d8ed1703-9c03-4ea0-83cc-b6169bc54ffd,human resources assistant,43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",exactMatch
+http://data.europa.eu/esco/occupation/d3e32e5e-7f24-48e3-b939-e4f800eb62fb,human resources officer,43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",narrowMatch
+http://data.europa.eu/esco/occupation/82025c02-9082-416c-998b-f51eb0359ee6,hospitality establishment receptionist,43-4171.00,Receptionists and Information Clerks,broadMatch
+http://data.europa.eu/esco/occupation/f7b04542-d8c7-42db-8475-e63b507cce82,receptionist,43-4171.00,Receptionists and Information Clerks,broadMatch
+http://data.europa.eu/esco/occupation/3469cbcc-5332-41dc-977a-29cf1b7ef7be,front line medical receptionist,43-4171.00,Receptionists and Information Clerks,broadMatch
+http://data.europa.eu/esco/occupation/b7b75eb6-34bc-462d-b412-eed393cc1397,customer contact centre information clerk,43-4171.00,Receptionists and Information Clerks,broadMatch
+http://data.europa.eu/esco/occupation/f00154a5-d27f-429e-b9a4-1d65c672cee7,veterinary receptionist,43-4171.00,Receptionists and Information Clerks,broadMatch
+http://data.europa.eu/esco/occupation/5ac377d2-e1d0-4911-a299-b4ef2782a0ba,secretary,43-6011.00,Executive Secretaries and Executive Administrative Assistants,closeMatch
+http://data.europa.eu/esco/occupation/2a04a1df-a3b9-403e-a245-e7f93fdddd44,executive assistant,43-6011.00,Executive Secretaries and Executive Administrative Assistants,exactMatch
+http://data.europa.eu/esco/occupation/0264b794-3771-47aa-a675-78bf13b62ee7,legal administrative assistant,43-6011.00,Executive Secretaries and Executive Administrative Assistants,closeMatch
+http://data.europa.eu/esco/occupation/8cce40c1-4479-47e7-b5fc-c976631d919f,management assistant,43-6011.00,Executive Secretaries and Executive Administrative Assistants,closeMatch
+http://data.europa.eu/esco/occupation/044d78cc-f62f-4532-83a5-8e04f2889652,administrative assistant,43-6011.00,Executive Secretaries and Executive Administrative Assistants,closeMatch
+http://data.europa.eu/esco/occupation/d9004a14-bda2-4c63-ab64-17ca163ac1bd,parliamentary assistant,43-6011.00,Executive Secretaries and Executive Administrative Assistants,broadMatch
+http://data.europa.eu/esco/occupation/044d78cc-f62f-4532-83a5-8e04f2889652,administrative assistant,43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",broadMatch
+http://data.europa.eu/esco/occupation/2a04a1df-a3b9-403e-a245-e7f93fdddd44,executive assistant,43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",closeMatch
+http://data.europa.eu/esco/occupation/c8505fa5-0a33-4143-bd87-f24f569e8813,foreign language correspondence clerk,43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",closeMatch
+http://data.europa.eu/esco/occupation/045f05f2-4ff8-46b2-9d08-e12a81657498,medical administrative assistant,43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",closeMatch
+http://data.europa.eu/esco/occupation/5ac377d2-e1d0-4911-a299-b4ef2782a0ba,secretary,43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",broadMatch
+http://data.europa.eu/esco/occupation/0264b794-3771-47aa-a675-78bf13b62ee7,legal administrative assistant,43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",closeMatch
+http://data.europa.eu/esco/occupation/6c999fc7-c6b7-4ef3-a4b9-af124a1783a2,office clerk,43-9061.00,"Office Clerks, General",exactMatch
+http://data.europa.eu/esco/occupation/9ab0f0db-1128-4050-becd-b09db5eabdaa,file clerk,43-9061.00,"Office Clerks, General",closeMatch
+http://data.europa.eu/esco/occupation/ffade2f4-2528-4dfd-b36a-6e4092be08ed,civil service administrative officer,43-9061.00,"Office Clerks, General",closeMatch
+http://data.europa.eu/esco/occupation/c8505fa5-0a33-4143-bd87-f24f569e8813,foreign language correspondence clerk,43-9061.00,"Office Clerks, General",closeMatch
+http://data.europa.eu/esco/occupation/d2e63d7e-2605-4af1-bb7d-b1ed9ad08825,statistical assistant,43-9111.00,Statistical Assistants,exactMatch
+http://data.europa.eu/esco/occupation/160c1469-bbb6-48d3-b2a7-db8b30d724b5,actuarial assistant,43-9111.00,Statistical Assistants,broadMatch
+http://data.europa.eu/esco/occupation/ac8b3cd1-a127-4e6a-8208-5cfcf7111955,statistician,43-9111.00,Statistical Assistants,closeMatch
