@@ -1080,7 +1080,7 @@
                         html += `
                             <div class="descriptor-item">
                                 <div class="descriptor-name">${escapeHtml(skill.element_name || '')}</div>
-                                <div class="descriptor-value">${(skill.data_value || 0).toFixed(1)}</div>
+                                <div class="descriptor-value">${parseFloat(skill.data_value || 0).toFixed(1)}</div>
                             </div>
                         `;
                     });
@@ -1098,7 +1098,7 @@
                         html += `
                             <div class="descriptor-item">
                                 <div class="descriptor-name">${escapeHtml(item.element_name || '')}</div>
-                                <div class="descriptor-value">${(item.data_value || 0).toFixed(1)}</div>
+                                <div class="descriptor-value">${parseFloat(item.data_value || 0).toFixed(1)}</div>
                             </div>
                         `;
                     });
@@ -1116,7 +1116,7 @@
                         html += `
                             <div class="descriptor-item">
                                 <div class="descriptor-name">${escapeHtml(item.element_name || '')}</div>
-                                <div class="descriptor-value">${(item.data_value || 0).toFixed(1)}</div>
+                                <div class="descriptor-value">${parseFloat(item.data_value || 0).toFixed(1)}</div>
                             </div>
                         `;
                     });
